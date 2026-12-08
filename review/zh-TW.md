@@ -10,8 +10,8 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 
 | English | 繁體中文 |
 |---|---|
-| Task | 差事 |
-| Tasks | 差事 |
+| Task | 委託 |
+| Tasks | 委託 |
 | Quest | 任務 |
 | Quests | 任務 |
 | Collections | 收藏 |
@@ -21,14 +21,14 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Inventory | 物品欄 |
 | Loadout | 裝備配置 |
 | Slay | 獵殺 |
-| Raid | 團本 |
-| Fortress | 護手 |
+| Raid | 突襲 |
+| Fortress | 堡壘 |
 | Clan | 氏族 |
 | Pet | 寵物 |
 | Shiny | 閃光 |
 | Cape | 披風 |
-| Trimmed | 修邊 |
-| Max Cape | 滿級披風 |
+| Trimmed | 鑲邊 |
+| Max Cape | 全能披風 |
 | Lucky | 幸運 |
 | Luck XP | 幸運經驗 |
 | Treasure Chest | 寶箱 |
@@ -50,7 +50,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Defend | 格擋 |
 | Vigor | 活力 |
 | Luck | 幸運 |
-| Alms | 施捨 |
+| Alms | 奉獻 |
 | Fish | 釣魚 |
 | Cook | 烹飪 |
 | Mine | 採礦 |
@@ -74,22 +74,22 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `(Right-click: show queue path)` | (Right-click: show queue path) | （右鍵：顯示佇列路徑） |
 | `(Shiny Lucky)` | (Shiny Lucky) | （幸運閃光） |
 | `(rate maxed)` | (rate maxed) | （已達上限） |
-| `+1% chance to corrupt a slain slay mob each (solo slay only), max +7%` | +1% chance to corrupt a slain slay mob each (solo slay only), max +7% | 每個 +1% 機率腐化被獵殺的獵殺怪物（僅限單人獵殺），至多 +7% |
+| `+1% chance to corrupt a slain slay mob each (solo slay only), max +7%` | +1% chance to corrupt a slain slay mob each (solo slay only), max +7% | 每個 +1% 機率腐化獵殺的怪物（僅限單人獵殺），最多 +7% |
 | `+10% spirit regen per kill +3 to the minimum regen` | +10% spirit regen per kill +3 to the minimum regen | 每次擊殺 +10% 精神回復，最低回復 +3 |
 | `+20% HP healed per food eaten each (max +140%)` | +20% HP healed per food eaten each (max +140%) | 每個 +20% 每份食物治療的生命值（至多 +140%） |
 | `+25% common loot` | +25% common loot | +25% 普通戰利品 |
-| `+4 carried-bag slots each (overworld + Fortress), max +28` | +4 carried-bag slots each (overworld + Fortress), max +28 | 每個 +4 攜帶挎包格（大世界+試煉場），至多 +28 |
+| `+4 carried-bag slots each (overworld + Fortress), max +28` | +4 carried-bag slots each (overworld + Fortress), max +28 | 每個 +4 隨身背包格（大世界 + 堡壘），至多 +28 |
 | `-0.25s food auto-eat cooldown each (base 5s), max -1.75s` | -0.25s food auto-eat cooldown each (base 5s), max -1.75s | 食物自動進食冷卻每個 -0.25秒（基礎5秒），至多 -1.75秒 |
 | `1v1 PvP` | 1v1 PvP | 1v1 PvP |
-| `2× task rewards` | 2× task rewards | 2× 差事獎勵 |
-| `A picked fighter has the same weapon type in Clan 1 and Clan 2.` | A picked fighter has the same weapon type in Clan 1 and Clan 2. | 有一位已選出戰成員的氏族 1 和氏族 2 配置使用了相同類型的武器。 |
-| `A picked fighter is busy.` | A picked fighter is busy. | 有一位已選出戰成員正在忙。 |
-| `A picked fighter is in a raid lobby.` | A picked fighter is in a raid lobby. | 有一位已選出戰成員在團本大廳中。 |
-| `A picked fighter is missing weapons in Clan 1 / Clan 2.` | A picked fighter is missing weapons in Clan 1 / Clan 2. | 有一位已選出戰成員的氏族 1 / 氏族 2 配置缺少武器。 |
-| `A picked fighter is unavailable (offline too long).` | A picked fighter is unavailable (offline too long). | 有一位已選出戰成員無法出戰（離線過久）。 |
+| `2× task rewards` | 2× task rewards | 2× 委託獎勵 |
+| `A picked fighter has the same weapon type in Clan 1 and Clan 2.` | A picked fighter has the same weapon type in Clan 1 and Clan 2. | 有出戰成員在氏族 1 與氏族 2 配置了相同類型的武器。 |
+| `A picked fighter is busy.` | A picked fighter is busy. | 有出戰成員目前忙碌中。 |
+| `A picked fighter is in a raid lobby.` | A picked fighter is in a raid lobby. | 有一位已選出戰成員在突襲大廳中。 |
+| `A picked fighter is missing weapons in Clan 1 / Clan 2.` | A picked fighter is missing weapons in Clan 1 / Clan 2. | 有出戰成員在氏族 1 / 氏族 2 的配置缺少武器。 |
+| `A picked fighter is unavailable (offline too long).` | A picked fighter is unavailable (offline too long). | 有出戰成員無法出戰（離線過久）。 |
 | `About` | About | 關於 |
 | `Active potions` | Active potions | 生效中的藥水 |
-| `Add or remove them from your friends list` | Add or remove them from your friends list | 將對方加入好友列表或從中移除 |
+| `Add or remove them from your friends list` | Add or remove them from your friends list | 將對方加入好友名單或從中移除 |
 | `Adds 10 × your Barter level to the XP paid when a barter panel is fully used.` | Adds 10 × your Barter level to the XP paid when a barter panel is fully used. | 交易面板完全用完時，額外獲得 10 × 你的交易等級的經驗。 |
 | `Advanced Metrics` | Advanced Metrics | 進階數據 |
 | `Allocate the connecting node first` | Allocate the connecting node first | 請先分配相連的節點 |
@@ -100,9 +100,9 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `And Please Review Scapewatch now:` | And Please Review Scapewatch now: | 也請現在為 Scapewatch 撰寫評論： |
 | `Any body, any human face, all hair, everyday clothes and glasses.` | Any body, any human face, all hair, everyday clothes and glasses. | 任意體型、任意人類臉孔、所有髮型、日常服裝和眼鏡。 |
 | `Any role` | Any role | 任意角色 |
-| `Any role: anyone with a qualifying role can join and roles may repeat. Click for unique roles.` | Any role: anyone with a qualifying role can join and roles may repeat. Click for unique roles. | 任意角色：任何擁有達標角色的玩家都能加入，角色可以重複。點擊切換為角色不重複。 |
+| `Any role: anyone with a qualifying role can join and roles may repeat. Click for unique roles.` | Any role: anyone with a qualifying role can join and roles may repeat. Click for unique roles. | 任意角色：任何符合資格的玩家皆可加入，角色可重複。點擊切換為不可重複。 |
 | `Appearance` | Appearance | 外觀 |
-| `Apply to all Mobs` | Apply to all Mobs | 應用於所有怪物 |
+| `Apply to all Mobs` | Apply to all Mobs | 套用至所有怪物 |
 | `Armour, hats, capes, jackets, jewellery, cosmetic weapons, monster heads, tails and horns.` | Armour, hats, capes, jackets, jewellery, cosmetic weapons, monster heads, tails and horns. | 護甲、帽子、披風、夾克、飾品、裝飾武器、怪物頭、尾巴和角。 |
 | `Attacks:` | Attacks: | 攻擊方式： |
 | `Auto Loadout — Right click for settings` | Auto Loadout — Right click for settings | 自動裝備配置 — 右鍵開啟設定 |
@@ -112,7 +112,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Bag` | Bag | 背包 |
 | `Bank Filters` | Bank Filters | 銀行篩選 |
 | `Bank Gold:` | Bank Gold: | 銀行金幣： |
-| `Barding Notes and the first Treasure Scroll of each tier from Bard actions` | Barding Notes and the first Treasure Scroll of each tier from Bard actions | 吟遊樂譜與每階的第一張藏寶卷軸來自吟遊行動 |
+| `Barding Notes and the first Treasure Scroll of each tier from Bard actions` | Barding Notes and the first Treasure Scroll of each tier from Bard actions | 吟遊行動可獲得吟遊樂譜與每階首張藏寶卷軸 |
 | `Be kind.` | Be kind. | 友善待人。 |
 | `Bloodcoffer` | Bloodcoffer | 血幣金庫 |
 | `Bloodcoffer Leaderboard` | Bloodcoffer Leaderboard | 血幣金庫排行榜 |
@@ -120,7 +120,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Brew (unf)` | Brew (unf) | 釀造（半成品） |
 | `Brew with Barding Notes to make a Potion of Discovery` | Brew with Barding Notes to make a Potion of Discovery | 加入吟遊樂譜釀造，可製成探索藥水 |
 | `Brew with a Jar of Dirt to make a Potion of Discovery` | Brew with a Jar of Dirt to make a Potion of Discovery | 加入泥土罐釀造，可製成探索藥水 |
-| `Can't skip during a raid, Fortress run or PvP fight` | Can't skip during a raid, Fortress run or PvP fight | 在團本、試煉場或 PvP 戰鬥中無法跳過 |
+| `Can't skip during a raid, Fortress run or PvP fight` | Can't skip during a raid, Fortress run or PvP fight | 在突襲、堡壘或 PvP 戰鬥中無法跳過 |
 | `Cancel leaving at end` | Cancel leaving at end | 取消結束後離開 |
 | `Chaos (C6)` | Chaos (C6) | 混沌（C6） |
 | `Chaos (C7)` | Chaos (C7) | 混沌（C7） |
@@ -131,7 +131,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Clan PvP` | Clan PvP | 氏族 PvP |
 | `Clan defeat.` | Clan defeat. | 氏族戰敗。 |
 | `Clan victory!` | Clan victory! | 氏族勝利！ |
-| `Clans are optional. They are for hiscores and for having people to talk to, and nothing is locked behind one. No faster movement, no better attacks. You can finish the entire game without ever joining. Ask in chat or in the Discord if you want one. Now open Hiscores.` | Clans are optional. They are for hiscores and for having people to talk to, and nothing is locked behind one. No faster movement, no better attacks. You can finish the entire game without ever joining. Ask in chat or in the Discord if you want one. Now open Hiscores. | 氏族是選擇性的。它們的用途是排行榜和找人聊天，沒有任何東西鎖在氏族後面。不會移動更快，也不會攻擊更強。你完全不加入氏族也能通關整個遊戲。想找一個的話，可以在聊天或 Discord 裡問問。現在開啟排行榜。 |
+| `Clans are optional. They are for hiscores and for having people to talk to, and nothing is locked behind one. No faster movement, no better attacks. You can finish the entire game without ever joining. Ask in chat or in the Discord if you want one. Now open Hiscores.` | Clans are optional. They are for hiscores and for having people to talk to, and nothing is locked behind one. No faster movement, no better attacks. You can finish the entire game without ever joining. Ask in chat or in the Discord if you want one. Now open Hiscores. | 氏族為自由選擇。主要用途是衝排行榜和找人聊天，沒有任何內容必須加入氏族才能解鎖。不會移動得更快，也不會攻擊得更強。你完全不加入氏族也能通關整個遊戲。想找氏族的話，可以在聊天頻道或 Discord 裡問問。現在請開啟排行榜。 |
 | `Click here whenever you want to change your look.` | Click here whenever you want to change your look. | 想改變造型時，隨時點這裡。 |
 | `Click to open • Right-click for more` | Click to open • Right-click for more | 點擊開啟 • 右鍵查看更多 |
 | `Click to set this clone role` | Click to set this clone role | 點擊為複製體設定此角色 |
@@ -139,10 +139,10 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Clone Self` | Clone Self | 複製自己 |
 | `Coin Purse Unlock` | Coin Purse Unlock | 錢袋解鎖 |
 | `Coins` | Coins | 金幣 |
-| `Collapse to icons` | Collapse to icons | 折疊為圖示 |
+| `Collapse to icons` | Collapse to icons | 收合為圖示 |
 | `Combat starts here` | Combat starts here | 從這裡開始戰鬥 |
 | `Compact Rows` | Compact Rows | 緊湊列 |
-| `Compact rows: one line per task` | Compact rows: one line per task | 緊湊列：每個差事一列 |
+| `Compact rows: one line per task` | Compact rows: one line per task | 緊湊列：每個委託一列 |
 | `Compass Unlock` | Compass Unlock | 羅盤解鎖 |
 | `Congratulations on total level` | Congratulations on total level | 恭喜達到總等級 |
 | `Cook (soup)` | Cook (soup) | 烹飪（湯） |
@@ -150,21 +150,21 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Creator enabled.` | Creator enabled. | 創作者徽章已啟用。 |
 | `Customize your character` | Customize your character | 自訂你的角色 |
 | `Defeat.` | Defeat. | 戰敗。 |
-| `Desktop layout` | Desktop layout | 桌面版佈局 |
+| `Desktop layout` | Desktop layout | 桌面版面配置 |
 | `Dire · slay 30-50` | Dire · slay 30-50 | 凶險 · 獵殺 30-50 |
 | `Discovery` | Discovery | 探索 |
 | `Donate to Coffer` | Donate to Coffer | 捐入金庫 |
 | `Donations are one-way. Only clan PvP losses ever draw the coffer down. The coffer also automatically matches every bloodcoin members earn.` | Donations are one-way. Only clan PvP losses ever draw the coffer down. The coffer also automatically matches every bloodcoin members earn. | 捐贈無法收回。只有氏族 PvP 戰敗才會讓金庫減少。成員每賺到一枚血幣，金庫也會自動等額補進一枚。 |
 | `Double Gather` | Double Gather | 雙倍採集 |
-| `Doubles task-completion rewards` | Doubles task-completion rewards | 差事完成獎勵翻倍 |
+| `Doubles task-completion rewards` | Doubles task-completion rewards | 委託完成獎勵翻倍 |
 | `Drag and pinch the map any time, without tapping Roam Map first. Recenter Camera shows while you roam. A pinch on the map zooms the map, not the page` | Drag and pinch the map any time, without tapping Roam Map first. Recenter Camera shows while you roam. A pinch on the map zooms the map, not the page | 隨時拖曳和雙指縮放地圖，不必先點按「瀏覽地圖」。瀏覽時會顯示「重新置中鏡頭」。在地圖上雙指縮放會縮放地圖，而不是頁面 |
-| `Drops from Dungeons (combat raids). Requires over 5% damage contribution.` | Drops from Dungeons (combat raids). Requires over 5% damage contribution. | 從地牢（戰鬥團本）掉落。需要超過 5% 的傷害貢獻。 |
-| `Drops from the Fortress (skilling raid). Requires over 5% deposit contribution.` | Drops from the Fortress (skilling raid). Requires over 5% deposit contribution. | 從試煉場（技能團本）掉落。需要超過 5% 的存入貢獻。 |
+| `Drops from Dungeons (combat raids). Requires over 5% damage contribution.` | Drops from Dungeons (combat raids). Requires over 5% damage contribution. | 從地牢（戰鬥突襲）掉落。需要超過 5% 的傷害貢獻。 |
+| `Drops from the Fortress (skilling raid). Requires over 5% deposit contribution.` | Drops from the Fortress (skilling raid). Requires over 5% deposit contribution. | 從堡壘（技能突襲）掉落。需要超過 5% 的存入貢獻。 |
 | `Eleven wing sets, plus the Monarch decoration layers.` | Eleven wing sets, plus the Monarch decoration layers. | 十一套翅膀，外加君主裝飾圖層。 |
 | `Empty` | Empty | 空 |
-| `End raid now (everyone)` | End raid now (everyone) | 立即結束團本（所有人） |
+| `End raid now (everyone)` | End raid now (everyone) | 立即結束突襲（所有人） |
 | `End run now (everyone)` | End run now (everyone) | 立即結束本輪（所有人） |
-| `Endless skilling raid. Feed your army, survive the waves` | Endless skilling raid. Feed your army, survive the waves | 無盡技能團本。餵養你的軍隊，挺過一波波進攻 |
+| `Endless skilling raid. Feed your army, survive the waves` | Endless skilling raid. Feed your army, survive the waves | 無盡技能突襲。餵養你的軍隊，挺過一波波進攻 |
 | `Enjoy your Scapewatch journey and thank you!` | Enjoy your Scapewatch journey and thank you! | 祝你在 Scapewatch 的旅程愉快，謝謝你！ |
 | `Equip weapons and armor onto these loadouts from the Bank. Attacker 1 & 2 (and Clan 1 & 2) must wield different weapon types.` | Equip weapons and armor onto these loadouts from the Bank. Attacker 1 & 2 (and Clan 1 & 2) must wield different weapon types. | 從銀行為這些配置裝上武器和護甲。攻擊者 1 和 2（以及氏族 1 和 2）必須使用不同類型的武器。 |
 | `Feeble · slay 1-30` | Feeble · slay 1-30 | 孱弱 · 獵殺 1-30 |
@@ -172,9 +172,9 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Fills your best open role` | Fills your best open role | 填入你最強的空缺角色 |
 | `Filter loot...` | Filter loot... | 篩選戰利品…… |
 | `Filter...` | Filter... | 篩選…… |
-| `Finished in the Brew modal` | Finished in the Brew modal | 在釀造彈窗中完成 |
+| `Finished in the Brew modal` | Finished in the Brew modal | 在釀造視窗中完成 |
 | `Fit` | Fit | 符合視窗 |
-| `Fortress invite sent to` | Fortress invite sent to | 試煉場邀請已傳送給 |
+| `Fortress invite sent to` | Fortress invite sent to | 堡壘邀請已傳送給 |
 | `From Vigor actions only` | From Vigor actions only | 僅來自活力行動 |
 | `Full rows` | Full rows | 完整列 |
 | `Full screen` | Full screen | 全螢幕 |
@@ -195,13 +195,13 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `If you don’t follow the rules we do have mods that can temporarily mute you. If you are a constant troublemaker you may receive a permanent mute, or a ban in extreme cases. If you feel you have been treated unfairly please reach out in Discord.` | If you don’t follow the rules we do have mods that can temporarily mute you. If you are a constant troublemaker you may receive a permanent mute, or a ban in extreme cases. If you feel you have been treated unfairly please reach out in Discord. | 如果你不遵守規則，我們的版主可以暫時禁言你。如果你屢次惹事，可能會被永久禁言，情節嚴重時甚至會被停權。如果你覺得自己受到不公平的對待，請到 Discord 聯絡我們。 |
 | `In combat ·` | In combat · | 戰鬥中 · |
 | `Include in clan attacks` | Include in clan attacks | 參與氏族攻擊 |
-| `Jar of Dirt from Discover actions; a chest when you complete a Treasure Scroll` | Jar of Dirt from Discover actions; a chest when you complete a Treasure Scroll | 泥土罐來自探索行動；完成藏寶卷軸時獲得寶箱 |
+| `Jar of Dirt from Discover actions; a chest when you complete a Treasure Scroll` | Jar of Dirt from Discover actions; a chest when you complete a Treasure Scroll | 透過探索行動獲得泥土罐；完成藏寶卷軸時可獲得寶箱 |
 | `Join a clan to take part in clan PvP.` | Join a clan to take part in clan PvP. | 加入氏族即可參與氏族 PvP。 |
 | `Lamps` | Lamps | 經驗燈 |
-| `Layout` | Layout | 佈局 |
+| `Layout` | Layout | 版面配置 |
 | `Leave now` | Leave now | 立即離開 |
-| `Leave when this raid ends` | Leave when this raid ends | 本次團本結束後離開 |
-| `Leave your raid lobby first.` | Leave your raid lobby first. | 請先離開你的團本大廳。 |
+| `Leave when this raid ends` | Leave when this raid ends | 本次突襲結束後離開 |
+| `Leave your raid lobby first.` | Leave your raid lobby first. | 請先離開你的突襲大廳。 |
 | `Left` | Left | 左鍵 |
 | `Legal` | Legal | 法律資訊 |
 | `Liberated Pixel Cup (LPC) Universal Character Generator. Sprites contributed by many artists as part of the LPC project on OpenGameArt.org. Licensed under CC-BY-SA 3.0, CC-BY 4.0, OGA-BY 3.0, and GPL 3.0 (varies per asset).` | Liberated Pixel Cup (LPC) Universal Character Generator. Sprites contributed by many artists as part of the LPC project on OpenGameArt.org. Licensed under CC-BY-SA 3.0, CC-BY 4.0, OGA-BY 3.0, and GPL 3.0 (varies per asset). | Liberated Pixel Cup（LPC）通用角色產生器。精靈圖由眾多美術師作為 OpenGameArt.org 上 LPC 專案的一部分所貢獻。以 CC-BY-SA 3.0、CC-BY 4.0、OGA-BY 3.0 與 GPL 3.0 授權（依素材而異）。 |
@@ -237,7 +237,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `No minimum role level` | No minimum role level | 無最低角色等級 |
 | `No points left` | No points left | 沒有剩餘點數 |
 | `No politics.` | No politics. | 不談政治。 |
-| `No raid data` | No raid data | 暫無團本資料 |
+| `No raid data` | No raid data | 暫無突襲資料 |
 | `No religion.` | No religion. | 不談宗教。 |
 | `No spam.` | No spam. | 禁止洗版。 |
 | `Nobody has bloodcoins yet.` | Nobody has bloodcoins yet. | 還沒有人擁有血幣。 |
@@ -246,9 +246,9 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Now` | Now | 目前 |
 | `Off - Continue using the manually selected combat loadout or the last one used` | Off - Continue using the manually selected combat loadout or the last one used | 關 - 繼續使用手動選擇的戰鬥裝備配置，或上次使用的配置 |
 | `On - Automatically use the loadout assigned in the mob selection tool or combat default settings` | On - Automatically use the loadout assigned in the mob selection tool or combat default settings | 開 - 自動使用在怪物選擇工具或戰鬥預設設定中指定的裝備配置 |
-| `One more task queued below the one you are doing` | One more task queued below the one you are doing | 在目前差事下方再多排一個差事 |
+| `One more task queued below the one you are doing` | One more task queued below the one you are doing | 在目前委託下方再多排一個委託 |
 | `Only ever shown to a clan leader with room to spare` | Only ever shown to a clan leader with room to spare | 僅在你是氏族首領且氏族仍有空位時顯示 |
-| `Only ever shown while you host a raid lobby with room` | Only ever shown while you host a raid lobby with room | 僅在你主持的團本大廳仍有空位時顯示 |
+| `Only ever shown while you host a raid lobby with room` | Only ever shown while you host a raid lobby with room | 僅在你主持的突襲大廳仍有空位時顯示 |
 | `Only the clan leader can start clan fights.` | Only the clan leader can start clan fights. | 只有氏族首領才能發起氏族戰鬥。 |
 | `Open Chat to carry on.` | Open Chat to carry on. | 開啟聊天以繼續。 |
 | `Open Menu, then {TAB}, to carry on.` | Open Menu, then {TAB}, to carry on. | 開啟選單，再開啟 {TAB} 以繼續。 |
@@ -264,28 +264,28 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `PVP Defender 2` | PVP Defender 2 | PVP 防守者 2 |
 | `Patch notes` | Patch notes | 更新日誌 |
 | `Paused: one of the new options is worth a look` | Paused: one of the new options is worth a look | 已暫停：新選項中有一個值得一看 |
-| `Phone layout` | Phone layout | 手機版佈局 |
-| `Pick at least one fighter (checkboxes in the member list) first.` | Pick at least one fighter (checkboxes in the member list) first. | 請先至少選擇一位出戰成員（在成員列表中勾選）。 |
+| `Phone layout` | Phone layout | 手機版面配置 |
+| `Pick at least one fighter (checkboxes in the member list) first.` | Pick at least one fighter (checkboxes in the member list) first. | 請先至少選擇一位出戰成員（在成員名單中勾選）。 |
 | `Pick at least one fighter.` | Pick at least one fighter. | 請至少選擇一位出戰成員。 |
 | `Picked` | Picked | 已選 |
-| `Please Wishlist on Steam now:` | Please Wishlist on Steam now: | 立即在 Steam 上加入願望單： |
+| `Please Wishlist on Steam now:` | Please Wishlist on Steam now: | 立即在 Steam 上加入願望清單： |
 | `Plunder Drops` | Plunder Drops | 劫掠掉落 |
 | `Plundering` | Plundering | 劫掠 |
 | `Presskit` | Presskit | 宣傳資料包 |
 | `Privacy` | Privacy | 隱私權 |
 | `Progress` | Progress | 進度 |
 | `PvP fights must be fought to the end!` | PvP fights must be fought to the end! | PvP 戰鬥必須打到最後！ |
-| `Raid invite sent to` | Raid invite sent to | 團本邀請已傳送給 |
+| `Raid invite sent to` | Raid invite sent to | 突襲邀請已傳送給 |
 | `Ranged equipment` | Ranged equipment | 遠程裝備 |
 | `Ranged weapons` | Ranged weapons | 遠程武器 |
-| `Raws from Farm actions, brewed at a cauldron (Brew node)` | Raws from Farm actions, brewed at a cauldron (Brew node) | 生材料來自種植行動，在大鍋（釀造節點）釀造 |
+| `Raws from Farm actions, brewed at a cauldron (Brew node)` | Raws from Farm actions, brewed at a cauldron (Brew node) | 原料來自種植行動，於大鍋（釀造節點）釀造 |
 | `Recenter Map` | Recenter Map | 地圖重新置中 |
 | `Recipe` | Recipe | 配方 |
 | `Recipes` | Recipes | 配方 |
 | `Refund the outer nodes first.` | Refund the outer nodes first. | 請先退還外側節點。 |
 | `Remove pack items` | Remove pack items | 移除包內物品 |
 | `Rerolls and new rows roll mobs from your master` | Rerolls and new rows roll mobs from your master | 重抽和新列會抽取你所選獵殺大師的怪物 |
-| `Rerolls and new rows roll skilling tasks` | Rerolls and new rows roll skilling tasks | 重抽和新列會抽取技能差事 |
+| `Rerolls and new rows roll skilling tasks` | Rerolls and new rows roll skilling tasks | 重抽和新列會抽取技能委託 |
 | `Right` | Right | 右鍵 |
 | `Roam Map by Default` | Roam Map by Default | 預設瀏覽地圖 |
 | `Route` | Route | 路線 |
@@ -301,18 +301,18 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Show Add Friend` | Show Add Friend | 顯示「新增好友」 |
 | `Show Attack` | Show Attack | 顯示「攻擊」 |
 | `Show Invite to Clan` | Show Invite to Clan | 顯示「邀請加入氏族」 |
-| `Show Invite to Raid` | Show Invite to Raid | 顯示「邀請加入團本」 |
+| `Show Invite to Raid` | Show Invite to Raid | 顯示「邀請加入突襲」 |
 | `Show Lookup Clan` | Show Lookup Clan | 顯示「查詢氏族」 |
 | `Show Lookup Player` | Show Lookup Player | 顯示「查詢玩家」 |
 | `Show Message Player` | Show Message Player | 顯示「私訊玩家」 |
 | `Show Mute Player` | Show Mute Player | 顯示「禁言玩家」 |
 | `Show all` | Show all | 全部顯示 |
 | `Show on map` | Show on map | 在地圖上顯示 |
-| `Show task details` | Show task details | 顯示差事詳情 |
+| `Show task details` | Show task details | 顯示委託詳情 |
 | `Skill Tree` | Skill Tree | 天賦樹 |
 | `Skill setup` | Skill setup | 技能設定 |
 | `Skip this fight` | Skip this fight | 跳過這場戰鬥 |
-| `Skip this task` | Skip this task | 跳過這個差事 |
+| `Skip this task` | Skip this task | 跳過這個委託 |
 | `Slate` | Slate | 石板 |
 | `Slay master · pick one` | Slay master · pick one | 獵殺大師 · 選擇一位 |
 | `Special Drops: one roll per kill, chance rising with wave depth. Each band unlocks deeper in (T1 from wave 1, a new band every 20 waves to C6 at wave 101, then the C7 tool band at wave 121). Pick a band to see its drops.` | Special Drops: one roll per kill, chance rising with wave depth. Each band unlocks deeper in (T1 from wave 1, a new band every 20 waves to C6 at wave 101, then the C7 tool band at wave 121). Pick a band to see its drops. | 特殊掉落：每次擊殺擲一次，機率隨波次深度上升。各檔隨深入逐步解鎖（第1波解鎖T1，此後每20波解鎖新一檔，至第101波解鎖C6，隨後第121波解鎖C7工具檔）。選擇一個檔位查看其掉落。 |
@@ -320,9 +320,9 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Stats` | Stats | 屬性 |
 | `Tap` | Tap | 點按 |
 | `Tap again to allocate` | Tap again to allocate | 再次點按以分配 |
-| `Task` | Task | 差事 |
-| `Task route` | Task route | 差事路線 |
-| `Tasks Completed:` | Tasks Completed: | 差事已完成： |
+| `Task` | Task | 委託 |
+| `Task route` | Task route | 委託路線 |
+| `Tasks Completed:` | Tasks Completed: | 已完成委託： |
 | `Terms` | Terms | 條款 |
 | `Thank you` | Thank you | 感謝 |
 | `Thank you {0} for help with mobile gui!` | Thank you {0} for help with mobile gui! | 感謝 {0} 協助製作手機版介面！ |
@@ -337,18 +337,18 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `The PvP attack entry. Turn it off to keep PvP out of the menu entirely` | The PvP attack entry. Turn it off to keep PvP out of the menu entirely | PvP 攻擊選項。關閉後選單中將完全不顯示 PvP |
 | `The challenge expired. Try again.` | The challenge expired. Try again. | 挑戰已過期。請再試一次。 |
 | `They are renamed live — no kick or logout needed.` | They are renamed live — no kick or logout needed. | 改名即時生效 — 不需踢出或重新登入。 |
-| `This button switches the queue to compact rows: one line per task, so more of it fits on screen. Press it again for full rows. Give it a try, or carry on.` | This button switches the queue to compact rows: one line per task, so more of it fits on screen. Press it again for full rows. Give it a try, or carry on. | 這個按鈕會把佇列切換為緊湊列：每個差事一列，畫面上能顯示更多。再按一次即可恢復完整列。試試看，或者直接繼續。 |
+| `This button switches the queue to compact rows: one line per task, so more of it fits on screen. Press it again for full rows. Give it a try, or carry on.` | This button switches the queue to compact rows: one line per task, so more of it fits on screen. Press it again for full rows. Give it a try, or carry on. | 這個按鈕會把佇列切換為緊湊列：每個委託一列，畫面上能顯示更多。再按一次即可恢復完整列。試試看，或者直接繼續。 |
 | `This will set your loadouts for all mobs.` | This will set your loadouts for all mobs. | 這會為所有怪物設定你的裝備配置。 |
 | `Tick the members who will fight, then press Attack on a clan in the leaderboard. The match size is the smaller side (attacking a 2-member clan with 5 picked = 2v2).` | Tick the members who will fight, then press Attack on a clan in the leaderboard. The match size is the smaller side (attacking a 2-member clan with 5 picked = 2v2). | 勾選要出戰的成員，然後在排行榜上對某個氏族按「攻擊」。對戰人數以人數較少的一方為準（選了 5 人去攻擊只有 2 位成員的氏族 = 2v2）。 |
 | `Tiered Rares: one roll per cleared wave, chance rising with depth. Each band unlocks deeper in (T1 from wave 1, a new band every 20 waves to C6 at wave 101 and C7 at wave 121). Pick a band to see its drops.` | Tiered Rares: one roll per cleared wave, chance rising with depth. Each band unlocks deeper in (T1 from wave 1, a new band every 20 waves to C6 at wave 101 and C7 at wave 121). Pick a band to see its drops. | 分階稀有掉落：每清除一波獲得一次擲取，機率隨深度提升。各檔隨深入逐步解鎖（第1波解鎖T1，此後每20波解鎖新一檔，至第101波解鎖C6，第121波解鎖C7）。選擇一個檔位查看其掉落。 |
 | `Total route distance` | Total route distance | 路線總距離 |
 | `Training` | Training | 訓練 |
-| `Trimmed Cape 100M XP` | Trimmed Cape 100M XP | 已修邊披風 100M XP |
+| `Trimmed Cape 100M XP` | Trimmed Cape 100M XP | 鑲邊披風 100M 經驗 |
 | `Try again in a moment.` | Try again in a moment. | 請稍後再試。 |
 | `Turn on Advanced Metrics in Settings to use the Dashboard.` | Turn on Advanced Metrics in Settings to use the Dashboard. | 請在設定中開啟「進階數據」以使用儀表板。 |
 | `Tutorials are now hidden. You can toggle them back on in settings.` | Tutorials are now hidden. You can toggle them back on in settings. | 教學現已隱藏。你可以在設定中重新開啟。 |
 | `Unique roles` | Unique roles | 角色不重複 |
-| `Unique roles: joiners need a free qualifying role and each role is held by one player. Click to allow any role.` | Unique roles: joiners need a free qualifying role and each role is held by one player. Click to allow any role. | 角色不重複：加入者需要有一個空缺且達標的角色，每個角色只能由一位玩家擔任。點擊切換為任意角色。 |
+| `Unique roles: joiners need a free qualifying role and each role is held by one player. Click to allow any role.` | Unique roles: joiners need a free qualifying role and each role is held by one player. Click to allow any role. | 角色不重複：加入者須符合任一空缺角色的資格，且每個角色僅限一位玩家擔任。點擊切換為任意角色。 |
 | `Use` | Use | 使用 |
 | `Used when Auto Loadout is on and this mob comes up` | Used when Auto Loadout is on and this mob comes up | 在自動裝備配置開啟且遇到此怪物時使用 |
 | `Victory!` | Victory! | 勝利！ |
@@ -367,15 +367,15 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Your PvP Loadouts` | Your PvP Loadouts | 你的 PvP 裝備配置 |
 | `Your clan coffer needs at least 10 bloodcoins to attack.` | Your clan coffer needs at least 10 bloodcoins to attack. | 你的氏族金庫至少需要 10 枚血幣才能發動攻擊。 |
 | `Your clan has used all 3 attacks today.` | Your clan has used all 3 attacks today. | 你的氏族今天的 3 次攻擊已全部用完。 |
-| `Your current task, plus every step between the tasks queued after it` | Your current task, plus every step between the tasks queued after it | 你目前的差事，加上之後排隊的各差事之間的每一段路程 |
+| `Your current task, plus every step between the tasks queued after it` | Your current task, plus every step between the tasks queued after it | 你目前的委託，加上之後排隊的各委託之間的每一段路程 |
 | `Your moderator access has been removed.` | Your moderator access has been removed. | 你的版主權限已被移除。 |
 | `Zoom in` | Zoom in | 放大 |
 | `Zoom out` | Zoom out | 縮小 |
 | `✓ Owned on Steam` | ✓ Owned on Steam | ✓ 已在 Steam 擁有 |
 | `Chat has a screen of its own. Tap Chat to open it.` | Chat has a screen of its own. Tap Chat to open it. | 聊天有獨立的畫面。點按「聊天」即可開啟。 |
-| `Every row holds 3 tasks. Tap a row to see all 3, then tap the one you want.` | Every row holds 3 tasks. Tap a row to see all 3, then tap the one you want. | 每一列都有 3 個差事。點按該列即可查看全部 3 個，再點按你想要的那個。 |
+| `Every row holds 3 tasks. Tap a row to see all 3, then tap the one you want.` | Every row holds 3 tasks. Tap a row to see all 3, then tap the one you want. | 每一列都有 3 個委託。點按該列即可查看全部 3 個，再點按你想要的那個。 |
 | `Every skill carries these five. Tap any of them to see exactly what it does.` | Every skill carries these five. Tap any of them to see exactly what it does. | 每個技能都有這五項。點按任一項就能看到它的確切效果。 |
-| `Gone from the menu you get by holding a player. Settings, Players, Right-Click Context Menu.` | Gone from the menu you get by holding a player. Settings, Players, Right-Click Context Menu. | 已從長按玩家時出現的選單移除。設定、玩家、右鍵上下文選單。 |
+| `Gone from the menu you get by holding a player. Settings, Players, Right-Click Context Menu.` | Gone from the menu you get by holding a player. Settings, Players, Right-Click Context Menu. | 已從長按玩家時出現的選單移除。設定、玩家、右鍵快顯選單。 |
 | `Hold a name` | Hold a name | 長按名字 |
 | `Items are deposited here for storage. Food is eaten automatically from your bank. Potions need to be drunk to be used. Tap a potion to see it, then tap it again to drink it. Press and hold to drink many.` | Items are deposited here for storage. Food is eaten automatically from your bank. Potions need to be drunk to be used. Tap a potion to see it, then tap it again to drink it. Press and hold to drink many. | 物品會存放在這裡。食物會自動從銀行取用。藥水要喝下才會生效。點按藥水即可查看，再點按一次即可飲用。長按則可一次喝多瓶。 |
 | `On a phone chat gets the whole screen, so there is nothing to resize. The Chat button opens it and puts it away.` | On a phone chat gets the whole screen, so there is nothing to resize. The Chat button opens it and puts it away. | 在手機上，聊天會占滿整個螢幕，所以不需要調整大小。「聊天」按鈕可以開啟和收起它。 |
@@ -383,8 +383,8 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Press and hold a player on the map and choose Attack. They have to be nearby, you need at least 10 bloodcoins, and your two attacker loadouts need different weapons. You can attack once every 10 minutes, and whoever you hit is shielded for 10 minutes afterwards.` | Press and hold a player on the map and choose Attack. They have to be nearby, you need at least 10 bloodcoins, and your two attacker loadouts need different weapons. You can attack once every 10 minutes, and whoever you hit is shielded for 10 minutes afterwards. | 在地圖上長按一位玩家並選擇攻擊。對方必須在附近，你至少要有 10 枚血幣，而且你的兩套攻擊配置必須用不同武器。你每 10 分鐘可以攻擊一次，被你打過的人之後會有 10 分鐘的保護。 |
 | `Press and hold anyone's message in chat to interact with them, including adding them as a friend.` | Press and hold anyone's message in chat to interact with them, including adding them as a friend. | 長按聊天中任何人的訊息就能和他互動，包括加他為好友。 |
 | `Press and hold the panel to open its filters and set how low your health gets before your hero eats.` | Press and hold the panel to open its filters and set how low your health gets before your hero eats. | 長按面板可以開啟篩選，並設定你的英雄在血量降到多低時才進食。 |
-| `Put together, that is one task. Tap any task in your queue to see it.` | Put together, that is one task. Tap any task in your queue to see it. | 組合起來就是一個差事。點按佇列中的任一差事即可查看。 |
-| `Reroll swaps the other tasks in this row for fresh ones. Each reroll costs {REROLL_COST} reroll credits, and you earn {REROLL_CREDIT_PER_TASK} credit per task you complete.` | Reroll swaps the other tasks in this row for fresh ones. Each reroll costs {REROLL_COST} reroll credits, and you earn {REROLL_CREDIT_PER_TASK} credit per task you complete. | 重抽會把這一列中的其他差事換成全新的。每次重抽花費 {REROLL_COST} 點重抽點數，而你每完成一個差事就能獲得 {REROLL_CREDIT_PER_TASK} 點。 |
+| `Put together, that is one task. Tap any task in your queue to see it.` | Put together, that is one task. Tap any task in your queue to see it. | 組合起來就是一個委託。點按佇列中的任一委託即可查看。 |
+| `Reroll swaps the other tasks in this row for fresh ones. Each reroll costs {REROLL_COST} reroll credits, and you earn {REROLL_CREDIT_PER_TASK} credit per task you complete.` | Reroll swaps the other tasks in this row for fresh ones. Each reroll costs {REROLL_COST} reroll credits, and you earn {REROLL_CREDIT_PER_TASK} credit per task you complete. | 重抽會把這一列中的其他委託換成全新的。每次重抽花費 {REROLL_COST} 點重抽點數，而你每完成一個委託就能獲得 {REROLL_CREDIT_PER_TASK} 點。 |
 | `Strike 55 + Stab attack 94 = 215. Dodge 66 + Stab defence 5 = 137.` | Strike 55 + Stab attack 94 = 215. Dodge 66 + Stab defence 5 = 137. | 打擊 55 + 刺擊攻擊 94 = 215。閃避 66 + 刺擊防禦 5 = 137。 |
 | `Tap a channel to show just that one, and All to show them all again. Nothing is lost while a channel is hidden. Press and hold a channel to choose exactly what you see in it. Too many pets in Global? Turn them off.` | Tap a channel to show just that one, and All to show them all again. Nothing is lost while a channel is hidden. Press and hold a channel to choose exactly what you see in it. Too many pets in Global? Turn them off. | 點按頻道即可只顯示該頻道，點按「全部」則重新顯示所有頻道。頻道隱藏時不會遺失任何內容。長按頻道可以精確挑選你要看到哪些內容。全域頻道的寵物訊息太多？把它們關掉就好。 |
 | `Tap the X to close it.` | Tap the X to close it. | 點按 X 關閉它。 |
@@ -394,19 +394,19 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `This is chat. The Chat button opens it and puts it away again.` | This is chat. The Chat button opens it and puts it away again. | 這裡就是聊天。「聊天」按鈕可以開啟它，也能再把它收起來。 |
 | `This shows your active potions and food. While in combat it will show your combat potions too. Press and hold the potions panel to adjust the filters and your auto eat settings.` | This shows your active potions and food. While in combat it will show your combat potions too. Press and hold the potions panel to adjust the filters and your auto eat settings. | 這裡顯示你生效中的藥水和食物。戰鬥時也會顯示你的戰鬥藥水。長按藥水面板即可調整篩選與自動進食設定。 |
 | `@loadout_default` | {0} {1} | {0} {1} |
-| `@req_lv` | Req. Lv {0} | 需要 Lv {0} |
-| `@req_lv_current` | Current (Req. Lv {0}) | 目前（需要 Lv {0}） |
+| `@req_lv` | Req. Lv {0} | 需要等級 {0} |
+| `@req_lv_current` | Current (Req. Lv {0}) | 目前（需要等級 {0}） |
 | `@route_total` | Route {0} | 路線 {0} |
 | `@route_distance` | Route distance: {0} | 路線距離：{0} |
-| `@task_completed_chat` | Task completed! {0} {1} {2} at {3}. | 差事完成！在{3}完成{0}：{1} {2}。 |
+| `@task_completed_chat` | Task completed! {0} {1} {2} at {3}. | 委託完成！在{3}完成{0}：{1} {2}。 |
 | `@quest_steps` | {0, plural, one {# step} other {# steps}} | {0, plural, other {# 個步驟}} |
 | `@good_luck_name` | Good luck on your adventure, {0}! | 祝你冒險順利，{0}！ |
 | `@skill_history` | {0} History | {0}歷史 |
 | `@b:double` | +{0}% double | +{0}% 雙倍採集 |
 | `@reroll_the_other` | Reroll the other {0} | 重抽其餘 {0} 個 |
 | `@hold_to_refund` | Hold to refund ({0} reroll credits) | 長按退還（{0} 重抽點數） |
-| `Skipping a slay task costs 10 reroll credits.` | Skipping a slay task costs 10 reroll credits. | 跳過獵殺差事需消耗10重抽鳴謝。 |
-| `Drops this task and starts the next one` | Drops this task and starts the next one | 放棄此差事，開始下一個 |
+| `Skipping a slay task costs 10 reroll credits.` | Skipping a slay task costs 10 reroll credits. | 跳過獵殺委託需消耗 10 點重抽點數。 |
+| `Drops this task and starts the next one` | Drops this task and starts the next one | 放棄此委託，開始下一個 |
 | `Drops this fight and starts the next one` | Drops this fight and starts the next one | 放棄此戰鬥，開始下一場 |
 | `PvP Loadouts` | PvP Loadouts | PvP 裝備配置 |
 | `Shortha` | Shortha | 短哈 |
@@ -421,7 +421,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Spark Slime` | Spark Slime | 火花史萊姆 |
 | `Lesser Demon` | Lesser Demon | 低階惡魔 |
 | `Greater Demon` | Greater Demon | 高階惡魔 |
-| `Furious Slime` | Furious Slime | 狂怒史萊姆 |
+| `Furious Slime` | Furious Slime | 暴怒史萊姆 |
 | `Warden` | Warden | 守衛 |
 | `@qty` | Qty: {0} | 數量：{0} |
 | `@chest_tier_qty` | Tier {0} (Qty: {1}) | {0}階（數量：{1}） |
@@ -446,8 +446,8 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@reset_skill_levers` | Set every {0} activity, quantity, and node lever back to 0. | 將{0}的活動、數量及節點拉桿全部設回0。 |
 | `@diaries_pct` | {0} / {1} Diaries ({2}%) | 日誌：{0}/{1}（{2}%） |
 | `@respawn_each` | -1s each, base {0}s, min 2s | 每項 -1秒，基礎{0}秒，最短2秒 |
-| `@task_rows` | Task Rows {0}/{1} | 差事列數：{0}/{1} |
-| `@queue_rows_desc` | Queued tasks below the one you are doing. {0} to start, +1 per {1} total levels to {2}, +1 from the Auditor's Docket | 排在當前差事下方的待執行差事。初始{0}列，每{1}總等級 +1列，最多{2}列；稽核員的帳冊再 +1列。 |
+| `@task_rows` | Task Rows {0}/{1} | 委託列數：{0}/{1} |
+| `@queue_rows_desc` | Queued tasks below the one you are doing. {0} to start, +1 per {1} total levels to {2}, +1 from the Auditor's Docket | 排在目前委託下方的待執行委託。初始 {0} 列，每 {1} 總等級 +1 列，最多 {2} 列；稽核員的帳冊再 +1 列。 |
 | `@lucky_roll_unlock` | Unlocked from a lucky roll on {0} XP gained. | 獲得{0}經驗時，透過幸運判定解鎖。 |
 | `@requires_total_level` | Requires {0} total level | 需要總等級{0} |
 | `@requires_higher_level` | Requires a higher {0} level. | 需要更高的{0}等級。 |
@@ -458,11 +458,11 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@opens_at_a_time` | Opens {0} at a time | 每次開啟{0}個 |
 | `@consume_charges` | Click to consume (+{0} charges) • Right-click for more | 點擊使用（+{0}充能）• 右鍵點擊查看更多 |
 | `@lamp_choose` | Choose a skill to receive XP from {0} lamps | 選擇一項技能，接收{0}盞經驗燈的經驗 |
-| `@future_task` | Future task {0} | 後續差事 {0} |
+| `@future_task` | Future task {0} | 後續委託 {0} |
 | `@train_instead` | Click to train {0} instead | 點擊改為訓練{0} |
 | `@kills_n` | Kills: {0} | 擊殺數：{0} |
-| `@raids_n` | Raids: {0} | 團本通關：{0} |
-| `@slay_masters_current` | Slay Masters — {0} is your current master | 獵殺大師——當前大師為{0} |
+| `@raids_n` | Raids: {0} | 突襲通關：{0} |
+| `@slay_masters_current` | Slay Masters — {0} is your current master | 獵殺大師——目前大師為 {0} |
 | `@saved_loadout_for` | Saved loadout for {0} | 已儲存{0}的裝備配置 |
 | `@remembers_loadout` | Remembers {0} and {1} for {2} | 為{2}記住裝備配置「{0}」與{1}經驗專注 |
 | `@no_weapon_in` | No weapon equipped in: {0}. Auto Loadout may pick a style with no weapon equipped — your character could arrive at combat unarmed. | {0}沒有裝備武器。自動裝備配置可能會選到沒有武器的風格——你的角色可能會空手進入戰鬥。 |
@@ -487,25 +487,25 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Simplified Chinese translation` | Simplified Chinese translation | 簡體中文翻譯 |
 | `Community extensions` | Community extensions | 社群擴充功能 |
 | `has died!` | has died! | 死亡了！ |
-| `unlocked the MAX CAPE!` | unlocked the MAX CAPE! | 解鎖了滿級披風！ |
-| `unlocked the TRIMMED MAX CAPE!` | unlocked the TRIMMED MAX CAPE! | 解鎖了已修邊滿級披風！ |
+| `unlocked the MAX CAPE!` | unlocked the MAX CAPE! | 解鎖了全能披風！ |
+| `unlocked the TRIMMED MAX CAPE!` | unlocked the TRIMMED MAX CAPE! | 解鎖了鑲邊全能披風！ |
 | `@rare_drop_chat` | received a rare drop: {0} from {1}! | 獲得了稀有掉落：來自{1}的{0}！ |
-| `@rare_raid_drop_chat` | received a rare raid drop: {0} from {1}! | 獲得了團本稀有掉落：來自{1}的{0}！ |
+| `@rare_raid_drop_chat` | received a rare raid drop: {0} from {1}! | 獲得了突襲稀有掉落：來自{1}的{0}！ |
 | `@collection_drop_chat` | New Collection! Received {0} as a {1} drop.{2} | 新收藏！獲得{1}掉落的{0}。{2} |
 | `@collection_milestone_chat` | New Collection! Received {0} as a {1} milestone.{2} | 新收藏！從{1}里程碑獲得{0}。{2} |
 | `@collection_chest_chat` | New Collection! Received {0} from a treasure chest.{1} | 新收藏！從寶箱獲得{0}。{1} |
-| `@collection_task_shiny_chat` | New Collection! Received a SHINY {0} from a task completion.{1} | 新收藏！完成差事時獲得閃光{0}。{1} |
-| `@collection_task_chat` | New Collection! Received {0} from a task completion.{1} | 新收藏！完成差事時獲得{0}。{1} |
+| `@collection_task_shiny_chat` | New Collection! Received a SHINY {0} from a task completion.{1} | 新收藏！完成委託時獲得閃光{0}。{1} |
+| `@collection_task_chat` | New Collection! Received {0} from a task completion.{1} | 新收藏！完成委託時獲得{0}。{1} |
 | `@collection_barter_chat` | New Collection! Received {0} from bartering.{1} | 新收藏！透過交易獲得{0}。{1} |
 | `@collection_plunder_chat` | New Collection! Received {0} from plundering.{1} | 新收藏！透過劫掠獲得{0}。{1} |
 | `@collection_quest_done_chat` | New Collection! Completed the quest: {0}.{1} | 新收藏！完成了任務：{0}。{1} |
 | `@quest_step_chat` | completed a quest step: {0} ({1}/{2}) | 完成了任務步驟：{0}（{1}/{2}） |
 | `@quest_done_chat` | completed the quest: {0}! | 完成了任務：{0}！ |
-| `@task_done_chat` | completed a task: {0} | 完成了差事：{0} |
+| `@task_done_chat` | completed a task: {0} | 完成了委託：{0} |
 | `@pet_chat` | received the {0} pet! | 獲得了{0}寵物！ |
 | `@shiny_pet_chat` | received the SHINY {0} pet! | 獲得了閃光{0}寵物！ |
 | `@cape_chat` | unlocked the {0} Cape! | 解鎖了{0}披風！ |
-| `@trimmed_cape_chat` | unlocked the Trimmed {0} Cape! | 解鎖了已修邊{0}披風！ |
+| `@trimmed_cape_chat` | unlocked the Trimmed {0} Cape! | 解鎖了鑲邊{0}披風！ |
 | `@unlocked_chat` | unlocked: {0} | 解鎖了：{0} |
 | `@shard_set_chat` | Completed the {0} set and received the {1}! | 集齊了全套{0}，獲得了{1}！ |
 | `@received_the_chat` | received the {0}! | 獲得了{0}！ |
@@ -549,11 +549,11 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Magic Force, fed by {role}. It is BOTH attack (your three Forces sum into the army's damage) and the wall for the enemy's magic lane: that lane's shield is Defense × {w} + Magic Force. With no magic player, the enemy's magic lane is walled by Defense alone.` | Magic Force, fed by {role}. It is BOTH attack (your three Forces sum into the army's damage) and the wall for the enemy's magic lane: that lane's shield is Defense × {w} + Magic Force. With no magic player, the enemy's magic lane is walled by Defense alone. | 魔法之力，由{role}供給。它同時是攻擊（你的三股力量相加即為軍隊的傷害）以及敵方魔法戰線的城牆：該戰線的盾牌 = 防禦 × {w} + 魔法之力。沒有魔法玩家時，敵方魔法戰線只靠防禦阻擋。 |
 | `Defense, fed by {role}. Pure protection with no attack value. Each point adds {w} shield to ALL three enemy lanes (melee, range and magic), so it softens every hit the army takes.` | Defense, fed by {role}. Pure protection with no attack value. Each point adds {w} shield to ALL three enemy lanes (melee, range and magic), so it softens every hit the army takes. | 防禦，由{role}供給。純粹的防護，沒有攻擊值。每點防禦會為全部三條敵方戰線（近戰、遠程和魔法）的盾牌各增加 {w}，因此能減輕軍隊受到的每一次打擊。 |
 | `+0.25% XP, +1% Quest chance, +0.05% Luck chance, +0.5% move speed each (shiny: +0.5% XP, +1% move speed)` | +0.25% XP, +1% Quest chance, +0.05% Luck chance, +0.5% move speed each (shiny: +0.5% XP, +1% move speed) | 每個 +0.25% 經驗、+1% 任務機率、+0.05% 幸運機率、+0.5% 移動速度（閃光：+0.5% 經驗、+1% 移動速度） |
-| `+1 to task-completion rewards` | +1 to task-completion rewards | +1 差事完成獎勵 |
-| `Adds +1 to task-completion rewards` | Adds +1 to task-completion rewards | 使差事完成獎勵 +1 |
-| `+1 reroll credit, skill credit and bloodcoin per task` | +1 reroll credit, skill credit and bloodcoin per task | 每個差事 +1 重抽點數、技能點數和血幣 |
-| `+1 barter reroll credit on Barter tasks` | +1 barter reroll credit on Barter tasks | +1 交易重抽點數（交易差事） |
-| `+1 Task Automater and Telescope roll per task` | +1 Task Automater and Telescope roll per task | 每個差事 +1 次差事自動器和望遠鏡判定 |
+| `+1 to task-completion rewards` | +1 to task-completion rewards | +1 委託完成獎勵 |
+| `Adds +1 to task-completion rewards` | Adds +1 to task-completion rewards | 使委託完成獎勵 +1 |
+| `+1 reroll credit, skill credit and bloodcoin per task` | +1 reroll credit, skill credit and bloodcoin per task | 每個委託 +1 重抽點數、技能點數和血幣 |
+| `+1 barter reroll credit on Barter tasks` | +1 barter reroll credit on Barter tasks | +1 交易重抽點數（交易委託） |
+| `+1 Task Automater and Telescope roll per task` | +1 Task Automater and Telescope roll per task | 每個委託 +1 次委託自動器與望遠鏡判定 |
 | `Spirit per charge` | Spirit per charge | 精神（每次充能） |
 | `Rare drop from slay mobs.` | Rare drop from slay mobs. | 來自獵殺怪物的稀有掉落。 |
 | `Rare drop from slay mobs. Each mob drops it once.` | Rare drop from slay mobs. Each mob drops it once. | 來自獵殺怪物的稀有掉落。每隻怪掉落一次。 |
@@ -564,7 +564,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Common Drops (2x quantity)` | Common Drops (2x quantity) | 普通掉落（2x數量） |
 | `Drops once per mob` | Drops once per mob | 每種怪物掉落一次 |
 | `Rolls every kill` | Rolls every kill | 每次擊殺都判定 |
-| `Lucky skilling tasks: 2x XP, 2x rewards, no fails. Lucky slay tasks: 2x Slay and focus XP. Lucky XP also goes to Luck.` | Lucky skilling tasks: 2x XP, 2x rewards, no fails. Lucky slay tasks: 2x Slay and focus XP. Lucky XP also goes to Luck. | 幸運技能差事：2x經驗、2x獎勵、不會失敗。幸運獵殺差事：2x獵殺與練功重點經驗。幸運差事的經驗也會計入幸運。 |
+| `Lucky skilling tasks: 2x XP, 2x rewards, no fails. Lucky slay tasks: 2x Slay and focus XP. Lucky XP also goes to Luck.` | Lucky skilling tasks: 2x XP, 2x rewards, no fails. Lucky slay tasks: 2x Slay and focus XP. Lucky XP also goes to Luck. | 幸運技能委託：2x 經驗、2x 獎勵、不會失敗。幸運獵殺委託：2x 獵殺與練功重點經驗。幸運委託的經驗也會計入幸運。 |
 | `40% chance a hit strikes again for 40% damage. The extra strike rolls to hit.` | 40% chance a hit strikes again for 40% damage. The extra strike rolls to hit. | 每次命中有40%機率以40%傷害再次打擊。額外打擊需進行命中判定。 |
 | `45% chance a hit strikes again for 55% damage. The extra strike rolls to hit.` | 45% chance a hit strikes again for 55% damage. The extra strike rolls to hit. | 每次命中有45%機率以55%傷害再次打擊。額外打擊需進行命中判定。 |
 | `50% chance a hit strikes again for 70% damage. The extra strike rolls to hit.` | 50% chance a hit strikes again for 70% damage. The extra strike rolls to hit. | 每次命中有50%機率以70%傷害再次打擊。額外打擊需進行命中判定。 |
@@ -574,18 +574,18 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Always strike the lowest slash-defence enemy. 70% chance a hit cleaves: every enemy, the target included, takes 40% of the damage.` | Always strike the lowest slash-defence enemy. 70% chance a hit cleaves: every enemy, the target included, takes 40% of the damage. | 始終打擊揮砍防禦最低的敵人。每次命中有70%機率劈砍：包括目標在內的每個敵人受到40%的傷害。 |
 | `Always strike the lowest magic-defence enemy. 70% chance a hit bursts: every enemy, the target included, takes 40% of the damage.` | Always strike the lowest magic-defence enemy. 70% chance a hit bursts: every enemy, the target included, takes 40% of the damage. | 始終打擊魔法防禦最低的敵人。每次命中有70%機率爆裂：包括目標在內的每個敵人受到40%的傷害。 |
 | `Always strike the weakest stab-defence enemy. Each consecutive hit on the same target adds +80% damage, up to 3 stacks. Switching targets keeps half your stacks, rounded down.` | Always strike the weakest stab-defence enemy. Each consecutive hit on the same target adds +80% damage, up to 3 stacks. Switching targets keeps half your stacks, rounded down. | 始終打擊刺擊防禦最弱的敵人。對同一目標的每次連續命中增加+80%傷害，最多3層。切換目標時保留一半層數（無條件捨去）。 |
-| `Combat resource that drains 2 per attack you make and 1 per damaging hit you take. While above 0 it boosts all combat stats by 10% (up to 30% with pets and capes). Kills restore +10% of max (min 3), more with Spirit Conduit alms unlocks.` | Combat resource that drains 2 per attack you make and 1 per damaging hit you take. While above 0 it boosts all combat stats by 10% (up to 30% with pets and capes). Kills restore +10% of max (min 3), more with Spirit Conduit alms unlocks. | 一種戰鬥資源，你每次攻擊消耗2點，每受到一次傷害命中消耗1點。高於0時使所有戰鬥屬性提升10%（搭配寵物和披風最高30%）。擊殺可恢復最大值的+10%（最低3點），通過精神導管施捨解鎖後恢復更多。 |
+| `Combat resource that drains 2 per attack you make and 1 per damaging hit you take. While above 0 it boosts all combat stats by 10% (up to 30% with pets and capes). Kills restore +10% of max (min 3), more with Spirit Conduit alms unlocks.` | Combat resource that drains 2 per attack you make and 1 per damaging hit you take. While above 0 it boosts all combat stats by 10% (up to 30% with pets and capes). Kills restore +10% of max (min 3), more with Spirit Conduit alms unlocks. | 一種戰鬥資源，你每次攻擊消耗2點，每受到一次傷害命中消耗1點。高於0時使所有戰鬥屬性提升10%（搭配寵物和披風最高30%）。擊殺可恢復最大值的+10%（最低3點），透過精神導管奉獻解鎖後恢復更多。 |
 | `Each action can complete a random step on one of your treasure scrolls. Pairs with Bard.` | Each action can complete a random step on one of your treasure scrolls. Pairs with Bard. | 每次行動都可能隨機完成你某張藏寶卷軸上的一個步驟。與吟遊搭配。 |
-| `Each rolled task has a small chance to be Lucky. Lucky skilling tasks: 2x XP, 2x rewards, no failed actions. Lucky slay tasks: 2x Slay XP and 2x combat XP for your training focus. Lucky XP also goes to Luck.` | Each rolled task has a small chance to be Lucky. Lucky skilling tasks: 2x XP, 2x rewards, no failed actions. Lucky slay tasks: 2x Slay XP and 2x combat XP for your training focus. Lucky XP also goes to Luck. | 每個抽取的差事都有小機率成為幸運差事。幸運技能差事：2x經驗、2x獎勵、不會有失敗動作。幸運獵殺差事：2x獵殺經驗及2x練功重點的戰鬥經驗。幸運差事的經驗也會計入幸運。 |
-| `Trained by dealing damage in Dungeons (combat raids): 0.5x to 1.75x the damage as XP by tier, plus a bonus for each cleared run. No other skill trains in a Dungeon.` | Trained by dealing damage in Dungeons (combat raids): 0.5x to 1.75x the damage as XP by tier, plus a bonus for each cleared run. No other skill trains in a Dungeon. | 透過在地牢（戰鬥團本）內造成傷害來訓練：依階位獲得所造成傷害0.5x至1.75x的經驗，每通關一輪還有額外獎勵。沒有其他技能能在地牢中訓練。 |
-| `A shop of six slots, rerolled with barter reroll credits. A reroll costs 10. You earn 2 credits for every Barter task you finish.` | A shop of six slots, rerolled with barter reroll credits. A reroll costs 10. You earn 2 credits for every Barter task you finish. | 一間有六個欄位的商店，用交易重抽點數重抽。一次重抽花費 10 點。你每完成一個交易差事得 2 點。 |
+| `Each rolled task has a small chance to be Lucky. Lucky skilling tasks: 2x XP, 2x rewards, no failed actions. Lucky slay tasks: 2x Slay XP and 2x combat XP for your training focus. Lucky XP also goes to Luck.` | Each rolled task has a small chance to be Lucky. Lucky skilling tasks: 2x XP, 2x rewards, no failed actions. Lucky slay tasks: 2x Slay XP and 2x combat XP for your training focus. Lucky XP also goes to Luck. | 每個抽取的委託都有小機率成為幸運委託。幸運技能委託：2x 經驗、2x 獎勵、不會有失敗動作。幸運獵殺委託：2x 獵殺經驗及 2x 練功重點的戰鬥經驗。幸運委託的經驗也會計入幸運。 |
+| `Trained by dealing damage in Dungeons (combat raids): 0.5x to 1.75x the damage as XP by tier, plus a bonus for each cleared run. No other skill trains in a Dungeon.` | Trained by dealing damage in Dungeons (combat raids): 0.5x to 1.75x the damage as XP by tier, plus a bonus for each cleared run. No other skill trains in a Dungeon. | 透過在地牢（戰鬥突襲）內造成傷害來訓練：依階位獲得所造成傷害 0.5x 至 1.75x 的經驗，每通關一輪還有額外獎勵。沒有其他技能能在地牢中訓練。 |
+| `A shop of six slots, rerolled with barter reroll credits. A reroll costs 10. You earn 2 credits for every Barter task you finish.` | A shop of six slots, rerolled with barter reroll credits. A reroll costs 10. You earn 2 credits for every Barter task you finish. | 一間有六個欄位的商店，用交易重抽點數重抽。一次重抽花費 10 點。你每完成一個交易委託可得 2 點。 |
 | `Extra healing from each food item eaten and each successful skilling action.` | Extra healing from each food item eaten and each successful skilling action. | 每次進食及每次成功的技能動作獲得的額外治療。 |
-| `Slay tasks reward slay skill credits and bloodcoins on completion.` | Slay tasks reward slay skill credits and bloodcoins on completion. | 獵殺差事完成時獎勵獵殺技能點數和血幣。 |
+| `Slay tasks reward slay skill credits and bloodcoins on completion.` | Slay tasks reward slay skill credits and bloodcoins on completion. | 獵殺委託完成時會獎勵獵殺技能點數和血幣。 |
 | `@spirit_mod_base` | (base {0}x with any spirit, {1}x at 0 spirit) | （有任何精神時基礎{0}x，精神為0時{1}x） |
 | `@spirit_pot_when` | Used below {0}% Spirit in combat | 戰鬥中精神低於{0}%時使用 |
 | `@potion_eff_levels` | effective {0} levels | {0}有效等級 |
-| `@effect_qty_range` | Effect: {0} per task | 效果：每個差事 {0} |
-| `@effect_luck_lever` | Effect: Lucky chance (skilling tasks only; slay tasks ignore this lever): {0} → {1} | 效果：幸運機率（僅限技能差事；獵殺差事不受此拉桿影響）：{0} → {1} |
+| `@effect_qty_range` | Effect: {0} per task | 效果：每個委託 {0} |
+| `@effect_luck_lever` | Effect: Lucky chance (skilling tasks only; slay tasks ignore this lever): {0} → {1} | 效果：幸運機率（僅限技能委託；獵殺委託不受此拉桿影響）：{0} → {1} |
 | `@b:eff_lv_atk_move` | +{0} effective level (attack + move speed) | +{0}有效等級（攻擊速度+移動速度） |
 | `@b:spirit_mod` | +{0}x spirit modifier | +{0}x 精神加成 |
 | `@b:hp_food_action` | +1 HP per food and skilling action | 每次進食與技能動作 +1 生命值 |
@@ -1011,7 +1011,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `The hearth cook shows you how to keep fish from drying out.` | The hearth cook shows you how to keep fish from drying out. | 爐灶旁的廚子教你如何不讓魚肉變乾。 |
 | `Feed the mill workers` | Feed the mill workers | 為磨坊工人做飯 |
 | `You cook for a crew of twenty. Nothing comes back burned.` | You cook for a crew of twenty. Nothing comes back burned. | 你為二十人的隊伍做飯。沒有一道菜因燒焦被退回。 |
-| `Cook on the tidefield spit` | Cook on the tidefield spit | 在潮原烤架上烹飪 |
+| `Cook on the tidefield spit` | Cook on the tidefield spit | 在潮田烤架上烹飪 |
 | `The fishwife's cousin tastes your work and sends word up the coast.` | The fishwife's cousin tastes your work and sends word up the coast. | 賣魚婦的表親嚐了你的手藝，便沿著海岸傳話出去。 |
 | `Cook one perfect fillet` | Cook one perfect fillet | 烹調一片完美的魚排 |
 | `One fillet, cooked through, still soft. You eat it yourself.` | One fillet, cooked through, still soft. You eat it yourself. | 一片魚排，熟透卻仍軟嫩。你自己把它吃了。 |
@@ -1198,7 +1198,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `You take it apart one branch at a time.` | You take it apart one branch at a time. | 你一根枝幹一根枝幹地把它拆解。 |
 | `Climb to the pinnacle` | Climb to the pinnacle | 攀上頂峰 |
 | `You reach the top without stopping. The captain sends trainers and a culling knife. 'Fit to hunt anything.'` | You reach the top without stopping. The captain sends trainers and a culling knife. 'Fit to hunt anything.' | 你一口氣登上頂端。隊長送來一雙訓練鞋和一把剔除小刀。「足以獵殺任何東西了。」 |
-| `Mastery: Luck and Alms` | Mastery: Luck and Alms | 精通：幸運與施捨 |
+| `Mastery: Luck and Alms` | Mastery: Luck and Alms | 精通：幸運與奉獻 |
 | `An almoner believes fortune follows the generous. Spend a day proving it.` | An almoner believes fortune follows the generous. Spend a day proving it. | 一位賑濟官相信好運會眷顧慷慨之人。花一天來證明這點吧。 |
 | `Meet the almoner` | Meet the almoner | 與賑濟官會面 |
 | `'Give freely and luck finds you. Most people never test it. Come and test it.'` | 'Give freely and luck finds you. Most people never test it. Come and test it.' | 「慷慨施予，好運自會找上你。大多數人從沒試過。來試試吧。」 |
@@ -1222,29 +1222,29 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `The harbour master had run short. The dockhands cheer.` | The harbour master had run short. The dockhands cheer. | 港務長手頭拮据。碼頭工人們歡呼起來。 |
 | `Buy out a poor trader` | Buy out a poor trader | 買下窮商販的全部貨物 |
 | `You buy her last fish at full price. She swears it will bring you luck.` | You buy her last fish at full price. She swears it will bring you luck. | 你以全價買下她最後的魚。她發誓這會為你帶來好運。 |
-| `Give at the great market` | Give at the great market | 在大市集施捨 |
+| `Give at the great market` | Give at the great market | 在大市集奉獻 |
 | `You give away a purse at the market and win a raffle on the way out. The almoner sends a charm and a censer.` | You give away a purse at the market and win a raffle on the way out. The almoner sends a charm and a censer. | 你在市集送出一袋錢，離開時卻抽中了獎。賑濟官送來一個護身符和一座香爐。 |
 | `Mastery: Delve and Fortify` | Mastery: Delve and Fortify | 精通：探淵與築壘 |
-| `A raid veteran wants every dungeon and Fortress wave run from the start.` | A raid veteran wants every dungeon and Fortress wave run from the start. | 一位突襲老兵要你從頭挑戰每座地牢與護手的每一波。 |
+| `A raid veteran wants every dungeon and Fortress wave run from the start.` | A raid veteran wants every dungeon and Fortress wave run from the start. | 一位突襲老兵要你從頭挑戰每座地牢與堡壘的每一波。 |
 | `Meet the raid veteran` | Meet the raid veteran | 與突襲老兵會面 |
 | `'You run the hardest raids with your eyes shut. Open them. Start from the first dungeon.'` | 'You run the hardest raids with your eyes shut. Open them. Start from the first dungeon.' | 「你閉著眼都能打最難的突襲。睜開眼吧。從第一座地牢開始。」 |
 | `Hear the delvers' stories` | Hear the delvers' stories | 聆聽探淵者的故事 |
 | `Old delvers trade stories of the first dungeon. You learn a route you never knew.` | Old delvers trade stories of the first dungeon. You learn a route you never knew. | 老探淵者們交換著第一座地牢的故事。你學到了一條從不知道的路線。 |
 | `You clear it using the old route. It is faster than yours.` | You clear it using the old route. It is faster than yours. | 你按照那條舊路線通關。它比你的更快。 |
-| `Hold the Fortress for 20 waves` | Hold the Fortress for 20 waves | 在護手中堅守 20 波 |
+| `Hold the Fortress for 20 waves` | Hold the Fortress for 20 waves | 在堡壘中堅守 20 波 |
 | `You hold the walls with plain supplies. Twenty waves, no losses.` | You hold the walls with plain supplies. Twenty waves, no losses. | 你憑著普通的補給守住城牆。二十波，零損失。 |
-| `Restock near the Fortress` | Restock near the Fortress | 在護手附近補給 |
-| `You restock and swap stories with the Fortress crews.` | You restock and swap stories with the Fortress crews. | 你補齊物資，與護手的守軍交換故事。 |
+| `Restock near the Fortress` | Restock near the Fortress | 在堡壘附近補給 |
+| `You restock and swap stories with the Fortress crews.` | You restock and swap stories with the Fortress crews. | 你補齊物資，與堡壘的守軍交換故事。 |
 | `Patch your raid gear` | Patch your raid gear | 修補你的突襲裝備 |
 | `Torn straps, cracked buckles. You fix them all yourself.` | Torn straps, cracked buckles. You fix them all yourself. | 撕裂的皮帶，破裂的扣環。你親手把它們全修好了。 |
 | `You lead the party and let them set the pace.` | You lead the party and let them set the pace. | 你帶領隊伍，卻讓他們決定步調。 |
-| `Hold the Fortress for 40 waves` | Hold the Fortress for 40 waves | 在護手中堅守 40 波 |
+| `Hold the Fortress for 40 waves` | Hold the Fortress for 40 waves | 在堡壘中堅守 40 波 |
 | `Forty waves. Your deposits never stop.` | Forty waves. Your deposits never stop. | 四十波。你的補給投放從未間斷。 |
 | `Plan the Savage run` | Plan the Savage run | 規劃野蠻地牢之行 |
 | `The veteran's notes cover every room. You add a few of your own.` | The veteran's notes cover every room. You add a few of your own. | 老兵的筆記涵蓋了每個房間。你補上了幾條自己的心得。 |
 | `Clear a Savage Dungeon` | Clear a Savage Dungeon | 通關野蠻地牢 |
 | `The Savage Dungeon goes the way the notes said it would.` | The Savage Dungeon goes the way the notes said it would. | 野蠻地牢的進展正如筆記所說。 |
-| `Hold the Fortress for 60 waves` | Hold the Fortress for 60 waves | 在護手中堅守 60 波 |
+| `Hold the Fortress for 60 waves` | Hold the Fortress for 60 waves | 在堡壘中堅守 60 波 |
 | `Sixty waves. The walls hold because you planned them to.` | Sixty waves. The walls hold because you planned them to. | 六十波。城牆屹立不倒，因為你早已如此規劃。 |
 | `Clear a Fell Dungeon` | Clear a Fell Dungeon | 通關殘暴地牢 |
 | `You clear the Fell Dungeon from first room to last. The veteran sends a skull and a fortification.` | You clear the Fell Dungeon from first room to last. The veteran sends a skull and a fortification. | 你從第一個房間到最後一個房間，通關了殘暴地牢。老兵送來一顆頭骨和一件壁壘。 |
@@ -1257,7 +1257,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `The obelisk gives freely to someone who asks properly.` | The obelisk gives freely to someone who asks properly. | 對懂得好好請求的人，方尖碑毫不吝嗇。 |
 | `Work the underground` | Work the underground | 在地下世界行動 |
 | `You take what you came for and leave no trace.` | You take what you came for and leave no trace. | 你取走了要的東西，不留一絲痕跡。 |
-| `Trade at the grand market` | Trade at the grand market | 在大集市交易 |
+| `Trade at the grand market` | Trade at the grand market | 在大市集交易 |
 | `Every stall gives you its best price.` | Every stall gives you its best price. | 每個攤位都給了你最好的價格。 |
 | `Forge at the great foundry` | Forge at the great foundry | 在大鑄造廠鍛造 |
 | `The foundry's masters stop to watch you work.` | The foundry's masters stop to watch you work. | 鑄造廠的師傅們停下手來看你工作。 |
@@ -1334,7 +1334,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@mv_globes` | Globes of Skills: +{0}% (+{1} steps/sec) | 技能晶球: +{0}% (+{1} 步/秒) |
 | `@mv_quest_cape` | Quest Cape: +{0}% (+{1} steps/sec) | 任務披風: +{0}% (+{1} 步/秒) |
 | `@crit_pct_globes` | Globes of Skills: {0}% | 技能晶球：{0}% |
-| `@all_skills_lv` | All Skills Lv {0} | 所有技能 Lv {0} |
+| `@all_skills_lv` | All Skills Lv {0} | 所有技能等級 {0} |
 | `@b:auto_process` | +{0}% auto-process chance | +{0}% 自動加工機率 |
 | `@b:auto_bank` | +{0}% auto-bank chance | +{0}% 自動存入銀行機率 |
 | `@b:min_hit` | +{0} min hit | +{0} 最小傷害 |
@@ -1418,28 +1418,28 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Mastery: The Ancient Trial` | Mastery: The Ancient Trial | 精通：遠古試煉 |
 | `'The First Globe was for the trials. The second is for what nobody taught you.'` | 'The First Globe was for the trials. The second is for what nobody taught you.' | 「第一顆晶球是為了這些試煉。第二顆，則是為了沒人教過你的東西。」 |
 | `Lucky Stamp` | Lucky Stamp | 幸運印章 |
-| `Make this task lucky` | Make this task lucky | 將這個差事設為幸運差事 |
+| `Make this task lucky` | Make this task lucky | 將這個委託設為幸運委託 |
 | `One stamp per day. A new one comes at 00:00 UTC.` | One stamp per day. A new one comes at 00:00 UTC. | 每天一枚印章。新印章於 00:00 UTC 發放。 |
 | `Use the Lucky Stamp?` | Use the Lucky Stamp? | 要使用幸運印章嗎？ |
 | `Stamp` | Stamp | 蓋章 |
 | `+10% movement speed Held while every quest is completed` | +10% movement speed Held while every quest is completed | 移動速度 +10% 僅在所有任務皆完成時才能持有 |
 | `Reset Lucky Stamp` | Reset Lucky Stamp | 重置幸運印章 |
-| `The masters wait at the dungeon mouth and press a wax seal into your hand. 'Once a day it makes a task lucky. The next trial is further out.'` | The masters wait at the dungeon mouth and press a wax seal into your hand. 'Once a day it makes a task lucky. The next trial is further out.' | 大師們在地牢入口等候，把一枚火漆印章塞到你手裡。「每天一次，它能讓一個差事變得幸運。下一場試煉在更遠的地方。」 |
-| `Once a day, make one queued task lucky. A new stamp comes at 00:00 UTC.` | Once a day, make one queued task lucky. A new stamp comes at 00:00 UTC. | 每天一次，將佇列中的一個差事設為幸運差事。新印章於 00:00 UTC 發放。 |
-| `Task cancelled. Dying costs the same as skipping it, but you had no reroll credits, so it was free.` | Task cancelled. Dying costs the same as skipping it, but you had no reroll credits, so it was free. | 差事已取消。死亡的代價與跳過差事相同，但你沒有重抽點數，所以沒有花費。 |
-| `@death_cost_full` | Task cancelled. Dying costs the same as skipping it: {0} reroll credits. | 差事已取消。死亡的代價與跳過差事相同：{0} 重抽點數。 |
-| `@death_cost_partial` | Task cancelled. Dying costs the same as skipping it, so your last reroll credits ({0}) were spent. | 差事已取消。死亡的代價與跳過差事相同，因此花掉了你剩餘的重抽點數（{0}）。 |
-| `@death_cost_popup` | Task cancelled: -{0} reroll credits | 差事已取消：重抽點數 -{0} |
+| `The masters wait at the dungeon mouth and press a wax seal into your hand. 'Once a day it makes a task lucky. The next trial is further out.'` | The masters wait at the dungeon mouth and press a wax seal into your hand. 'Once a day it makes a task lucky. The next trial is further out.' | 大師們在地牢入口等候，把一枚火漆印章塞到你手裡。「每天一次，它能讓一個委託變得幸運。下一場試煉在更遠的地方。」 |
+| `Once a day, make one queued task lucky. A new stamp comes at 00:00 UTC.` | Once a day, make one queued task lucky. A new stamp comes at 00:00 UTC. | 每天一次，將佇列中的一個委託設為幸運委託。新印章於 00:00 UTC 發放。 |
+| `Task cancelled. Dying costs the same as skipping it, but you had no reroll credits, so it was free.` | Task cancelled. Dying costs the same as skipping it, but you had no reroll credits, so it was free. | 委託已取消。死亡的代價與跳過委託相同，但你沒有重抽點數，所以沒有花費。 |
+| `@death_cost_full` | Task cancelled. Dying costs the same as skipping it: {0} reroll credits. | 委託已取消。死亡的代價與跳過委託相同：{0} 重抽點數。 |
+| `@death_cost_partial` | Task cancelled. Dying costs the same as skipping it, so your last reroll credits ({0}) were spent. | 委託已取消。死亡的代價與跳過委託相同，因此花掉了你剩餘的重抽點數（{0}）。 |
+| `@death_cost_popup` | Task cancelled: -{0} reroll credits | 委託已取消：重抽點數 -{0} |
 | `Bounty Seal` | Bounty Seal | 獎賞封印 |
 | `Master's Writ` | Master's Writ | 大師手令 |
 | `Fourth Option` | Fourth Option | 第四選項 |
-| `@fourth_option_chance` | {0}% chance of a fourth task on each new queue row | 佇列中每個新列有 {0}% 機率出現第四個差事 |
-| `Once a day, double one queued task. A new seal comes at 00:00 UTC.` | Once a day, double one queued task. A new seal comes at 00:00 UTC. | 每天一次，將佇列中的一個差事翻倍。新封印於 00:00 UTC 發放。 |
-| `Once a day, write one queued task yourself. A new writ comes at 00:00 UTC.` | Once a day, write one queued task yourself. A new writ comes at 00:00 UTC. | 每天一次，親自為佇列寫入一個差事。新的手令於 00:00 UTC 發放。 |
+| `@fourth_option_chance` | {0}% chance of a fourth task on each new queue row | 佇列中每個新列有 {0}% 機率出現第四個委託 |
+| `Once a day, double one queued task. A new seal comes at 00:00 UTC.` | Once a day, double one queued task. A new seal comes at 00:00 UTC. | 每天一次，將佇列中的一個委託翻倍。新封印於 00:00 UTC 發放。 |
+| `Once a day, write one queued task yourself. A new writ comes at 00:00 UTC.` | Once a day, write one queued task yourself. A new writ comes at 00:00 UTC. | 每天一次，親自為佇列寫入一個委託。新的手令於 00:00 UTC 發放。 |
 | `One seal per day. A new one comes at 00:00 UTC.` | One seal per day. A new one comes at 00:00 UTC. | 每天一枚封印。新封印於 00:00 UTC 發放。 |
 | `One writ per day. A new one comes at 00:00 UTC.` | One writ per day. A new one comes at 00:00 UTC. | 每天一張手令。新的手令於 00:00 UTC 發放。 |
-| `Double this task` | Double this task | 將這個差事翻倍 |
-| `Replace this task with one you choose` | Replace this task with one you choose | 將這個差事替換為你選擇的差事 |
+| `Double this task` | Double this task | 將這個委託翻倍 |
+| `Replace this task with one you choose` | Replace this task with one you choose | 將這個委託替換為你選擇的委託 |
 | `Twice the kills: 2x XP and 2x loot` | Twice the kills: 2x XP and 2x loot | 擊殺數翻倍：2 倍經驗、2 倍戰利品 |
 | `Twice the quantity: 2x XP and 2x rewards` | Twice the quantity: 2x XP and 2x rewards | 數量翻倍：2 倍經驗、2 倍獎勵 |
 | `Any activity you have the level for, at any place you have discovered` | Any activity you have the level for, at any place you have discovered | 任意等級達標的活動，任意已探索的地點 |
@@ -1450,16 +1450,16 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Doubled by the Bounty Seal` | Doubled by the Bounty Seal | 已由獎賞封印翻倍 |
 | `Written with the Master's Writ` | Written with the Master's Writ | 由大師手令寫入 |
 | `Replaces` | Replaces | 替換 |
-| `This replaces a lucky task.` | This replaces a lucky task. | 這將替換一個幸運差事。 |
+| `This replaces a lucky task.` | This replaces a lucky task. | 這將替換一個幸運委託。 |
 | `Write` | Write | 寫入 |
 | `Place` | Place | 地點 |
 | `Pick an activity` | Pick an activity | 選擇一項活動 |
-| `Nothing to write yet. Discover more of the map first.` | Nothing to write yet. Discover more of the map first. | 尚無可寫入的差事。請先探索更多地圖。 |
+| `Nothing to write yet. Discover more of the map first.` | Nothing to write yet. Discover more of the map first. | 尚無可寫入的委託。請先探索更多地圖。 |
 | `The queue moved. Open the writ again on the row you want.` | The queue moved. Open the writ again on the row you want. | 佇列已變動。請在想要的列上重新開啟手令。 |
 | `Today's writ is already used.` | Today's writ is already used. | 今日的手令已使用。 |
-| `That task cannot be written.` | That task cannot be written. | 無法寫入該差事。 |
-| `The masters press a gold seal into your hand. 'Once a day it doubles a task. Next, the masters want to see you under pressure.'` | The masters press a gold seal into your hand. 'Once a day it doubles a task. Next, the masters want to see you under pressure.' | 大師們把一枚金色封印塞到你手裡。「每天一次，它能讓一個差事翻倍。接下來，大師們想看看你在壓力下的表現。」 |
-| `The masters hand you a blank writ and a quill. 'Once a day, write the task yourself. The last two trials are where the globes are kept.'` | The masters hand you a blank writ and a quill. 'Once a day, write the task yourself. The last two trials are where the globes are kept.' | 大師們遞給你一張空白手令和一支羽毛筆。「每天一次，差事由你自己來寫。那兩顆晶球，就放在最後兩場試煉裡。」 |
+| `That task cannot be written.` | That task cannot be written. | 無法寫入該委託。 |
+| `The masters press a gold seal into your hand. 'Once a day it doubles a task. Next, the masters want to see you under pressure.'` | The masters press a gold seal into your hand. 'Once a day it doubles a task. Next, the masters want to see you under pressure.' | 大師們把一枚金色封印塞到你手裡。「每天一次，它能讓一個委託翻倍。接下來，大師們想看看你在壓力下的表現。」 |
+| `The masters hand you a blank writ and a quill. 'Once a day, write the task yourself. The last two trials are where the globes are kept.'` | The masters hand you a blank writ and a quill. 'Once a day, write the task yourself. The last two trials are where the globes are kept.' | 大師們遞給你一張空白手令和一支羽毛筆。「每天一次，委託由你自己來寫。那兩顆晶球，就放在最後兩場試煉裡。」 |
 | `The masters wait at the dungeon mouth with a glass globe and a hand of four cards. 'The First Globe holds every trial so far. The cards mean some days you get one more choice.'` | The masters wait at the dungeon mouth with a glass globe and a hand of four cards. 'The First Globe holds every trial so far. The cards mean some days you get one more choice.' | 大師們帶著一顆玻璃球和四張牌，在地牢入口等候。「第一顆晶球承載了至今為止的每一場試煉。這些牌代表有些日子你會多一個選擇。」 |
 | `Reset Seal + Writ` | Reset Seal + Writ | 重置封印 + 手令 |
 | `Fourth Option Rows` | Fourth Option Rows | 第四選項列 |
@@ -1468,7 +1468,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Ready today` | Ready today | 今日已就緒 |
 | `Used today. A new one comes at 00:00 UTC.` | Used today. A new one comes at 00:00 UTC. | 今日已使用。將於 00:00 UTC 恢復。 |
 | `Made lucky by the Lucky Stamp` | Made lucky by the Lucky Stamp | 已由幸運印章變為幸運 |
-| `One daily tool per task.` | One daily tool per task. | 每個任務只能使用一種每日工具。 |
+| `One daily tool per task.` | One daily tool per task. | 每個委託只能使用一種每日工具。 |
 | `Unknown item` | Unknown item | 未知物品 |
 | `You do not have one of those in the bank` | You do not have one of those in the bank | 你的銀行裡沒有這件物品 |
 | `Item is not gem-upgraded` | Item is not gem-upgraded | 該物品沒有寶石強化 |
@@ -1477,11 +1477,11 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Walk there` | Walk there | 前往路程 |
 | `Bank trip` | Bank trip | 銀行路程 |
 | `Just for this writ. Free: no credits, and your Skill Customization stays as it is.` | Just for this writ. Free: no credits, and your Skill Customization stays as it is. | 僅限本次手令。免費：不花費點數，你的技能自訂保持不變。 |
-| `Task Type switched back to Skilling.` | Task Type switched back to Skilling. | 差事類型已切換回技能。 |
+| `Task Type switched back to Skilling.` | Task Type switched back to Skilling. | 委託類型已切換回技能。 |
 | `@death_gold_full` | Dying also cost {0} gold ({1} per total level). | 死亡還花費了{0}金幣（總等級每級{1}）。 |
 | `@death_gold_partial` | Dying also cost your last {0} gold. | 死亡還花光了你最後的{0}金幣。 |
 | `@death_gold_popup` | Death cost: -{0} gold | 死亡代價：金幣 -{0} |
-| `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | 死亡會取消你死亡時的那個差事，並消耗與跳過它相同的重抽點數（不足時扣光剩餘點數），外加總等級每級{0}金幣。差事類型也會切換回技能，新增的那一列是不會成為幸運差事的技能差事。佇列的其餘部分不受影響。 |
+| `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | 死亡會取消你死亡時的那個委託，並消耗與跳過它相同的重抽點數（不足時扣光剩餘點數），外加總等級每級 {0} 金幣。委託類型也會切換回技能，新增的那一列是不會成為幸運委託的技能委託。佇列的其餘部分不受影響。 |
 | `UTC Clock` | UTC Clock | UTC 時鐘 |
 | `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | 在聊天面板上顯示伺服器時間（UTC）。每日道具和節日尋寶目標在 00:00 UTC 重置。 |
 | `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | 每日道具和節日尋寶目標在 00:00 UTC 重置。 |
@@ -1493,8 +1493,8 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@requires_clauses` | Requires {0} | 需要{0} |
 | `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | 當前：-{0}%（活力有效等級 {1}） |
 | `@cur_spirit` | Current: {0}x ({1}/{2} sources) | 當前：{0}x（{1}/{2} 個來源） |
-| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | 當全部 {0} 個技能都獲得已修邊披風時解鎖 |
-| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | {0}修邊技能披風 |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | 當全部 {0} 個技能都獲得鑲邊披風時解鎖 |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | {0}鑲邊技能披風 |
 | `@skill_cape_of` | {0} Skill Cape | {0}技能披風 |
 | `@skill_tree_of` | {0} Skill Tree | {0}天賦樹 |
 | `@status_tag` | {0} ({1}) | {0}（{1}） |
@@ -1510,18 +1510,18 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@weapon_only` | {0} ({1} only) | {0}（僅限 {1}） |
 | `@weapon_any` | {0} (Any weapon) | {0}（任意武器） |
 | `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, other {+# 次寶箱擲骰}} |
-| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, other {持續 # 個差事}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, other {持續 # 個委託}} |
 | `@at_eff_level` | {0}, at effective level {1} | {0}（有效等級 {1}） |
 | `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% 閃避攻擊機率 |
 | `@fog_walking` | +{0} px walking fog radius | +{0} px 步行迷霧揭示半徑 |
 | `@fog_arrival` | +{0} px arrival fog radius | +{0} px 抵達節點迷霧揭示半徑 |
 | `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | 每階最多 {0} 張卷軸（探索工具：{1}/{2}） |
-| `@luck_per_level` | +{0}% lucky task chance per level | 每級 +{0}% 幸運差事機率 |
+| `@luck_per_level` | +{0}% lucky task chance per level | 每級 +{0}% 幸運委託機率 |
 | `@luck_current` | Current: {0} x {1}% = +{2}% | 當前：{0} × {1}% = +{2}% |
-| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | 完成 T{0} 技能差事時掉落（1/{1}，之後閃光版 1/{2}） |
-| `@telescope_src` | From T{0} skilling task completions (1/{1}) | 完成 T{0} 技能差事時掉落（1/{1}） |
-| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% 來自劫掠、吟遊、寶箱、交易、團本和怪物掉落的金幣 |
-| `@alms_level_n` | Alms Level {0} | 施捨等級 {0} |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | 完成 T{0} 技能委託時掉落（1/{1}，之後閃光版 1/{2}） |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | 完成 T{0} 技能委託時掉落（1/{1}） |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% 來自劫掠、吟遊、寶箱、交易、突襲和怪物掉落的金幣 |
+| `@alms_level_n` | Alms Level {0} | 奉獻等級 {0} |
 | `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% 戰鬥經驗 / +{2}% 暴擊率 / +{3}% 暴擊傷害 |
 | `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% 全部經驗 / +{2}% 移動速度（+1 行動來源） |
 | `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% 全部經驗 / -{2}秒行動時長 / +{3}% 移動速度（+1 行動來源） |
@@ -1562,16 +1562,16 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `tap again` | tap again | 再次點按 |
 | `unique roles` | unique roles | 角色不重複 |
 | `any role` | any role | 任意角色 |
-| `the highest-tier task` | the highest-tier task | 階層最高的差事 |
-| `the highest-quantity task` | the highest-quantity task | 數量最高的差事 |
-| `All Skills Max Cape` | All Skills Max Cape | 全技能滿級披風 |
-| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | 全技能已修邊滿級披風 |
-| `All Skills Skill Cape` | All Skills Skill Cape | 全技能滿級披風 |
-| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | 全技能已修邊滿級披風 |
+| `the highest-tier task` | the highest-tier task | 階層最高的委託 |
+| `the highest-quantity task` | the highest-quantity task | 數量最高的委託 |
+| `All Skills Max Cape` | All Skills Max Cape | 全能披風 |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | 鑲邊全能披風 |
+| `All Skills Skill Cape` | All Skills Skill Cape | 全能披風 |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | 鑲邊全能披風 |
 | `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | 羅盤: +{0}% (+{1} 步/秒) |
-| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | 試煉場里程碑: +{0}% (+{1} 步/秒) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | 堡壘里程碑: +{0}% (+{1} 步/秒) |
 | `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% 羅盤 ({1}/11) |
-| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% 試煉場里程碑 |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% 堡壘里程碑 |
 | `@b:mvd_vigor_base` | Vigor lvl {0} base | 活力等級{0}基礎 |
 | `@b:delve_tree_pct` | +{0}% Delve tree | 探淵天賦樹+{0}% |
 | `Traditional Chinese translation` | Traditional Chinese translation | 繁體中文翻譯 |

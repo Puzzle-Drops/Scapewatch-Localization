@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Barde |
 | Discover | Oppdag |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Å dø kostet også ditt siste gull: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Dødens pris: -{0} gull |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Å dø avbryter oppgaven du døde på og koster like mange ny terning-kreditter som å hoppe over den, eller det du har igjen, pluss {0} gull per totalt nivå. Den setter også oppgavetypen tilbake til Ferdigheter, og den nye raden den legger til, er ferdighetsoppgaver som ikke kan være heldige. Resten av køen er urørt. |
+| `UTC Clock` | UTC Clock | UTC-klokke |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Vis servertiden (UTC) på chattpanelet. Daglige redskaper og høytidsfunn nullstilles kl. 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Daglige redskaper og høytidsfunn nullstilles kl. 00:00 UTC. |
+| `Used today` | Used today | Brukt i dag |
+| `@utc_server_time` | Server time: {0} UTC | Servertid: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Din tid: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Daglig nullstilling om {0} t {1} min |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × Pruting-nivå) prutingspanel-XP |
+| `@requires_clauses` | Requires {0} | Krever {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Nåværende: -{0}% (effektiv Livskraft {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Nåværende: {0}x ({1}/{2} kilder) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Låses opp når alle {0} ferdigheter har fått sin pyntede kappe |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Pyntet {0}-ferdighetskappe |
+| `@skill_cape_of` | {0} Skill Cape | {0}-ferdighetskappe |
+| `@skill_tree_of` | {0} Skill Tree | {0}-tre |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: {1} % sjanse til å automatisk velge {2} hvis forrige automater feilet. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1} % sjanse til å automatisk velge {2}. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Niv {1}{2} |
+| `@step_n` | Step {0}: | Trinn {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (kun {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Hvilket som helst våpen) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# skattekistekast} other {+# skattekistekast}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {varer # oppgave} other {varer # oppgaver}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, på effektivt nivå {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% sjanse til å unngå angrep |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px tåkeradius under gange |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px tåkeradius ved ankomst |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Maks {0} skriftruller per nivå (Oppdag-verktøy: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% sjanse for heldig oppgave per nivå |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Nåværende: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | Fra fullførte T{0}-ferdighetsoppgaver (1/{1}, deretter 1/{2} skinnende) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | Fra fullførte T{0}-ferdighetsoppgaver (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% gull fra plyndring, barde, kister, pruting, raid og monsterbytte |
+| `@alms_level_n` | Alms Level {0} | Almisse-nivå {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% kamp-XP / +{2}% krit-sjanse / +{3}% krit-skade |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% all XP / +{2}% bevegelseshastighet (+ handlingskilde) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% all XP / -{2}s handlingsvarighet / +{3}% bevegelseshastighet (+ handlingskilde) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% all XP / -{2}s handlingsvarighet |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% all XP / +{2}% dobbeltsanking |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% all XP / +{2}% materialbesparelse |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% all XP / +{2}% suksess |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% all XP / +{2}% bevegelseshastighet |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} inventarplasser |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% helbredelse fra mat |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% korrupsjonssjanse |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}s nedkjøling for auto-spising |
+| `@avg_bank_dist` | Avg bank distance: {0} | Snittavstand til bank: {0} |
+| `@diary_n_at` | {0} at {1} | {0} på {1} |
+| `@diary_paid` | {0} paid (kept) | {0} betalt (beholdes) |
+| `@refund_cost` | refund ({0}) | refunder ({0}) |
+| `@hosted_by` | hosted by {0} | vert: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Enhver rolle med begge ferdighetene på nivå {0}+ kan bli med; samme rolle kan tas flere ganger |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Du trenger en ledig rolle med begge ferdighetene på nivå {0}+; én spiller per rolle |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Du trenger en hvilken som helst rolle med begge ferdighetene på nivå {0}+ |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Du trenger en ledig rolle, som ingen i følget har, med begge ferdighetene på nivå {0}+ |
+| `@personal_hiscores` | Personal Hiscores for {0} | Personlige topplister for {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Du har drept en fordervet fiende: {0}. +{1} Slakt-XP, +{2} Ånd-XP og 2x byttekast. |
+| `@name_dropped` | {0} dropped {1}! | {0} droppet {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | Tom for {0}. Utstyrte {1} automatisk. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} teleporterte deg til {1}! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} nivå {1} |
+| `@f:req_total_clause` | {0} total level | totalt nivå {0} |
+| `Compasses` | Compasses | Kompasser |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Kaos-fangehull-glyf |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Kaos-fangehull-steintavle |
+| `Owned` | Owned | Eid |
+| `Next fight` | Next fight | Neste kamp |
+| `7th` | 7th | 7. |
+| `allocate` | allocate | tildel |
+| `info` | info | info |
+| `tap again` | tap again | trykk igjen |
+| `unique roles` | unique roles | unike roller |
+| `any role` | any role | valgfri rolle |
+| `the highest-tier task` | the highest-tier task | oppgaven med høyest nivå |
+| `the highest-quantity task` | the highest-quantity task | oppgaven med høyest mengde |
+| `All Skills Max Cape` | All Skills Max Cape | Maks-kappe (alle ferdigheter) |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Pyntet makskappe (alle ferdigheter) |
+| `All Skills Skill Cape` | All Skills Skill Cape | Maks-kappe (alle ferdigheter) |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Pyntet makskappe (alle ferdigheter) |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Kompasser: +{0}% (+{1} steg/sek) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Ildprøve-milepæler: +{0}% (+{1} steg/sek) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% kompasser ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% ildprøve-milepæler |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Livskraft nivå {0} basis |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% Dypdykk-tre |
+| `Traditional Chinese translation` | Traditional Chinese translation | Tradisjonell kinesisk oversettelse |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Kokkens krydder |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Kokkens krydder |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Kokkens krydder |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Kokkens krydder |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Kokkens krydder |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Kokkens krydder |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Kokkens krydder |
+| `Chef's Spice` | Chef's Spice | Kokkens krydder |
+| `Chef` | Chef | Kokk |

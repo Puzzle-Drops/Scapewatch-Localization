@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bárd |
 | Discover | Felfedezés |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | A halál az utolsó aranyadba is került: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | A halál ára: -{0} arany |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | A halál törli azt a feladatot, amelyben meghaltál, és ugyanannyi újradobási kreditbe kerül, mint a kihagyása, vagy amennyi maradt, plusz {0} arany összesített szintenként. A feladattípust is visszaváltja Készségekre, az általa hozzáadott új sor pedig olyan készségfeladatokból áll, amelyek nem lehetnek szerencsések. A sor többi része érintetlen marad. |
+| `UTC Clock` | UTC Clock | UTC óra |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Megjeleníti a szerver idejét (UTC) a csevegőpanelen. A napi eszközök és az ünnepi leletek 00:00 UTC-kor frissülnek. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | A napi eszközök és az ünnepi leletek 00:00 UTC-kor frissülnek. |
+| `Used today` | Used today | Ma felhasználva |
+| `@utc_server_time` | Server time: {0} UTC | Szerveridő: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Saját időd: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Napi frissítés {0} ó {1} p múlva |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × Alku szint) alkupanel XP |
+| `@requires_clauses` | Requires {0} | Szükséges: {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Jelenlegi: -{0}% (effektív Tetterő: {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Jelenlegi: {0}x ({1}/{2} forrás) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Akkor oldódik fel, ha minden képesség ({0}) megszerzi a díszített köpenyét |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Díszített {0} képességköpeny |
+| `@skill_cape_of` | {0} Skill Cape | {0} képességköpeny |
+| `@skill_tree_of` | {0} Skill Tree | {0} fája |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: ha az előző automatizáló elbukott, {1}% eséllyel automatikusan kiválasztja: {2}. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1}% eséllyel automatikusan kiválasztja: {2}. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Sz {1}{2} |
+| `@step_n` | Step {0}: | {0}. lépés: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (csak {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Bármilyen fegyver) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# kincsesláda-dobás} other {+# kincsesláda-dobás}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {# feladatnyi időtartam} other {# feladatnyi időtartam}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, effektív szint: {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% esély kitérni a támadások elől |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px ködfeltárási sugár gyalogláskor |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px ködfeltárási sugár érkezéskor |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Max. {0} tekercs szintenként (Felfedezés-eszközök: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% szerencsés feladat esély szintenként |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Jelenlegi: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | T{0} képességfeladatok teljesítéséből (1/{1}, majd 1/{2} csillogó) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | T{0} képességfeladatok teljesítéséből (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% arany fosztogatásból, bárdjátékból, ládákból, alkuból, raidekből és szörnyzsákmányból |
+| `@alms_level_n` | Alms Level {0} | Alamizsna-szint {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% harci XP / +{2}% krit. esély / +{3}% krit. sebzés |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% minden XP / +{2}% mozgási sebesség (+ művelet-forrás) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% minden XP / -{2}s műveletidő / +{3}% mozgási sebesség (+ művelet-forrás) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% minden XP / -{2}s műveletidő |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% minden XP / +{2}% dupla gyűjtés |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% minden XP / +{2}% anyagmegtakarítás |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% minden XP / +{2}% siker |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% minden XP / +{2}% mozgási sebesség |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} táskahely |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% gyógyítás ételből |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% megrontási esély |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}s automatikus evés várakozási ideje |
+| `@avg_bank_dist` | Avg bank distance: {0} | Átl. banktávolság: {0} |
+| `@diary_n_at` | {0} at {1} | {0} db {1} súllyal |
+| `@diary_paid` | {0} paid (kept) | {0} kifizetve (megmarad) |
+| `@refund_cost` | refund ({0}) | visszatérítés ({0}) |
+| `@hosted_by` | hosted by {0} | házigazda: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Bármely szerep csatlakozhat, amelynél mindkét készség {0}+ szintű; ugyanaz a szerep többször is választható |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Szabad szerep kell, amelynél mindkét készség {0}+ szintű; szerepenként egy játékos |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Bármely szerep kell, amelynél mindkét készség {0}+ szintű |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Szabad szerep kell, amely senkinél sincs a csapatban, és mindkét készsége {0}+ szintű |
+| `@personal_hiscores` | Personal Hiscores for {0} | Személyes ranglisták: {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Legyőzted a megrontott lényt: {0}. +{1} Mészárlás XP, +{2} Szellem XP és 2x zsákmánydobás. |
+| `@name_dropped` | {0} dropped {1}! | {0}: kiesett egy {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | Elfogyott: {0}. Automatikusan felszerelve: {1}. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} ide teleportált: {1}! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} {1}. szint |
+| `@f:req_total_clause` | {0} total level | {0}. összesített szint |
+| `Compasses` | Compasses | Iránytűk |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Káosz tömlöc glifa |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Káosz tömlöc kőtábla |
+| `Owned` | Owned | Birtokolva |
+| `Next fight` | Next fight | Következő harc |
+| `7th` | 7th | 7. |
+| `allocate` | allocate | kiosztás |
+| `info` | info | infó |
+| `tap again` | tap again | koppints újra |
+| `unique roles` | unique roles | egyedi szerepek |
+| `any role` | any role | bármely szerep |
+| `the highest-tier task` | the highest-tier task | a legmagasabb szintű feladat |
+| `the highest-quantity task` | the highest-quantity task | a legnagyobb mennyiségű feladat |
+| `All Skills Max Cape` | All Skills Max Cape | Minden-képesség max köpeny |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Minden-képesség díszített maximális köpeny |
+| `All Skills Skill Cape` | All Skills Skill Cape | Minden-képesség max köpeny |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Minden-képesség díszített maximális köpeny |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Iránytűk: +{0}% (+{1} lepes/mp) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Próbatétel-mérföldkövek: +{0}% (+{1} lepes/mp) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% iránytűk ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% próbatétel-mérföldkövek |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Tetterő {0}. szint alap |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% Feltárás fája |
+| `Traditional Chinese translation` | Traditional Chinese translation | Hagyományos kínai fordítás |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Káosz] [T7] Szakácsi fűszer |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Káosz] [T6] Szakácsi fűszer |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Szakácsi fűszer |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Szakácsi fűszer |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Szakácsi fűszer |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Szakácsi fűszer |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Szakácsi fűszer |
+| `Chef's Spice` | Chef's Spice | Szakácsi fűszer |
+| `Chef` | Chef | Szakács |

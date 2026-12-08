@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Ozan |
 | Discover | Keşfet |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Ölmek ayrıca kalan son altınına mal oldu: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Ölüm bedeli: -{0} altın |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Ölmek, öldüğün görevi iptal eder ve onu atlamakla aynı miktarda yeniden atma kredisine, ya da kalan kredine, ek olarak toplam seviye başına {0} altına mal olur. Ayrıca Görev Türü'nü yeniden Yetenek'e çevirir ve eklediği yeni satır şanslı olamayan yetenek görevlerinden oluşur. Sıranın geri kalanına dokunulmaz. |
+| `UTC Clock` | UTC Clock | UTC Saati |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Sunucu saatini (UTC) sohbet panelinde gösterir. Günlük araçlar ve bayram bulguları 00:00 UTC'de yenilenir. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Günlük araçlar ve bayram bulguları 00:00 UTC'de yenilenir. |
+| `Used today` | Used today | Bugün kullanıldı |
+| `@utc_server_time` | Server time: {0} UTC | Sunucu saati: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Senin saatin: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Günlük yenilemeye {0} sa {1} dk |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × Pazarlık seviyesi) pazarlık paneli XP'si |
+| `@requires_clauses` | Requires {0} | {0} gerekli |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Mevcut: -{0}% (etkin Dinçlik {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Mevcut: {0}x ({1}/{2} kaynak) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Tüm {0} beceri süslü pelerinini kazandığında açılır |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Süslü {0} yetenek pelerini |
+| `@skill_cape_of` | {0} Skill Cape | {0} yetenek pelerini |
+| `@skill_tree_of` | {0} Skill Tree | {0} Yetenek Ağacı |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: Önceki otomatikleştirici başarısız olduysa %{1} ihtimalle {2} otomatik olarak seçilir. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: %{1} ihtimalle {2} otomatik olarak seçilir. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Sv {1}{2} |
+| `@step_n` | Step {0}: | Adım {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (yalnızca {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Herhangi bir silah) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# hazine sandığı atışı} other {+# hazine sandığı atışı}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {# görev süresi} other {# görev süresi}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, etkin seviye {1} ile |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% saldırılardan kaçınma şansı |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px yürürken sis açma yarıçapı |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px varışta sis açma yarıçapı |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Kademe başına en fazla {0} parşömen (Keşfet aletleri: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | Seviye başına +{0}% şanslı görev şansı |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Mevcut: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | T{0} beceri görevi tamamlamalarından (1/{1}, ardından parlak 1/{2}) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | T{0} beceri görevi tamamlamalarından (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | Yağma, ozanlık, sandık, pazarlık, baskın ve yaratık ganimetlerinden +{0}% altın |
+| `@alms_level_n` | Alms Level {0} | Sadaka seviyesi {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% savaş XP'si / +{2}% kritik şansı / +{3}% kritik hasar |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% tüm XP / +{2}% hareket hızı (+ eylem kaynağı) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% tüm XP / -{2}sn eylem süresi / +{3}% hareket hızı (+ eylem kaynağı) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% tüm XP / -{2}sn eylem süresi |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% tüm XP / +{2}% çift toplama |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% tüm XP / +{2}% malzeme tasarrufu |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% tüm XP / +{2}% başarı |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% tüm XP / +{2}% hareket hızı |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} envanter yuvası |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% yemek iyileştirmesi |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% yaratık yozlaştırma şansı |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}sn otomatik yeme bekleme süresi |
+| `@avg_bank_dist` | Avg bank distance: {0} | Ort. banka mesafesi: {0} |
+| `@diary_n_at` | {0} at {1} | {1} ağırlıkta {0} |
+| `@diary_paid` | {0} paid (kept) | {0} ödendi (korunur) |
+| `@refund_cost` | refund ({0}) | iade ({0}) |
+| `@hosted_by` | hosted by {0} | ev sahibi: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Her iki becerisi de {0}+ seviyede olan her rol katılabilir; aynı rol birden fazla kez alınabilir |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Her iki becerisi de {0}+ seviyede olan boş bir rol gerekli; her role bir oyuncu |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Her iki becerisi de {0}+ seviyede olan herhangi bir rol gerekli |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Grupta kimsenin almadığı, her iki becerisi de {0}+ seviyede olan boş bir rol gerekli |
+| `@personal_hiscores` | Personal Hiscores for {0} | Kişisel Sıralamalar: {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Yozlaşmış {0} öldürüldü. +{1} Avlama, +{2} Ruh XP'si ve 2x ganimet atışı. |
+| `@name_dropped` | {0} dropped {1}! | {0} şunu düşürdü: {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | {0} bitti. {1} otomatik olarak kuşanıldı. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} seni {1} konumuna ışınladı! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} seviye {1} |
+| `@f:req_total_clause` | {0} total level | {0} toplam seviye |
+| `Compasses` | Compasses | Pusulalar |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Kaos zindan glifi |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Kaos zindan tableti |
+| `Owned` | Owned | Sahip olunan |
+| `Next fight` | Next fight | Sıradaki dövüş |
+| `7th` | 7th | 7. |
+| `allocate` | allocate | puan ver |
+| `info` | info | bilgi |
+| `tap again` | tap again | tekrar dokun |
+| `unique roles` | unique roles | benzersiz roller |
+| `any role` | any role | her rol |
+| `the highest-tier task` | the highest-tier task | en yüksek kademeli görev |
+| `the highest-quantity task` | the highest-quantity task | en yüksek miktarlı görev |
+| `All Skills Max Cape` | All Skills Max Cape | Tüm Beceriler maks pelerini |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Tüm Beceriler süslü maksimum pelerini |
+| `All Skills Skill Cape` | All Skills Skill Cape | Tüm Beceriler maks pelerini |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Tüm Beceriler süslü maksimum pelerini |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Pusulalar: +{0}% (+{1} adım/sn) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Geçit Sınavı dönüm noktaları: +{0}% (+{1} adım/sn) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% pusula ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% Geçit Sınavı dönüm noktaları |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Dinçlik seviye {0} taban |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% Derinlik ağacı |
+| `Traditional Chinese translation` | Traditional Chinese translation | Geleneksel Çince çeviri |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Aşçının baharatı |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Aşçının baharatı |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Aşçının baharatı |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Aşçının baharatı |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Aşçının baharatı |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Aşçının baharatı |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Aşçının baharatı |
+| `Chef's Spice` | Chef's Spice | Aşçının baharatı |
+| `Chef` | Chef | Aşçı |

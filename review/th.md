@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | กวี |
 | Discover | ค้นพบ |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | การตายยังเสียทองที่เหลืออยู่ทั้งหมด {0} |
 | `@death_gold_popup` | Death cost: -{0} gold | ค่าการตาย: ทอง -{0} |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | การตายจะยกเลิกภารกิจที่คุณตาย และใช้เครดิตทอยใหม่เท่ากับการข้ามภารกิจนั้น หรือเท่าที่คุณเหลืออยู่ บวกทอง {0} ต่อเลเวลรวม และยังเปลี่ยนประเภทภารกิจกลับเป็นฝึกทักษะ โดยแถวใหม่ที่เพิ่มเข้ามาจะเป็นภารกิจฝึกทักษะที่นำโชคไม่ได้ ส่วนที่เหลือในคิวไม่ถูกแตะต้อง |
+| `UTC Clock` | UTC Clock | นาฬิกา UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | แสดงเวลาของเซิร์ฟเวอร์ (UTC) บนแผงแชท เครื่องมือรายวันและของที่ต้องหาในเทศกาลจะรีเซ็ตเวลา 00:00 UTC |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | เครื่องมือรายวันและของที่ต้องหาในเทศกาลจะรีเซ็ตเวลา 00:00 UTC |
+| `Used today` | Used today | ใช้แล้ววันนี้ |
+| `@utc_server_time` | Server time: {0} UTC | เวลาเซิร์ฟเวอร์: {0} UTC |
+| `@utc_your_time` | Your time: {0} | เวลาของคุณ: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | รีเซ็ตรายวันในอีก {0} ชม. {1} นาที |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × เลเวลต่อรอง) XP แผงต่อรอง |
+| `@requires_clauses` | Requires {0} | ต้องมี {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | ปัจจุบัน: -{0}% (เลเวลพละกำลังที่มีผล {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | ปัจจุบัน: {0}x ({1}/{2} แหล่ง) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | ปลดล็อกเมื่อทั้ง {0} ทักษะได้รับผ้าคลุมประดับ |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | ผ้าคลุมทักษะประดับ {0} |
+| `@skill_cape_of` | {0} Skill Cape | ผ้าคลุมทักษะ {0} |
+| `@skill_tree_of` | {0} Skill Tree | แผนผังทักษะ {0} |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: หากตัวอัตโนมัติก่อนหน้าล้มเหลว มีโอกาส {1}% ที่จะเลือก{2}โดยอัตโนมัติ |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: โอกาส {1}% ที่จะเลือก{2}โดยอัตโนมัติ |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} เลเวล {1}{2} |
+| `@step_n` | Step {0}: | ขั้นตอนที่ {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} ({1} เท่านั้น) |
+| `@weapon_any` | {0} (Any weapon) | {0} (อาวุธใดก็ได้) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, other {+# การสุ่มหีบสมบัติ}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, other {ระยะเวลา # ภารกิจ}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0} (ที่เลเวลที่มีผล {1}) |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% โอกาสหลบหลีกการโจมตี |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px รัศมีเปิดเผยหมอกขณะเดิน |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px รัศมีเปิดเผยหมอกเมื่อมาถึงโหนด |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | สูงสุด {0} ม้วนคัมภีร์ต่อระดับ (เครื่องมือค้นพบ: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% โอกาสภารกิจนำโชคต่อเลเวล |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | ปัจจุบัน: {0} × {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | ดรอปเมื่อทำภารกิจฝึกทักษะ T{0} สำเร็จ (1/{1} จากนั้นแบบแวววาว 1/{2}) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | ดรอปเมื่อทำภารกิจฝึกทักษะ T{0} สำเร็จ (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% ทองจากการปล้นสะดม กวี หีบ การต่อรอง เรด และของดรอปจากมอนสเตอร์ |
+| `@alms_level_n` | Alms Level {0} | เลเวลทาน {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% XP การต่อสู้ / +{2}% โอกาสคริต / +{3}% ความเสียหายคริต |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% XP ทั้งหมด / +{2}% ความเร็วการเคลื่อนที่ (+1 แหล่งการกระทำ) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% XP ทั้งหมด / -{2}วิ เวลาการกระทำ / +{3}% ความเร็วการเคลื่อนที่ (+1 แหล่งการกระทำ) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% XP ทั้งหมด / -{2}วิ เวลาการกระทำ |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% XP ทั้งหมด / +{2}% เก็บได้สองเท่า |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% XP ทั้งหมด / +{2}% ประหยัดวัสดุ |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% XP ทั้งหมด / +{2}% ความสำเร็จ |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% XP ทั้งหมด / +{2}% ความเร็วการเคลื่อนที่ |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} ช่องกระเป๋า |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% การฟื้นฟูจากอาหาร |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% โอกาสบ่อนทำลายมอนสเตอร์ |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}วิ คูลดาวน์การกินอาหารอัตโนมัติ |
+| `@avg_bank_dist` | Avg bank distance: {0} | ระยะทางเฉลี่ยถึงธนาคาร: {0} |
+| `@diary_n_at` | {0} at {1} | {0} ที่ {1} |
+| `@diary_paid` | {0} paid (kept) | {0} จ่ายแล้ว (เก็บไว้) |
+| `@refund_cost` | refund ({0}) | คืนแต้ม ({0}) |
+| `@hosted_by` | hosted by {0} | เจ้าของห้อง: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | บทบาทใดก็ได้ที่ทักษะทั้งสองถึงเลเวล {0}+ เข้าร่วมได้ บทบาทซ้ำกันได้ |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | คุณต้องมีบทบาทที่ยังว่างซึ่งทักษะทั้งสองถึงเลเวล {0}+ หนึ่งคนต่อหนึ่งบทบาท |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | คุณต้องมีบทบาทใดก็ได้ที่ทักษะทั้งสองถึงเลเวล {0}+ |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | คุณต้องมีบทบาทที่ยังว่าง ซึ่งไม่มีใครในปาร์ตี้รับอยู่ และทักษะทั้งสองถึงเลเวล {0}+ |
+| `@personal_hiscores` | Personal Hiscores for {0} | กระดานอันดับส่วนตัวของ {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | คุณสังหาร {0} ที่ถูกบ่อนทำลายแล้ว +{1} XP สังหาร +{2} XP ภูต และการสุ่มของที่ปล้น 2 เท่า |
+| `@name_dropped` | {0} dropped {1}! | {0} ดรอป {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | {0} หมดแล้ว สวมใส่ {1} โดยอัตโนมัติ |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} เทเลพอร์ตคุณไปยัง {1}! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} เลเวล {1} |
+| `@f:req_total_clause` | {0} total level | เลเวลรวม {0} |
+| `Compasses` | Compasses | เข็มทิศ |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | อักขระเวทดันเจียนวิปริต |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | แผ่นจารึกดันเจียนวิปริต |
+| `Owned` | Owned | มีแล้ว |
+| `Next fight` | Next fight | การต่อสู้ถัดไป |
+| `7th` | 7th | อันดับ 7 |
+| `allocate` | allocate | ลงแต้ม |
+| `info` | info | ข้อมูล |
+| `tap again` | tap again | แตะอีกครั้ง |
+| `unique roles` | unique roles | บทบาทไม่ซ้ำ |
+| `any role` | any role | บทบาทใดก็ได้ |
+| `the highest-tier task` | the highest-tier task | ภารกิจระดับสูงสุด |
+| `the highest-quantity task` | the highest-quantity task | ภารกิจที่มีจำนวนสูงสุด |
+| `All Skills Max Cape` | All Skills Max Cape | ผ้าคลุมสูงสุดทุกทักษะ |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | ผ้าคลุมสูงสุดประดับทุกทักษะ |
+| `All Skills Skill Cape` | All Skills Skill Cape | ผ้าคลุมสูงสุดทุกทักษะ |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | ผ้าคลุมสูงสุดประดับทุกทักษะ |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | เข็มทิศ: +{0}% (+{1} ก้าว/วิ) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | หมุดหมายด่านประลอง: +{0}% (+{1} ก้าว/วิ) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% เข็มทิศ ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% หมุดหมายด่านประลอง |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | พละกำลัง เลเวล {0} พื้นฐาน |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% ต้นไม้เจาะลึก |
+| `Traditional Chinese translation` | Traditional Chinese translation | คำแปลภาษาจีนตัวเต็ม |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] เครื่องเทศของกุ๊ก |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] เครื่องเทศของกุ๊ก |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] เครื่องเทศของกุ๊ก |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] เครื่องเทศของกุ๊ก |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] เครื่องเทศของกุ๊ก |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] เครื่องเทศของกุ๊ก |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] เครื่องเทศของกุ๊ก |
+| `Chef's Spice` | Chef's Spice | เครื่องเทศของกุ๊ก |
+| `Chef` | Chef | กุ๊ก |

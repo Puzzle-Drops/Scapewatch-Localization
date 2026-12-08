@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Бардівство |
 | Discover | Дослідження |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Смерть також забрала ваше останнє золото: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Ціна смерті: -{0} золота |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Смерть скасовує доручення, на якому ви загинули, і коштує стільки ж кредитів перекидання, скільки його пропуск, або скільки у вас лишилося, плюс {0} золота за кожен загальний рівень. Також тип доручення знову перемикається на Навички, а новий рядок, який вона додає, складається з доручень навичок, які не можуть бути щасливими. Решта черги лишається незмінною. |
+| `UTC Clock` | UTC Clock | Годинник UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Показує час сервера (UTC) на панелі чату. Щоденні інструменти та святкові знахідки оновлюються о 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Щоденні інструменти та святкові знахідки оновлюються о 00:00 UTC. |
+| `Used today` | Used today | Використано сьогодні |
+| `@utc_server_time` | Server time: {0} UTC | Час сервера: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Ваш час: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Щоденне оновлення через {0} год {1} хв |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × рівень Торгівлі) XP за панель Торгівлі |
+| `@requires_clauses` | Requires {0} | Потрібно: {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Зараз: -{0}% (ефективне Завзяття {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Зараз: {0}x ({1}/{2} джерел) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Розблоковується, коли всі {0} навичок отримають облямований плащ |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Облямований плащ навички «{0}» |
+| `@skill_cape_of` | {0} Skill Cape | Плащ навички «{0}» |
+| `@skill_tree_of` | {0} Skill Tree | Дерево навички «{0}» |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: {1}% шанс автоматично обрати {2}, якщо попередній автоматизатор не спрацював. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1}% шанс автоматично обрати {2}. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Рів {1}{2} |
+| `@step_n` | Step {0}: | Крок {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (лише {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Будь-яка зброя) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# кидок на скриню скарбів} few {+# кидки на скриню скарбів} many {+# кидків на скриню скарбів} other {+# кидка на скриню скарбів}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {тривалість: # доручення} few {тривалість: # доручення} many {тривалість: # доручень} other {тривалість: # доручення}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, на ефективному рівні {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% шансу ухилитися від атаки |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px до радіуса розсіювання туману під час ходьби |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px до радіуса розсіювання туману після прибуття |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Макс. сувоїв на рівень: {0} (інструменти Дослідження: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% шансу щасливого доручення за рівень |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Зараз: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | За виконання доручень навичок T{0} (1/{1}, потім блискучий 1/{2}) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | За виконання доручень навичок T{0} (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% золота з пограбування, бардівства, скринь, торгівлі, рейдів і здобичі з монстрів |
+| `@alms_level_n` | Alms Level {0} | Рівень Милостині {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% досвіду бою / +{2}% шансу криту / +{3}% критичної шкоди |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% усього досвіду / +{2}% швидкості руху (+ джерело дії) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% усього досвіду / -{2}с часу дій / +{3}% швидкості руху (+ джерело дії) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% усього досвіду / -{2}с часу дій |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% усього досвіду / +{2}% подвійного збирання |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% усього досвіду / +{2}% заощадження матеріалів |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% усього досвіду / +{2}% успішності |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% усього досвіду / +{2}% швидкості руху |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} до слотів інвентаря |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% лікування їжею |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% шансу скверни монстра |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}с перезарядки автоїдіння |
+| `@avg_bank_dist` | Avg bank distance: {0} | Сер. відстань до банку: {0} |
+| `@diary_n_at` | {0} at {1} | {0} з вагою {1} |
+| `@diary_paid` | {0} paid (kept) | {0} оплачено (зберігається) |
+| `@refund_cost` | refund ({0}) | повернути ({0}) |
+| `@hosted_by` | hosted by {0} | організатор: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Може приєднатися будь-яка роль, у якої обидві навички рівня {0}+; ролі можуть повторюватися |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Потрібна вільна роль, у якої обидві навички рівня {0}+; один гравець на роль |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Потрібна будь-яка роль, у якої обидві навички рівня {0}+ |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Потрібна вільна роль, не зайнята ніким у групі, у якої обидві навички рівня {0}+ |
+| `@personal_hiscores` | Personal Hiscores for {0} | Особисті рекорди: {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Вбито зіпсованого монстра: {0}. +{1} досвіду Винищення, +{2} досвіду Духу і 2x кидки здобичі. |
+| `@name_dropped` | {0} dropped {1}! | {0}: випало {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | Закінчилися боєприпаси: {0}. Автоматично споряджено: {1}. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} телепортував тебе до локації «{1}»! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} рівень {1} |
+| `@f:req_total_clause` | {0} total level | загальний рівень {0} |
+| `Compasses` | Compasses | Компаси |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Гліф підземелля Хаосу |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Табличка підземелля Хаосу |
+| `Owned` | Owned | У власності |
+| `Next fight` | Next fight | Наступний бій |
+| `7th` | 7th | 7-й |
+| `allocate` | allocate | активувати |
+| `info` | info | інфо |
+| `tap again` | tap again | повторний дотик |
+| `unique roles` | unique roles | унікальні ролі |
+| `any role` | any role | будь-яка роль |
+| `the highest-tier task` | the highest-tier task | доручення найвищого рівня |
+| `the highest-quantity task` | the highest-quantity task | доручення з найбільшою кількістю |
+| `All Skills Max Cape` | All Skills Max Cape | Максимальний плащ |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Облямований максимальний плащ |
+| `All Skills Skill Cape` | All Skills Skill Cape | Максимальний плащ |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Облямований максимальний плащ |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Компаси: +{0}% (+{1} кроків/с) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Віхи Випробування: +{0}% (+{1} кроків/с) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% компаси ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% віхи Випробування |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Завзяття рівень {0} базово |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% дерево Занурення |
+| `Traditional Chinese translation` | Traditional Chinese translation | Переклад традиційною китайською |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Спеція кухаря |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Спеція кухаря |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Спеція кухаря |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Спеція кухаря |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Спеція кухаря |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Спеція кухаря |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Спеція кухаря |
+| `Chef's Spice` | Chef's Spice | Спеція кухаря |
+| `Chef` | Chef | Кухар |

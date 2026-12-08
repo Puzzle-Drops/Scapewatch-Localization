@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 음유 |
 | Discover | 탐험 |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | 사망으로 남은 골드 {0}도 잃었습니다. |
 | `@death_gold_popup` | Death cost: -{0} gold | 사망 비용: 골드 -{0} |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | 사망하면 사망한 임무가 취소되며, 건너뛰기와 같은 재설정 크레딧(부족하면 남은 크레딧 전부)과 총 레벨당 골드 {0}이 듭니다. 임무 종류도 스킬로 돌아가고, 새로 추가되는 줄은 행운이 될 수 없는 스킬 임무로 채워집니다. 대기열의 나머지는 그대로입니다. |
+| `UTC Clock` | UTC Clock | UTC 시계 |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | 채팅 패널에 서버 시간(UTC)을 표시합니다. 일일 도구와 이벤트 찾기는 00:00 UTC에 초기화됩니다. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | 일일 도구와 이벤트 찾기는 00:00 UTC에 초기화됩니다. |
+| `Used today` | Used today | 오늘 사용함 |
+| `@utc_server_time` | Server time: {0} UTC | 서버 시간: {0} UTC |
+| `@utc_your_time` | Your time: {0} | 내 시간: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | 일일 초기화까지 {0}시간 {1}분 |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × 교역 레벨) 교역 패널 경험치 |
+| `@requires_clauses` | Requires {0} | {0} 필요 |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | 현재: -{0}% (활력 유효 레벨 {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | 현재: {0}x (소스 {1}/{2}) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | {0}개 스킬 모두 장식 망토를 획득하면 잠금 해제 |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | {0} 장식 스킬 망토 |
+| `@skill_cape_of` | {0} Skill Cape | {0} 스킬 망토 |
+| `@skill_tree_of` | {0} Skill Tree | {0} 스킬 트리 |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: 이전 자동화가 실패한 경우 {1}% 확률로 {2}을(를) 자동 선택합니다. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1}% 확률로 {2}을(를) 자동 선택합니다. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Lv {1}{2} |
+| `@step_n` | Step {0}: | {0}단계: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} ({1} 전용) |
+| `@weapon_any` | {0} (Any weapon) | {0} (아무 무기) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, other {보물 상자 굴림 +#회}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, other {임무 #개 지속}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0} (유효 레벨 {1} 기준) |
+| `@dodge_chance` | +{0}% chance to dodge attacks | 공격 회피 확률 +{0}% |
+| `@fog_walking` | +{0} px walking fog radius | 이동 중 안개 공개 반경 +{0}px |
+| `@fog_arrival` | +{0} px arrival fog radius | 노드 도착 시 안개 공개 반경 +{0}px |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | 등급당 두루마리 최대 {0}개 (탐험 도구: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | 레벨당 행운 임무 확률 +{0}% |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | 현재: {0} × {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | T{0} 스킬링 임무 완료 시 드롭 (1/{1}, 이후 반짝이는 버전 1/{2}) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | T{0} 스킬링 임무 완료 시 드롭 (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | 약탈, 음유, 상자, 교역, 레이드, 몹 드롭 골드 +{0}% |
+| `@alms_level_n` | Alms Level {0} | 자선 레벨 {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} 전투 XP +{1}% / 치명타 확률 +{2}% / 치명타 피해 +{3}% |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} 모든 XP +{1}% / 이동 속도 +{2}% (행동 효과 +1) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} 모든 XP +{1}% / 행동 시간 -{2}초 / 이동 속도 +{3}% (행동 효과 +1) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} 모든 XP +{1}% / 행동 시간 -{2}초 |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} 모든 XP +{1}% / 이중 채집 +{2}% |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} 모든 XP +{1}% / 재료 절약 +{2}% |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} 모든 XP +{1}% / 성공률 +{2}% |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} 모든 XP +{1}% / 이동 속도 +{2}% |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} 가방 칸 +{1} |
+| `@relic_spice` | {0} +{1}% food heal | {0} 음식 회복량 +{1}% |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} 몹 부패 확률 +{1}% |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} 자동 섭취 쿨다운 -{1}초 |
+| `@avg_bank_dist` | Avg bank distance: {0} | 평균 은행 거리: {0} |
+| `@diary_n_at` | {0} at {1} | {1}에 {0}개 |
+| `@diary_paid` | {0} paid (kept) | {0}개 지불됨 (유지) |
+| `@refund_cost` | refund ({0}) | 해제 ({0}) |
+| `@hosted_by` | hosted by {0} | 호스트: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | 두 스킬 모두 레벨 {0} 이상인 역할이면 참가 가능, 역할 중복 허용 |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | 두 스킬 모두 레벨 {0} 이상인 빈 역할이 필요합니다. 역할당 1명 |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | 두 스킬 모두 레벨 {0} 이상인 역할이 하나라도 필요합니다 |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | 파티에서 아무도 맡지 않은 빈 역할 중 두 스킬 모두 레벨 {0} 이상인 역할이 필요합니다 |
+| `@personal_hiscores` | Personal Hiscores for {0} | {0}의 개인 순위표 |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | 부패한 {0}을(를) 처치했습니다. 처치 경험치 +{1}, 정신력 경험치 +{2}, 전리품 굴림 2배. |
+| `@name_dropped` | {0} dropped {1}! | {0}에서 {1}이(가) 드롭되었습니다! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | {0}이(가) 떨어졌습니다. {1}을(를) 자동 장착했습니다. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0}(으)로 {1}에 순간이동했습니다! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} 레벨 {1} |
+| `@f:req_total_clause` | {0} total level | 총 레벨 {0} |
+| `Compasses` | Compasses | 나침반 |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | 혼돈 던전 문양 |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | 혼돈 던전 서판 |
+| `Owned` | Owned | 보유 |
+| `Next fight` | Next fight | 다음 전투 |
+| `7th` | 7th | 7위 |
+| `allocate` | allocate | 습득 |
+| `info` | info | 정보 |
+| `tap again` | tap again | 다시 탭 |
+| `unique roles` | unique roles | 역할 중복 불가 |
+| `any role` | any role | 역할 자유 |
+| `the highest-tier task` | the highest-tier task | 가장 높은 등급의 임무 |
+| `the highest-quantity task` | the highest-quantity task | 가장 수량이 많은 임무 |
+| `All Skills Max Cape` | All Skills Max Cape | 모든 스킬 맥스 망토 |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | 모든 스킬 장식 맥스 망토 |
+| `All Skills Skill Cape` | All Skills Skill Cape | 모든 스킬 맥스 망토 |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | 모든 스킬 장식 맥스 망토 |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | 나침반: +{0}% (+{1} 스텝/초) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | 시련장 이정표: +{0}% (+{1} 스텝/초) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | 나침반 +{0}% ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | 시련장 이정표 +{0}% |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | 활력 레벨 {0} 기본 |
+| `@b:delve_tree_pct` | +{0}% Delve tree | 심연 트리 +{0}% |
+| `Traditional Chinese translation` | Traditional Chinese translation | 중국어 번체 번역 |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] 요리사의 향신료 |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] 요리사의 향신료 |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] 요리사의 향신료 |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] 요리사의 향신료 |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] 요리사의 향신료 |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] 요리사의 향신료 |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] 요리사의 향신료 |
+| `Chef's Spice` | Chef's Spice | 요리사의 향신료 |
+| `Chef` | Chef | 요리사 |

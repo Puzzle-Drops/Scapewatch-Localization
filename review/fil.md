@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Tuklasin |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Nagkahalaga rin ang pagkamatay ng huli mong ginto: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Bayad sa pagkamatay: -{0} ginto |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Kinakansela ng pagkamatay ang task na kinamatayan mo, at kasing-dami ng reroll credit ang bayad nito gaya ng paglaktaw dito, o kung ano ang natitira sa iyo, dagdag ang {0} ginto bawat kabuuang level. Ibinabalik din nito ang Uri ng Task sa Skilling, at ang bagong row na idinadagdag nito ay mga skilling task na hindi puwedeng maging lucky. Hindi nagagalaw ang iba pa sa pila. |
+| `UTC Clock` | UTC Clock | UTC na Orasan |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Ipakita ang oras ng server (UTC) sa chat panel. Nagre-reset ang mga daily tool at mga holiday find sa 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Nagre-reset ang mga daily tool at mga holiday find sa 00:00 UTC. |
+| `Used today` | Used today | Nagamit na ngayong araw |
+| `@utc_server_time` | Server time: {0} UTC | Oras ng server: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Oras mo: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Daily reset sa loob ng {0}h {1}m |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × level sa Tumawad) XP ng barter panel |
+| `@requires_clauses` | Requires {0} | Kailangan: {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Kasalukuyan: -{0}% (epektibong Sigla {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Kasalukuyan: {0}x ({1}/{2} pinagmumulan) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Mabubuksan kapag nakuha ng lahat ng {0} skill ang kanilang Pinalamutiang kapa |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Pinalamutiang kapa ng kasanayan sa {0} |
+| `@skill_cape_of` | {0} Skill Cape | Kapa ng kasanayan sa {0} |
+| `@skill_tree_of` | {0} Skill Tree | Puno ng Kasanayan ng {0} |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: {1}% na tsansa na awtomatikong pumili ng {2} kung nabigo ang nakaraang automater. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1}% na tsansa na awtomatikong pumili ng {2}. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Ant {1}{2} |
+| `@step_n` | Step {0}: | Hakbang {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} ({1} lamang) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Anumang sandata) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# rolyo ng kaban ng kayamanan} other {+# rolyo ng kaban ng kayamanan}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {Tagal na # gawain} other {Tagal na # gawain}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, sa epektibong antas na {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% tsansang makaiwas sa mga atake |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px radius ng pagbubunyag ng ulap habang naglalakad |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px radius ng pagbubunyag ng ulap pagdating |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Maks {0} balumbon bawat tier (mga kasangkapan ng Tuklasin: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% tsansa ng maswerteng gawain bawat level |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Kasalukuyan: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | Mula sa mga natapos na skilling task na T{0} (1/{1}, pagkatapos ay 1/{2} na makintab) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | Mula sa mga natapos na skilling task na T{0} (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% ginto mula sa samsam, bard, kaban, tawaran, raid at drop ng halimaw |
+| `@alms_level_n` | Alms Level {0} | Antas ng Limos {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% XP ng laban / +{2}% tsansa ng krit / +{3}% pinsala ng krit |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% lahat ng XP / +{2}% bilis ng paggalaw (+ pinagmumulan ng aksyon) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% lahat ng XP / -{2}s tagal ng aksyon / +{3}% bilis ng paggalaw (+ pinagmumulan ng aksyon) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% lahat ng XP / -{2}s tagal ng aksyon |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% lahat ng XP / +{2}% dobleng pag-aani |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% lahat ng XP / +{2}% pagtitipid ng materyal |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% lahat ng XP / +{2}% tagumpay |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% lahat ng XP / +{2}% bilis ng paggalaw |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} slot ng imbentaryo |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% paggaling mula sa pagkain |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% tsansa ng tiwaling mob |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}s cooldown ng Auto-Eat |
+| `@avg_bank_dist` | Avg bank distance: {0} | Avg na layo sa bangko: {0} |
+| `@diary_n_at` | {0} at {1} | {0} sa {1} |
+| `@diary_paid` | {0} paid (kept) | {0} bayad na (nananatili) |
+| `@refund_cost` | refund ({0}) | i-refund ({0}) |
+| `@hosted_by` | hosted by {0} | hino-host ni {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Makakasali ang kahit anong role na level {0}+ ang parehong skill; puwede ang magkaparehong role |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Kailangan mo ng bakanteng role na level {0}+ ang parehong skill; isang player bawat role |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Kailangan mo ng kahit anong role na level {0}+ ang parehong skill |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Kailangan mo ng bakanteng role, na walang may hawak sa party, na level {0}+ ang parehong skill |
+| `@personal_hiscores` | Personal Hiscores for {0} | Mga Personal na Hiscore ni {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Napaslang mo ang tiwaling {0}. +{1} Pagpaslang, +{2} XP ng Espiritu, at 2x rolyo ng samsam. |
+| `@name_dropped` | {0} dropped {1}! | Nag-drop ang {0} ng {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | Naubos ang {0}. Awtomatikong in-equip ang {1}. |
+| `@crystal_teleport` | {0} teleported to {1}! | Na-teleport ka ng {0} sa {1}! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} level {1} |
+| `@f:req_total_clause` | {0} total level | kabuuang level {0} |
+| `Compasses` | Compasses | Mga kompas |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Glipo ng piitan ng kaguluhan |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Tableta ng piitan ng kaguluhan |
+| `Owned` | Owned | Pag-aari |
+| `Next fight` | Next fight | Susunod na laban |
+| `7th` | 7th | 7th |
+| `allocate` | allocate | i-allocate |
+| `info` | info | impormasyon |
+| `tap again` | tap again | i-tap ulit |
+| `unique roles` | unique roles | natatanging role |
+| `any role` | any role | kahit anong role |
+| `the highest-tier task` | the highest-tier task | gawaing may pinakamataas na tier |
+| `the highest-quantity task` | the highest-quantity task | gawaing may pinakamataas na dami |
+| `All Skills Max Cape` | All Skills Max Cape | Maks na kapa ng Lahat ng Skill |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Pinalamutiang max na kapa ng Lahat ng Skill |
+| `All Skills Skill Cape` | All Skills Skill Cape | Maks na kapa ng Lahat ng Skill |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Pinalamutiang max na kapa ng Lahat ng Skill |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Mga kompas: +{0}% (+{1} hakbang/seg) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Mga milestone ng Tanggulan: +{0}% (+{1} hakbang/seg) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% kompas ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% milestone ng Tanggulan |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Sigla level {0} batayan |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% puno ng Lusong |
+| `Traditional Chinese translation` | Traditional Chinese translation | Salin sa Traditional Chinese |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Pampalasa ng kusinero |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Pampalasa ng kusinero |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Pampalasa ng kusinero |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Pampalasa ng kusinero |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Pampalasa ng kusinero |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Pampalasa ng kusinero |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Pampalasa ng kusinero |
+| `Chef's Spice` | Chef's Spice | Pampalasa ng kusinero |
+| `Chef` | Chef | Kusinero |

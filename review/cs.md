@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Objevování |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Smrt tě stála také posledních {0} zlata. |
 | `@death_gold_popup` | Death cost: -{0} gold | Cena smrti: -{0} zlata |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Smrt zruší úkol, u kterého jsi zemřel, a stojí stejně kreditů na přehození jako jeho přeskočení, nebo kolik ti zbývá, plus {0} zlata za každou celkovou úroveň. Také přepne typ úkolu zpět na Dovednosti a nový řádek, který přidá, tvoří úkoly dovedností, které nemohou být šťastné. Zbytek fronty zůstane nedotčený. |
+| `UTC Clock` | UTC Clock | Hodiny UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Zobrazí čas serveru (UTC) na panelu chatu. Denní nástroje a sváteční nálezy se obnovují v 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Denní nástroje a sváteční nálezy se obnovují v 00:00 UTC. |
+| `Used today` | Used today | Dnes použito |
+| `@utc_server_time` | Server time: {0} UTC | Čas serveru: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Tvůj čas: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Denní obnova za {0} h {1} min |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × úroveň Handlování) XP za panel handlování |
+| `@requires_clauses` | Requires {0} | Vyžaduje {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Aktuálně: -{0}% (efektivní Vitalita {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Aktuálně: {0}x ({1}/{2} zdrojů) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Odemkne se, až všech {0} dovedností získá zdobený plášť |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Zdobený plášť dovednosti {0} |
+| `@skill_cape_of` | {0} Skill Cape | Plášť dovednosti {0} |
+| `@skill_tree_of` | {0} Skill Tree | Strom dovednosti {0} |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: {1}% šance automaticky vybrat {2}, pokud předchozí automat selhal. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1}% šance automaticky vybrat {2}. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Úr {1}{2} |
+| `@step_n` | Step {0}: | Krok {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (pouze {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Jakákoli zbraň) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# hod na truhlu s pokladem} few {+# hody na truhlu s pokladem} many {+# hodu na truhlu s pokladem} other {+# hodů na truhlu s pokladem}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {trvání # úkol} few {trvání # úkoly} many {trvání # úkolu} other {trvání # úkolů}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, při efektivní úrovni {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% šance vyhnout se útokům |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px poloměr odhalení mlhy při chůzi |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px poloměr odhalení mlhy při příchodu |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Max. {0} svitků na stupeň (nástroje Objevování: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% šance na šťastný úkol za úroveň |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Aktuálně: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | Z dokončených dovednostních úkolů T{0} (1/{1}, poté 1/{2} lesklý) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | Z dokončených dovednostních úkolů T{0} (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% zlata z plenění, bardské hry, truhel, handlování, nájezdů a kořisti z nestvůr |
+| `@alms_level_n` | Alms Level {0} | Úroveň Almužny {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% bojového XP / +{2}% šance na krit / +{3}% krit. poškození |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% veškerého XP / +{2}% rychlosti pohybu (+ zdroj akce) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% veškerého XP / -{2}s trvání akcí / +{3}% rychlosti pohybu (+ zdroj akce) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% veškerého XP / -{2}s trvání akcí |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% veškerého XP / +{2}% dvojitého sběru |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% veškerého XP / +{2}% úspory materiálu |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% veškerého XP / +{2}% úspěchu |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% veškerého XP / +{2}% rychlosti pohybu |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} slotů inventáře |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% léčení z jídla |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% šance na zkažení |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}s k prodlevě automatického jedení |
+| `@avg_bank_dist` | Avg bank distance: {0} | Prům. vzdálenost k bance: {0} |
+| `@diary_n_at` | {0} at {1} | {0} na {1} |
+| `@diary_paid` | {0} paid (kept) | {0} zaplaceno (zůstává) |
+| `@refund_cost` | refund ({0}) | vrátit ({0}) |
+| `@hosted_by` | hosted by {0} | hostitel: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Připojit se může jakákoli role s oběma dovednostmi na úrovni {0}+; role se mohou opakovat |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Potřebuješ volnou roli s oběma dovednostmi na úrovni {0}+; jeden hráč na roli |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Potřebuješ libovolnou roli s oběma dovednostmi na úrovni {0}+ |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Potřebuješ volnou roli, kterou nikdo v družině nemá, s oběma dovednostmi na úrovni {0}+ |
+| `@personal_hiscores` | Personal Hiscores for {0} | Osobní žebříčky hráče {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Zkažená nestvůra {0} padla. +{1} XP Hubení, +{2} XP Ducha a 2x hody na kořist. |
+| `@name_dropped` | {0} dropped {1}! | {0}: vypadl předmět {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | Došlo: {0}. Automaticky nasazeno: {1}. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0}: teleport na místo {1}! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} úroveň {1} |
+| `@f:req_total_clause` | {0} total level | celková úroveň {0} |
+| `Compasses` | Compasses | Kompasy |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Glyf chaotického žaláře |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Destička chaotického žaláře |
+| `Owned` | Owned | Vlastněno |
+| `Next fight` | Next fight | Další boj |
+| `7th` | 7th | 7. |
+| `allocate` | allocate | přidělit |
+| `info` | info | info |
+| `tap again` | tap again | klepni znovu |
+| `unique roles` | unique roles | jedinečné role |
+| `any role` | any role | libovolná role |
+| `the highest-tier task` | the highest-tier task | úkol s nejvyšší úrovní |
+| `the highest-quantity task` | the highest-quantity task | úkol s nejvyšším množstvím |
+| `All Skills Max Cape` | All Skills Max Cape | Plášť Max. (všechny dovednosti) |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Zdobený plášť maxima (všechny dovednosti) |
+| `All Skills Skill Cape` | All Skills Skill Cape | Plášť Max. (všechny dovednosti) |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Zdobený plášť maxima (všechny dovednosti) |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Kompasy: +{0}% (+{1} kroků/s) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Milníky Pevnosti: +{0}% (+{1} kroků/s) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% kompasy ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% milníky Pevnosti |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Vitalita úroveň {0} základ |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% strom Průniku |
+| `Traditional Chinese translation` | Traditional Chinese translation | Překlad do tradiční čínštiny |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Kuchařovo koření |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Kuchařovo koření |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Kuchařovo koření |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Kuchařovo koření |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Kuchařovo koření |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Kuchařovo koření |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Kuchařovo koření |
+| `Chef's Spice` | Chef's Spice | Kuchařovo koření |
+| `Chef` | Chef | Kuchař |

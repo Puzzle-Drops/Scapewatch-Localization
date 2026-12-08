@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Βάρδος |
 | Discover | Ανακάλυψη |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Ο θάνατος σού κόστισε επίσης τον τελευταίο σου χρυσό: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Κόστος θανάτου: -{0} χρυσός |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Ο θάνατος ακυρώνει την αποστολή στην οποία πέθανες και κοστίζει όσες πιστώσεις ξαναρίξιμου και η παράλειψή της, ή όσες σου έχουν απομείνει, συν {0} χρυσό ανά συνολικό επίπεδο. Επίσης αλλάζει τον τύπο αποστολής ξανά σε Δεξιότητες, και η νέα σειρά που προσθέτει έχει αποστολές δεξιοτήτων που δεν μπορούν να είναι τυχερές. Η υπόλοιπη ουρά σου μένει ανέπαφη. |
+| `UTC Clock` | UTC Clock | Ρολόι UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Εμφανίζει την ώρα του διακομιστή (UTC) στο πάνελ συνομιλίας. Τα ημερήσια εργαλεία και τα ευρήματα των γιορτών ανανεώνονται στις 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Τα ημερήσια εργαλεία και τα ευρήματα των γιορτών ανανεώνονται στις 00:00 UTC. |
+| `Used today` | Used today | Χρησιμοποιήθηκε σήμερα |
+| `@utc_server_time` | Server time: {0} UTC | Ώρα διακομιστή: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Η ώρα σου: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Ημερήσια ανανέωση σε {0} ώ. {1} λ. |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × επίπεδο Παζαριού) XP πάνελ Παζαριού |
+| `@requires_clauses` | Requires {0} | Απαιτούνται: {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Τρέχον: -{0}% (ενεργό Σφρίγος {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Τρέχον: {0}x ({1}/{2} πηγές) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Ξεκλειδώνει όταν και οι {0} δεξιότητες αποκτήσουν διακοσμημένο μανδύα |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Διακοσμημένος μανδύας {0} |
+| `@skill_cape_of` | {0} Skill Cape | Μανδύας {0} |
+| `@skill_tree_of` | {0} Skill Tree | Δέντρο δεξιοτήτων: {0} |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: {1}% πιθανότητα να επιλεγεί αυτόματα {2} αν ο προηγούμενος αυτοματιστής απέτυχε. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1}% πιθανότητα να επιλεγεί αυτόματα {2}. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Επ {1}{2} |
+| `@step_n` | Step {0}: | Βήμα {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (μόνο {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Οποιοδήποτε όπλο) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# ρίψη για σεντούκι θησαυρού} other {+# ρίψεις για σεντούκι θησαυρού}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {διάρκεια # εργασίας} other {διάρκεια # εργασιών}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, στο ενεργό επίπεδο {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% πιθανότητα αποφυγής επιθέσεων |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px ακτίνα αποκάλυψης ομίχλης στο περπάτημα |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px ακτίνα αποκάλυψης ομίχλης κατά την άφιξη |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Μέγ. περγαμηνές ανά βαθμίδα: {0} (εργαλεία Ανακάλυψης: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% πιθανότητα τυχερής αποστολής ανά επίπεδο |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Τρέχον: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | Από ολοκληρώσεις εργασιών δεξιοτήτων T{0} (1/{1}, μετά γυαλιστερό 1/{2}) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | Από ολοκληρώσεις εργασιών δεξιοτήτων T{0} (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% χρυσός από λεηλασία, βάρδο, σεντούκια, παζάρι, επιδρομές και λάφυρα τεράτων |
+| `@alms_level_n` | Alms Level {0} | Επίπεδο Ελεημοσύνης {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% XP μάχης / +{2}% πιθανότητα κριτ / +{3}% κριτ ζημιά |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% όλο το XP / +{2}% ταχύτητα κίνησης (+ πηγή ενέργειας) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% όλο το XP / -{2}δ χρόνος ενεργειών / +{3}% ταχύτητα κίνησης (+ πηγή ενέργειας) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% όλο το XP / -{2}δ χρόνος ενεργειών |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% όλο το XP / +{2}% διπλή συλλογή |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% όλο το XP / +{2}% εξοικονόμηση υλικών |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% όλο το XP / +{2}% επιτυχία |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% όλο το XP / +{2}% ταχύτητα κίνησης |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} θέσεις αποθέματος |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% θεραπεία από τροφή |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% πιθανότητα διαφθοράς τέρατος |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}δ χρόνος αναμονής αυτόματου φαγητού |
+| `@avg_bank_dist` | Avg bank distance: {0} | Μέση απόσταση από τράπεζα: {0} |
+| `@diary_n_at` | {0} at {1} | {0} με βάρος {1} |
+| `@diary_paid` | {0} paid (kept) | {0} πληρωμένα (διατηρούνται) |
+| `@refund_cost` | refund ({0}) | επιστροφή ({0}) |
+| `@hosted_by` | hosted by {0} | οικοδεσπότης: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Μπορεί να μπει οποιοσδήποτε ρόλος με και τις δύο δεξιότητες σε επίπεδο {0}+. Επιτρέπονται διπλοί ρόλοι |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Χρειάζεσαι έναν ελεύθερο ρόλο με και τις δύο δεξιότητες σε επίπεδο {0}+. Ένας παίκτης ανά ρόλο |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Χρειάζεσαι οποιονδήποτε ρόλο με και τις δύο δεξιότητες σε επίπεδο {0}+ |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Χρειάζεσαι έναν ελεύθερο ρόλο, που δεν τον έχει κανείς στην ομάδα, με και τις δύο δεξιότητες σε επίπεδο {0}+ |
+| `@personal_hiscores` | Personal Hiscores for {0} | Προσωπικές βαθμολογίες: {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Εξόντωσες ένα διεφθαρμένο τέρας: {0}. +{1} XP Εξολόθρευσης, +{2} XP Πνεύματος και 2x ζαριές λαφύρων. |
+| `@name_dropped` | {0} dropped {1}! | {0}: έπεσε {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | Τελείωσαν τα πυρομαχικά: {0}. Αυτόματος εξοπλισμός: {1}. |
+| `@crystal_teleport` | {0} teleported to {1}! | Ο {0} σε μετέφερε στην τοποθεσία {1}! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} επίπεδο {1} |
+| `@f:req_total_clause` | {0} total level | συνολικό επίπεδο {0} |
+| `Compasses` | Compasses | Πυξίδες |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Χαώδης γλύφος μπουντρουμιού |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Χαώδης πλάκα μπουντρουμιού |
+| `Owned` | Owned | Στην κατοχή σου |
+| `Next fight` | Next fight | Επόμενη μάχη |
+| `7th` | 7th | 7η |
+| `allocate` | allocate | επένδυση |
+| `info` | info | πληροφορίες |
+| `tap again` | tap again | δεύτερο πάτημα |
+| `unique roles` | unique roles | μοναδικοί ρόλοι |
+| `any role` | any role | οποιοσδήποτε ρόλος |
+| `the highest-tier task` | the highest-tier task | η αποστολή με την υψηλότερη βαθμίδα |
+| `the highest-quantity task` | the highest-quantity task | η αποστολή με την υψηλότερη ποσότητα |
+| `All Skills Max Cape` | All Skills Max Cape | Μανδύας Max |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Διακοσμημένος μανδύας μεγίστου |
+| `All Skills Skill Cape` | All Skills Skill Cape | Μανδύας Max |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Διακοσμημένος μανδύας μεγίστου |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Πυξίδες: +{0}% (+{1} βήματα/δευτ) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Ορόσημα Δοκιμασίας: +{0}% (+{1} βήματα/δευτ) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% πυξίδες ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% ορόσημα Δοκιμασίας |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Σφρίγος επίπεδο {0} βάση |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% δέντρο Εμβάθυνσης |
+| `Traditional Chinese translation` | Traditional Chinese translation | Μετάφραση στα παραδοσιακά κινεζικά |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Μπαχαρικό του σεφ |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Μπαχαρικό του σεφ |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Μπαχαρικό του σεφ |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Μπαχαρικό του σεφ |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Μπαχαρικό του σεφ |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Μπαχαρικό του σεφ |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Μπαχαρικό του σεφ |
+| `Chef's Spice` | Chef's Spice | Μπαχαρικό του σεφ |
+| `Chef` | Chef | Σεφ |

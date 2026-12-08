@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Nhạc công |
 | Discover | Khám phá |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Chết còn lấy nốt số vàng cuối cùng của bạn: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Giá của cái chết: -{0} vàng |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Chết sẽ hủy nhiệm vụ mà bạn đã chết và tốn số điểm gieo lại bằng việc bỏ qua nó, hoặc số bạn còn lại, cộng thêm {0} vàng mỗi tổng cấp. Nó cũng chuyển Loại nhiệm vụ về lại Kỹ năng, và hàng mới nó thêm vào là các nhiệm vụ kỹ năng không thể may mắn. Phần còn lại của hàng đợi không bị ảnh hưởng. |
+| `UTC Clock` | UTC Clock | Đồng hồ UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Hiển thị giờ máy chủ (UTC) trên khung trò chuyện. Công cụ hằng ngày và món đồ tìm kiếm dịp lễ được làm mới lúc 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Công cụ hằng ngày và món đồ tìm kiếm dịp lễ được làm mới lúc 00:00 UTC. |
+| `Used today` | Used today | Đã dùng hôm nay |
+| `@utc_server_time` | Server time: {0} UTC | Giờ máy chủ: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Giờ của bạn: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Làm mới hằng ngày sau {0} giờ {1} phút |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × cấp Mặc cả) XP bảng Mặc cả |
+| `@requires_clauses` | Requires {0} | Cần {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Hiện tại: -{0}% (Sung lực hiệu dụng {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Hiện tại: {0}x ({1}/{2} nguồn) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Mở khóa khi tất cả {0} kỹ năng đều đạt Áo choàng viền |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Áo choàng kỹ năng viền {0} |
+| `@skill_cape_of` | {0} Skill Cape | Áo choàng kỹ năng {0} |
+| `@skill_tree_of` | {0} Skill Tree | Cây kỹ năng {0} |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: {1}% cơ hội tự động chọn {2} nếu trình tự động hóa trước đó thất bại. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1}% cơ hội tự động chọn {2}. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Cấp {1}{2} |
+| `@step_n` | Step {0}: | Bước {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (chỉ {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Vũ khí bất kỳ) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, other {+# lượt rương kho báu}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, other {Kéo dài # nhiệm vụ}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, ở cấp hiệu dụng {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% cơ hội né đòn tấn công |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px bán kính vén sương mù khi đi bộ |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px bán kính vén sương mù khi đến nơi |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Tối đa {0} cuộn giấy mỗi bậc (công cụ Khám phá: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% cơ hội nhiệm vụ may mắn mỗi cấp |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Hiện tại: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | Từ việc hoàn thành nhiệm vụ kỹ năng T{0} (1/{1}, sau đó 1/{2} lấp lánh) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | Từ việc hoàn thành nhiệm vụ kỹ năng T{0} (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% vàng từ cướp bóc, nhạc công, rương, mặc cả, raid và đồ rơi của quái |
+| `@alms_level_n` | Alms Level {0} | Cấp Bố thí {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% XP chiến đấu / +{2}% cơ hội chí mạng / +{3}% sát thương chí mạng |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% toàn bộ XP / +{2}% tốc độ di chuyển (+ nguồn hành động) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% toàn bộ XP / -{2} giây thời gian hành động / +{3}% tốc độ di chuyển (+ nguồn hành động) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% toàn bộ XP / -{2} giây thời gian hành động |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% toàn bộ XP / +{2}% thu hoạch kép |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% toàn bộ XP / +{2}% tiết kiệm nguyên liệu |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% toàn bộ XP / +{2}% thành công |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% toàn bộ XP / +{2}% tốc độ di chuyển |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} ô túi đồ |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% hồi máu từ thức ăn |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% cơ hội quái tha hóa |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1} giây thời gian hồi tự động ăn |
+| `@avg_bank_dist` | Avg bank distance: {0} | Khoảng cách trung bình đến ngân hàng: {0} |
+| `@diary_n_at` | {0} at {1} | {0} ở {1} |
+| `@diary_paid` | {0} paid (kept) | {0} đã trả (giữ lại) |
+| `@refund_cost` | refund ({0}) | hoàn lại ({0}) |
+| `@hosted_by` | hosted by {0} | chủ phòng: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Mọi vai trò có cả hai kỹ năng đạt cấp {0}+ đều có thể tham gia; cho phép trùng vai trò |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Bạn cần một vai trò còn trống có cả hai kỹ năng đạt cấp {0}+; mỗi vai trò một người chơi |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Bạn cần một vai trò bất kỳ có cả hai kỹ năng đạt cấp {0}+ |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Bạn cần một vai trò còn trống, chưa ai trong tổ đội đảm nhận, có cả hai kỹ năng đạt cấp {0}+ |
+| `@personal_hiscores` | Personal Hiscores for {0} | Bảng xếp hạng cá nhân của {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Bạn đã tiêu diệt {0} tha hóa. +{1} Diệt quái, +{2} XP Linh thể và 2x lượt rơi đồ. |
+| `@name_dropped` | {0} dropped {1}! | {0} đã rơi ra {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | Hết {0}. Đã tự động trang bị {1}. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} đã dịch chuyển bạn đến {1}! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} cấp {1} |
+| `@f:req_total_clause` | {0} total level | tổng cấp {0} |
+| `Compasses` | Compasses | La bàn |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Ký văn ngục tối hỗn mang |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Phiến đá ngục tối hỗn mang |
+| `Owned` | Owned | Đã sở hữu |
+| `Next fight` | Next fight | Trận tiếp theo |
+| `7th` | 7th | Hạng 7 |
+| `allocate` | allocate | cộng điểm |
+| `info` | info | thông tin |
+| `tap again` | tap again | chạm lần nữa |
+| `unique roles` | unique roles | vai trò riêng biệt |
+| `any role` | any role | mọi vai trò |
+| `the highest-tier task` | the highest-tier task | nhiệm vụ có cấp bậc cao nhất |
+| `the highest-quantity task` | the highest-quantity task | nhiệm vụ có số lượng cao nhất |
+| `All Skills Max Cape` | All Skills Max Cape | Áo choàng tối đa Tất cả kỹ năng |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Áo choàng tối đa viền Tất cả kỹ năng |
+| `All Skills Skill Cape` | All Skills Skill Cape | Áo choàng tối đa Tất cả kỹ năng |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Áo choàng tối đa viền Tất cả kỹ năng |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | La bàn: +{0}% (+{1} bước/giây) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Cột mốc Pháo đài: +{0}% (+{1} bước/giây) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% la bàn ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% cột mốc Pháo đài |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Sung lực cấp {0} cơ bản |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% cây Thâm nhập |
+| `Traditional Chinese translation` | Traditional Chinese translation | Bản dịch tiếng Trung phồn thể |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Gia vị của đầu bếp |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Gia vị của đầu bếp |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Gia vị của đầu bếp |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Gia vị của đầu bếp |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Gia vị của đầu bếp |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Gia vị của đầu bếp |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Gia vị của đầu bếp |
+| `Chef's Spice` | Chef's Spice | Gia vị của đầu bếp |
+| `Chef` | Chef | Đầu bếp |

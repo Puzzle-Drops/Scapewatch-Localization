@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Ontdekken |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Doodgaan kostte ook je laatste goud: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Kosten van de dood: -{0} goud |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Doodgaan annuleert de taak waarop je stierf en kost evenveel herwerptegoed als die overslaan, of wat je nog over hebt, plus {0} goud per totaalniveau. Ook zet het het taaktype terug op Vaardigheden, en de nieuwe rij die het toevoegt bevat vaardigheidstaken die niet gelukkig kunnen zijn. De rest van je wachtrij blijft onaangeroerd. |
+| `UTC Clock` | UTC Clock | UTC-klok |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Toont de servertijd (UTC) op het chatpaneel. Dagelijkse hulpmiddelen en feestvondsten worden om 00:00 UTC vernieuwd. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Dagelijkse hulpmiddelen en feestvondsten worden om 00:00 UTC vernieuwd. |
+| `Used today` | Used today | Vandaag gebruikt |
+| `@utc_server_time` | Server time: {0} UTC | Servertijd: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Jouw tijd: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Dagelijkse vernieuwing over {0} u {1} min |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × Ruilhandel-niveau) ruilhandelpaneel-XP |
+| `@requires_clauses` | Requires {0} | Vereist {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Huidig: -{0}% (effectieve Levenslust {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Huidig: {0}x ({1}/{2} bronnen) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Wordt vrijgespeeld wanneer alle {0} vaardigheden hun getrimde mantel verdienen |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Getrimde {0}-vaardigheidsmantel |
+| `@skill_cape_of` | {0} Skill Cape | {0}-vaardigheidsmantel |
+| `@skill_tree_of` | {0} Skill Tree | {0}-boom |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: {1}% kans om automatisch {2} te kiezen als de vorige automatiseerder faalde. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1}% kans om automatisch {2} te kiezen. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Niv {1}{2} |
+| `@step_n` | Step {0}: | Stap {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (alleen {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Elk wapen) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# schatkistworp} other {+# schatkistworpen}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {Duur: # taak} other {Duur: # taken}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, op effectief niveau {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% kans om aanvallen te ontwijken |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px mistradius tijdens het lopen |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px mistradius bij aankomst |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Max. {0} schatrollen per tier (Ontdekken-gereedschap: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% kans op gelukstaak per niveau |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Huidig: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | Uit voltooide T{0}-vaardigheidstaken (1/{1}, daarna 1/{2} glanzend) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | Uit voltooide T{0}-vaardigheidstaken (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% goud uit plunderen, bard, kisten, ruilhandel, raids en monsterdrops |
+| `@alms_level_n` | Alms Level {0} | Aalmoes-niveau {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% gevechts-XP / +{2}% critkans / +{3}% critschade |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% alle XP / +{2}% bewegingssnelheid (+ actiebron) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% alle XP / -{2}s actieduur / +{3}% bewegingssnelheid (+ actiebron) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% alle XP / -{2}s actieduur |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% alle XP / +{2}% dubbel verzamelen |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% alle XP / +{2}% materiaalbesparing |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% alle XP / +{2}% slaagkans |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% alle XP / +{2}% bewegingssnelheid |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} inventarisplaatsen |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% voedselgenezing |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% corruptiekans |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}s afkoeltijd voor automatisch eten |
+| `@avg_bank_dist` | Avg bank distance: {0} | Gem. afstand tot bank: {0} |
+| `@diary_n_at` | {0} at {1} | {0} op {1} |
+| `@diary_paid` | {0} paid (kept) | {0} betaald (behouden) |
+| `@refund_cost` | refund ({0}) | terugbetalen ({0}) |
+| `@hosted_by` | hosted by {0} | gehost door {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Elke rol met beide vaardigheden op niveau {0}+ kan meedoen; dubbele rollen toegestaan |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Je hebt een vrije rol nodig met beide vaardigheden op niveau {0}+; één speler per rol |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Je hebt een willekeurige rol nodig met beide vaardigheden op niveau {0}+ |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Je hebt een vrije rol nodig, die niemand in de groep heeft, met beide vaardigheden op niveau {0}+ |
+| `@personal_hiscores` | Personal Hiscores for {0} | Persoonlijke topscores van {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Je hebt een verdorven {0} verslagen. +{1} Slacht-XP, +{2} Geest-XP en dubbele buitworpen. |
+| `@name_dropped` | {0} dropped {1}! | {0} heeft {1} gedropt! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | Geen {0} meer. Automatisch uitgerust: {1}. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} heeft je naar {1} geteleporteerd! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} niveau {1} |
+| `@f:req_total_clause` | {0} total level | totaalniveau {0} |
+| `Compasses` | Compasses | Kompassen |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Chaos-Kerker Glyfe |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Chaos-Kerker Steentafel |
+| `Owned` | Owned | In bezit |
+| `Next fight` | Next fight | Volgend gevecht |
+| `7th` | 7th | 7e |
+| `allocate` | allocate | toewijzen |
+| `info` | info | info |
+| `tap again` | tap again | tik opnieuw |
+| `unique roles` | unique roles | unieke rollen |
+| `any role` | any role | elke rol |
+| `the highest-tier task` | the highest-tier task | de taak met de hoogste tier |
+| `the highest-quantity task` | the highest-quantity task | de taak met de hoogste hoeveelheid |
+| `All Skills Max Cape` | All Skills Max Cape | Alle-Vaardigheden-Max-mantel |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Getrimde Alle-Vaardigheden-Maximummantel |
+| `All Skills Skill Cape` | All Skills Skill Cape | Alle-Vaardigheden-Max-mantel |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Getrimde Alle-Vaardigheden-Maximummantel |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Kompassen: +{0}% (+{1} stappen/sec) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Vestingmijlpalen: +{0}% (+{1} stappen/sec) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% kompassen ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% vestingmijlpalen |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Levenslust niveau {0} basis |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% Delven-boom |
+| `Traditional Chinese translation` | Traditional Chinese translation | Traditioneel Chinese vertaling |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Chefs Kruiden |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Chefs Kruiden |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Chefs kruiden |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Chefs kruiden |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Chefs kruiden |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Chefs kruiden |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Chefs kruiden |
+| `Chef's Spice` | Chef's Spice | Chefs kruiden |
+| `Chef` | Chef | Chef |

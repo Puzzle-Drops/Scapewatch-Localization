@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Cântă |
 | Discover | Descoperire |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Moartea te-a costat și ultimul tău aur: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Costul morții: -{0} aur |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Moartea anulează sarcina la care ai murit și costă tot atâtea credite de rezvârlire cât săritul peste ea, sau câte îți mai rămân, plus {0} aur pe nivel total. De asemenea, readuce tipul de sarcină la Îndemânare, iar rândul nou pe care îl adaugă are sarcini de îndemânare care nu pot fi norocoase. Restul cozii rămâne neatins. |
+| `UTC Clock` | UTC Clock | Ceas UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Afișează ora serverului (UTC) pe panoul de chat. Uneltele zilnice și descoperirile de sărbătoare se reînnoiesc la 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Uneltele zilnice și descoperirile de sărbătoare se reînnoiesc la 00:00 UTC. |
+| `Used today` | Used today | Folosit azi |
+| `@utc_server_time` | Server time: {0} UTC | Ora serverului: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Ora ta: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Reînnoire zilnică în {0} h {1} min |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × nivelul de Troc) XP panou de troc |
+| `@requires_clauses` | Requires {0} | Necesită {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Curent: -{0}% (Vigoare efectivă {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Curent: {0}x ({1}/{2} surse) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Se deblochează când toate cele {0} abilități își obțin pelerina tivită |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Pelerina tivită a abilității {0} |
+| `@skill_cape_of` | {0} Skill Cape | Pelerina abilității {0} |
+| `@skill_tree_of` | {0} Skill Tree | Arborele {0} |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: {1}% șansă de a selecta automat {2} dacă automatizatorul anterior a eșuat. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1}% șansă de a selecta automat {2}. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Niv {1}{2} |
+| `@step_n` | Step {0}: | Pasul {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (doar {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Orice armă) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# aruncare la cufărul cu comori} few {+# aruncări la cufărul cu comori} other {+# de aruncări la cufărul cu comori}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {Durată: # sarcină} few {Durată: # sarcini} other {Durată: # de sarcini}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, la nivelul efectiv {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% șansă de a eschiva atacurile |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px rază de ceață la mers |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px rază de ceață la sosire |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Max. {0} pergamente per nivel (unelte de Descoperire: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% șansă de sarcină norocoasă per nivel |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Curent: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | Din finalizarea sarcinilor de abilitate T{0} (1/{1}, apoi 1/{2} lucitor) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | Din finalizarea sarcinilor de abilitate T{0} (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% aur din jaf, cântat, cufere, troc, raiduri și prăzi de la monștri |
+| `@alms_level_n` | Alms Level {0} | Nivel de Pomană {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% XP de luptă / +{2}% șansă de critic / +{3}% daune critice |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% la tot XP / +{2}% viteză de deplasare (+ sursă de acțiune) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% la tot XP / -{2}s durată de acțiune / +{3}% viteză de deplasare (+ sursă de acțiune) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% la tot XP / -{2}s durată de acțiune |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% la tot XP / +{2}% dublă recoltare |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% la tot XP / +{2}% economisire de materiale |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% la tot XP / +{2}% rată de succes |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% la tot XP / +{2}% viteză de deplasare |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} sloturi de inventar |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% vindecare din mâncare |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% șansă de corupere |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}s timp de așteptare al auto-mâncării |
+| `@avg_bank_dist` | Avg bank distance: {0} | Distanța medie până la bancă: {0} |
+| `@diary_n_at` | {0} at {1} | {0} la {1} |
+| `@diary_paid` | {0} paid (kept) | {0} plătite (păstrate) |
+| `@refund_cost` | refund ({0}) | rambursează ({0}) |
+| `@hosted_by` | hosted by {0} | găzduit de {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Orice rol cu ambele abilități la nivelul {0}+ se poate alătura; rolurile duplicate sunt permise |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Ai nevoie de un rol liber cu ambele abilități la nivelul {0}+; un jucător per rol |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Ai nevoie de orice rol cu ambele abilități la nivelul {0}+ |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Ai nevoie de un rol liber, pe care nu-l are nimeni din grup, cu ambele abilități la nivelul {0}+ |
+| `@personal_hiscores` | Personal Hiscores for {0} | Clasamente personale: {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Creatură coruptă ucisă: {0}. +{1} XP Vânătoare, +{2} XP Spirit și aruncări de pradă duble. |
+| `@name_dropped` | {0} dropped {1}! | {0} a lăsat {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | Nu mai ai {0}. Echipat automat: {1}. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} te-a teleportat la {1}! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} nivel {1} |
+| `@f:req_total_clause` | {0} total level | nivel total {0} |
+| `Compasses` | Compasses | Busole |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Glifă de temniță haotică |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Tăbliță de temniță haotică |
+| `Owned` | Owned | Deținut |
+| `Next fight` | Next fight | Următoarea luptă |
+| `7th` | 7th | locul 7 |
+| `allocate` | allocate | alocă |
+| `info` | info | info |
+| `tap again` | tap again | atinge din nou |
+| `unique roles` | unique roles | roluri unice |
+| `any role` | any role | orice rol |
+| `the highest-tier task` | the highest-tier task | sarcina de nivelul cel mai înalt |
+| `the highest-quantity task` | the highest-quantity task | sarcina cu cantitatea cea mai mare |
+| `All Skills Max Cape` | All Skills Max Cape | Pelerină Max a tuturor abilităților |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Pelerină maximă tivită a tuturor abilităților |
+| `All Skills Skill Cape` | All Skills Skill Cape | Pelerină Max a tuturor abilităților |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Pelerină maximă tivită a tuturor abilităților |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Busole: +{0}% (+{1} pași/sec) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Reperele probei: +{0}% (+{1} pași/sec) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% busole ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% reperele probei |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Vigoare nivel {0} bază |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% arborele Adâncirii |
+| `Traditional Chinese translation` | Traditional Chinese translation | Traducere în chineză tradițională |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Mirodenia bucătarului |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Mirodenia bucătarului |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Mirodenie a bucătarului |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Mirodenie a bucătarului |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Mirodenie a bucătarului |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Mirodenie a bucătarului |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Mirodenie a bucătarului |
+| `Chef's Spice` | Chef's Spice | Mirodenie a bucătarului |
+| `Chef` | Chef | Bucătar |

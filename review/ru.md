@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Бард |
 | Discover | Открытие |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Смерть также забрала ваше последнее золото: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Цена смерти: -{0} золота |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Смерть отменяет задачу, на которой вы погибли, и стоит столько же кредитов переброса, сколько её пропуск, или сколько у вас осталось, плюс {0} золота за каждый общий уровень. Также тип задачи снова переключается на Прокачку, а новая строка, которую она добавляет, состоит из задач прокачки, которые не могут быть удачными. Остальная очередь не меняется. |
+| `UTC Clock` | UTC Clock | Часы UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Показывает время сервера (UTC) на панели чата. Ежедневные инструменты и праздничные находки обновляются в 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Ежедневные инструменты и праздничные находки обновляются в 00:00 UTC. |
+| `Used today` | Used today | Использовано сегодня |
+| `@utc_server_time` | Server time: {0} UTC | Время сервера: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Ваше время: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Ежедневное обновление через {0} ч {1} мин |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × уровень Торга) XP за панель Торга |
+| `@requires_clauses` | Requires {0} | Требуется: {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Сейчас: -{0}% (эффективная Бодрость {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Сейчас: {0}x ({1}/{2} источников) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Разблокируется, когда все {0} навыков получат окантованный плащ |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Окантованный плащ навыка «{0}» |
+| `@skill_cape_of` | {0} Skill Cape | Плащ навыка «{0}» |
+| `@skill_tree_of` | {0} Skill Tree | Древо навыка «{0}» |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: с шансом {1}% автоматически выбирается {2}, если предыдущий автоматизатор не сработал. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: с шансом {1}% автоматически выбирается {2}. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Ур {1}{2} |
+| `@step_n` | Step {0}: | Шаг {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (только {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Любое оружие) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# бросок на сундук с сокровищами} few {+# броска на сундук с сокровищами} many {+# бросков на сундук с сокровищами} other {+# броска на сундук с сокровищами}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {# задача длительности} few {# задачи длительности} many {# задач длительности} other {# задачи длительности}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, при эффективном уровне {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% к шансу уклониться от атаки |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px к радиусу рассеивания тумана при ходьбе |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px к радиусу рассеивания тумана по прибытии |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Макс. свитков на тир: {0} (инструменты Открытия: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% к шансу удачной задачи за уровень |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Сейчас: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | За выполнение задач навыков T{0} (1/{1}, затем блестящий 1/{2}) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | За выполнение задач навыков T{0} (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% золота от грабежа, барда, сундуков, торга, рейдов и добычи с мобов |
+| `@alms_level_n` | Alms Level {0} | Уровень Милостыни {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% боевого XP / +{2}% шанса крита / +{3}% критического урона |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% ко всему XP / +{2}% к скорости передвижения (+ источник действия) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% ко всему XP / -{2}с времени действий / +{3}% к скорости передвижения (+ источник действия) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% ко всему XP / -{2}с времени действий |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% ко всему XP / +{2}% к двойному сбору |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% ко всему XP / +{2}% к экономии материала |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% ко всему XP / +{2}% к успешности |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% ко всему XP / +{2}% к скорости передвижения |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} к ячейкам инвентаря |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% к лечению едой |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% к шансу осквернить моба |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}с к перезарядке авто-еды |
+| `@avg_bank_dist` | Avg bank distance: {0} | Ср. расстояние до банка: {0} |
+| `@diary_n_at` | {0} at {1} | {0} с весом {1} |
+| `@diary_paid` | {0} paid (kept) | {0} оплачено (сохраняется) |
+| `@refund_cost` | refund ({0}) | вернуть ({0}) |
+| `@hosted_by` | hosted by {0} | организатор: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Может присоединиться любая роль, у которой оба навыка {0}+ уровня; роли могут повторяться |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Нужна свободная роль, у которой оба навыка {0}+ уровня; один игрок на роль |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Нужна любая роль, у которой оба навыка {0}+ уровня |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Нужна свободная роль, не занятая никем в группе, у которой оба навыка {0}+ уровня |
+| `@personal_hiscores` | Personal Hiscores for {0} | Личные рекорды: {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Вы убили осквернённого монстра: {0}. +{1} XP Истребления, +{2} XP Духа и 2x броски добычи. |
+| `@name_dropped` | {0} dropped {1}! | {0}: выпало {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | Закончились боеприпасы: {0}. Автоматически экипировано: {1}. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} телепортировал вас в локацию «{1}»! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} уровень {1} |
+| `@f:req_total_clause` | {0} total level | общий уровень {0} |
+| `Compasses` | Compasses | Компасы |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Глиф Подземелья хаоса |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Скрижаль Подземелья хаоса |
+| `Owned` | Owned | Имеется |
+| `Next fight` | Next fight | Следующий бой |
+| `7th` | 7th | 7-е |
+| `allocate` | allocate | активировать |
+| `info` | info | инфо |
+| `tap again` | tap again | повторное касание |
+| `unique roles` | unique roles | уникальные роли |
+| `any role` | any role | любая роль |
+| `the highest-tier task` | the highest-tier task | задача наивысшего тира |
+| `the highest-quantity task` | the highest-quantity task | задача с наибольшим количеством |
+| `All Skills Max Cape` | All Skills Max Cape | Макс. плащ |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Окантованный максимальный плащ |
+| `All Skills Skill Cape` | All Skills Skill Cape | Макс. плащ |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Окантованный максимальный плащ |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Компасы: +{0}% (+{1} шагов/сек) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Вехи Гонтлета: +{0}% (+{1} шагов/сек) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% компасы ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% вехи Гонтлета |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Бодрость уровень {0} базово |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% древо Погружения |
+| `Traditional Chinese translation` | Traditional Chinese translation | Перевод на традиционный китайский |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Пряность повара |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Пряность повара |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Пряность повара |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Пряность повара |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Пряность повара |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Пряность повара |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Пряность повара |
+| `Chef's Spice` | Chef's Spice | Пряность повара |
+| `Chef` | Chef | Повар |

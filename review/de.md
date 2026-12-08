@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Barde |
 | Discover | Entdecken |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Der Tod hat dich außerdem dein letztes Gold gekostet: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Todeskosten: -{0} Gold |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Der Tod bricht die Aufgabe ab, bei der du gestorben bist, und kostet so viel Neuwurf-Guthaben wie das Überspringen, oder was dir noch bleibt, plus {0} Gold pro Gesamtstufe. Außerdem stellt er den Aufgabentyp wieder auf Fertigkeiten, und die neue Zeile, die er hinzufügt, besteht aus Fertigkeitsaufgaben, die nicht glücklich sein können. Der Rest deiner Warteschlange bleibt unberührt. |
+| `UTC Clock` | UTC Clock | UTC-Uhr |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Zeigt die Serverzeit (UTC) am Chatfenster. Tägliche Werkzeuge und Feiertagsfunde werden um 00:00 UTC erneuert. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Tägliche Werkzeuge und Feiertagsfunde werden um 00:00 UTC erneuert. |
+| `Used today` | Used today | Heute verwendet |
+| `@utc_server_time` | Server time: {0} UTC | Serverzeit: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Deine Zeit: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Tägliche Erneuerung in {0} Std. {1} Min. |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × Feilschen-Stufe) Feilschen-Panel-XP |
+| `@requires_clauses` | Requires {0} | Erfordert {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Aktuell: -{0}% (effektive Tatkraft {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Aktuell: {0}x ({1}/{2} Quellen) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Wird freigeschaltet, wenn alle {0} Fertigkeiten ihren verzierten Umhang verdienen |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Verzierter {0}-Fertigkeitsumhang |
+| `@skill_cape_of` | {0} Skill Cape | {0}-Fertigkeitsumhang |
+| `@skill_tree_of` | {0} Skill Tree | {0}-Baum |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0} Automatisierer: {1} % Chance, automatisch {2} auszuwählen, falls der vorherige fehlschlug. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0} Automatisierer: {1} % Chance, automatisch {2} auszuwählen. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} St {1}{2} |
+| `@step_n` | Step {0}: | Schritt {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (nur {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Beliebige Waffe) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# Schatztruhen-Wurf} other {+# Schatztruhen-Würfe}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {Dauer: # Aufgabe} other {Dauer: # Aufgaben}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, bei effektiver Stufe {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% Chance, Angriffen auszuweichen |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px Nebelradius beim Gehen |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px Nebelradius bei Ankunft |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Max. {0} Schriftrollen pro Stufe (Entdecken-Werkzeuge: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% Chance auf glückliche Aufgaben pro Stufe |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Aktuell: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | Durch abgeschlossene T{0}-Fertigkeitsaufgaben (1/{1}, dann 1/{2} glänzend) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | Durch abgeschlossene T{0}-Fertigkeitsaufgaben (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% Gold aus Plündern, Barde, Truhen, Feilschen, Raids und Monsterbeute |
+| `@alms_level_n` | Alms Level {0} | Almosen-Stufe {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% Kampf-XP / +{2}% Krit-Chance / +{3}% Krit-Schaden |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% gesamte XP / +{2}% Bewegungsgeschwindigkeit (+ Aktionsquelle) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% gesamte XP / -{2}s Aktionsdauer / +{3}% Bewegungsgeschwindigkeit (+ Aktionsquelle) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% gesamte XP / -{2}s Aktionsdauer |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% gesamte XP / +{2}% Doppelsammeln |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% gesamte XP / +{2}% Materialersparnis |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% gesamte XP / +{2}% Erfolgsrate |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% gesamte XP / +{2}% Bewegungsgeschwindigkeit |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} Inventarplätze |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% Nahrungsheilung |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% Korruptionschance |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}s Abklingzeit für automatisches Essen |
+| `@avg_bank_dist` | Avg bank distance: {0} | Durchschn. Entfernung zur Bank: {0} |
+| `@diary_n_at` | {0} at {1} | {0} auf {1} |
+| `@diary_paid` | {0} paid (kept) | {0} bezahlt (behalten) |
+| `@refund_cost` | refund ({0}) | erstatten ({0}) |
+| `@hosted_by` | hosted by {0} | Host: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Jede Rolle mit beiden Fertigkeiten auf Stufe {0}+ kann beitreten; doppelte Rollen erlaubt |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Du brauchst eine freie Rolle mit beiden Fertigkeiten auf Stufe {0}+; ein Spieler pro Rolle |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Du brauchst eine beliebige Rolle mit beiden Fertigkeiten auf Stufe {0}+ |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Du brauchst eine freie Rolle, die niemand in der Gruppe hat, mit beiden Fertigkeiten auf Stufe {0}+ |
+| `@personal_hiscores` | Personal Hiscores for {0} | Persönliche Bestenlisten von {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Verderbter Gegner erlegt: {0}. +{1} Erlegen-XP, +{2} Geist-XP und doppelte Beutewürfe. |
+| `@name_dropped` | {0} dropped {1}! | {0} hat {1} fallen gelassen! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | {0} aufgebraucht. Automatisch ausgerüstet: {1}. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} hat dich nach {1} teleportiert! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} Stufe {1} |
+| `@f:req_total_clause` | {0} total level | Gesamtstufe {0} |
+| `Compasses` | Compasses | Kompasse |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Chaos-Verlies-Glyphe |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Chaos-Verlies-Steintafel |
+| `Owned` | Owned | Im Besitz |
+| `Next fight` | Next fight | Nächster Kampf |
+| `7th` | 7th | 7. |
+| `allocate` | allocate | vergeben |
+| `info` | info | Info |
+| `tap again` | tap again | erneut tippen |
+| `unique roles` | unique roles | einzigartige Rollen |
+| `any role` | any role | beliebige Rolle |
+| `the highest-tier task` | the highest-tier task | die Aufgabe mit der höchsten Stufe |
+| `the highest-quantity task` | the highest-quantity task | die Aufgabe mit der höchsten Menge |
+| `All Skills Max Cape` | All Skills Max Cape | Alle-Fähigkeiten-Max-Umhang |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Verzierter Alle-Fähigkeiten-Maximalumhang |
+| `All Skills Skill Cape` | All Skills Skill Cape | Alle-Fähigkeiten-Max-Umhang |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Verzierter Alle-Fähigkeiten-Maximalumhang |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Kompasse: +{0}% (+{1} Schritte/Sek) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Festungs-Meilensteine: +{0}% (+{1} Schritte/Sek) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% Kompasse ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% Festungs-Meilensteine |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Tatkraft-Stufe {0} Basis |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% Ergründen-Baum |
+| `Traditional Chinese translation` | Traditional Chinese translation | Traditionelle chinesische Übersetzung |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Chef's Gewürz |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Chef's Gewürz |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Chef's Gewürz |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Chef's Gewürz |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Chef's Gewürz |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Chef's Gewürz |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Chef's Gewürz |
+| `Chef's Spice` | Chef's Spice | Chef's Gewürz |
+| `Chef` | Chef | Chef |

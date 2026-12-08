@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Penyair |
 | Discover | Terokai |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Mati juga memakan baki emas terakhir anda: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Kos kematian: -{0} emas |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Mati membatalkan tugas yang anda mati padanya dan memakan kredit lambung semula yang sama seperti melangkaunya, atau baki yang anda ada, serta {0} emas bagi setiap jumlah tahap. Ia juga menukar Jenis Tugas kembali kepada Kemahiran, dan baris baharu yang ditambahnya ialah tugas kemahiran yang tidak boleh bertuah. Selebihnya dalam baris gilir kekal tidak berubah. |
+| `UTC Clock` | UTC Clock | Jam UTC |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Tunjukkan waktu pelayan (UTC) pada panel sembang. Alat harian dan penemuan perayaan ditetapkan semula pada 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Alat harian dan penemuan perayaan ditetapkan semula pada 00:00 UTC. |
+| `Used today` | Used today | Sudah digunakan hari ini |
+| `@utc_server_time` | Server time: {0} UTC | Waktu pelayan: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Waktu anda: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Tetapan semula harian dalam {0} j {1} m |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × tahap Tawar-menawar) XP panel tawar-menawar |
+| `@requires_clauses` | Requires {0} | Memerlukan {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Semasa: -{0}% (Cergas berkesan {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Semasa: {0}x ({1}/{2} sumber) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Dibuka apabila semua {0} kemahiran memperoleh Jubah berhias |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Jubah Kemahiran Berhias {0} |
+| `@skill_cape_of` | {0} Skill Cape | Jubah Kemahiran {0} |
+| `@skill_tree_of` | {0} Skill Tree | Pokok Kemahiran {0} |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: {1}% peluang untuk memilih secara automatik {2} jika pengautomat sebelumnya gagal. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1}% peluang untuk memilih secara automatik {2}. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Thp {1}{2} |
+| `@step_n` | Step {0}: | Langkah {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} ({1} sahaja) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Sebarang senjata) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, other {+# pusingan peti harta karun}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, other {Tempoh # tugas}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, pada tahap berkesan {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% peluang mengelak serangan |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px jejari dedah kabus semasa berjalan |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px jejari dedah kabus semasa tiba |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Maks {0} gulungan setiap tier (alat Terokai: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% peluang tugasan bertuah setiap tahap |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Semasa: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | Daripada penyelesaian tugas kemahiran T{0} (1/{1}, kemudian 1/{2} berkilau) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | Daripada penyelesaian tugas kemahiran T{0} (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% emas daripada merampas, penyair, peti, tawar-menawar, raid dan jatuhan mob |
+| `@alms_level_n` | Alms Level {0} | Peringkat Sedekah {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% XP tempur / +{2}% peluang krit / +{3}% kerosakan krit |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% semua XP / +{2}% kelajuan pergerakan (+ sumber tindakan) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% semua XP / -{2}s tempoh tindakan / +{3}% kelajuan pergerakan (+ sumber tindakan) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% semua XP / -{2}s tempoh tindakan |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% semua XP / +{2}% kutip ganda |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% semua XP / +{2}% jimat bahan |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% semua XP / +{2}% kejayaan |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% semua XP / +{2}% kelajuan pergerakan |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} slot inventori |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% penyembuhan makanan |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% peluang mob terkorup |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}s tempoh sejuk Auto Makan |
+| `@avg_bank_dist` | Avg bank distance: {0} | Purata jarak ke bank: {0} |
+| `@diary_n_at` | {0} at {1} | {0} pada {1} |
+| `@diary_paid` | {0} paid (kept) | {0} dibayar (dikekalkan) |
+| `@refund_cost` | refund ({0}) | bayar balik ({0}) |
+| `@hosted_by` | hosted by {0} | dihoskan oleh {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Sebarang peranan dengan kedua-dua kemahiran pada tahap {0}+ boleh menyertai; peranan yang sama dibenarkan |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Anda perlukan peranan kosong dengan kedua-dua kemahiran pada tahap {0}+; satu pemain setiap peranan |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Anda perlukan sebarang peranan dengan kedua-dua kemahiran pada tahap {0}+ |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Anda perlukan peranan kosong, yang tidak dipegang sesiapa dalam kumpulan, dengan kedua-dua kemahiran pada tahap {0}+ |
+| `@personal_hiscores` | Personal Hiscores for {0} | Hiscore Peribadi untuk {0} |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Anda telah membunuh {0} terkorup. +{1} Bunuh, +{2} XP Roh, dan 2x pusingan rampasan. |
+| `@name_dropped` | {0} dropped {1}! | {0} menjatuhkan {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | {0} habis. {1} dipasang secara automatik. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} memindahkan anda ke {1}! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} tahap {1} |
+| `@f:req_total_clause` | {0} total level | jumlah tahap {0} |
+| `Compasses` | Compasses | Kompas |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Glif Penjara Bawah Tanah Huru-hara |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Tablet Batu Penjara Bawah Tanah Huru-hara |
+| `Owned` | Owned | Dimiliki |
+| `Next fight` | Next fight | Pertempuran seterusnya |
+| `7th` | 7th | ke-7 |
+| `allocate` | allocate | peruntukkan |
+| `info` | info | maklumat |
+| `tap again` | tap again | ketik lagi |
+| `unique roles` | unique roles | peranan unik |
+| `any role` | any role | sebarang peranan |
+| `the highest-tier task` | the highest-tier task | tugas bertingkat tertinggi |
+| `the highest-quantity task` | the highest-quantity task | tugas berkuantiti tertinggi |
+| `All Skills Max Cape` | All Skills Max Cape | Jubah Maks Semua Kemahiran |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Jubah maksimum berhias Semua Kemahiran |
+| `All Skills Skill Cape` | All Skills Skill Cape | Jubah Maks Semua Kemahiran |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Jubah maksimum berhias Semua Kemahiran |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Kompas: +{0}% (+{1} langkah/saat) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Pencapaian Kubu: +{0}% (+{1} langkah/saat) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% kompas ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% pencapaian Kubu |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Cergas tahap {0} asas |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% pokok Selami |
+| `Traditional Chinese translation` | Traditional Chinese translation | Terjemahan Bahasa Cina Tradisional |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Rempah cef |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Rempah cef |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Rempah cef |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Rempah cef |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Rempah cef |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Rempah cef |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Rempah cef |
+| `Chef's Spice` | Chef's Spice | Rempah cef |
+| `Chef` | Chef | Cef |

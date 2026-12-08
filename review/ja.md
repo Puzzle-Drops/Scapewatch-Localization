@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟遊 |
 | Discover | 探索 |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | 死亡で残りのゴールド{0}も消費しました。 |
 | `@death_gold_popup` | Death cost: -{0} gold | 死亡のコスト：ゴールド -{0} |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | 死亡すると、死亡したタスクが取り消され、スキップと同じリロールクレジット（足りない場合は残り全部）と、合計レベルごとに{0}ゴールドを消費します。タスク種別もスキルに戻り、追加される新しい行は幸運にならないスキルタスクになります。キューの残りはそのままです。 |
+| `UTC Clock` | UTC Clock | UTC時計 |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | チャットパネルにサーバー時刻（UTC）を表示します。デイリーツールとイベントの探し物は 00:00 UTC にリセットされます。 |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | デイリーツールとイベントの探し物は 00:00 UTC にリセットされます。 |
+| `Used today` | Used today | 本日使用済み |
+| `@utc_server_time` | Server time: {0} UTC | サーバー時刻：{0} UTC |
+| `@utc_your_time` | Your time: {0} | あなたの時刻：{0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | デイリーリセットまで {0}時間{1}分 |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} ×（{1} × 交易レベル）交易パネル経験値 |
+| `@requires_clauses` | Requires {0} | {0}が必要 |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | 現在: -{0}%（活力の実効レベル{1}） |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | 現在: {0}x（ソース{1}/{2}） |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | 全{0}スキルが装飾ケープを獲得すると解放 |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | {0}の装飾スキルケープ |
+| `@skill_cape_of` | {0} Skill Cape | {0}のスキルケープ |
+| `@skill_tree_of` | {0} Skill Tree | {0}スキルツリー |
+| `@status_tag` | {0} ({1}) | {0}（{1}） |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}：前の自動化が失敗した場合、{1}%の確率で{2}を自動選択する。 |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}：{1}%の確率で{2}を自動選択する。 |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Lv {1}{2} |
+| `@step_n` | Step {0}: | ステップ{0}： |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0}（{1}専用） |
+| `@weapon_any` | {0} (Any weapon) | {0}（任意の武器） |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, other {宝箱ロール+#回}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, other {持続時間#タスク}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}（実効レベル{1}時） |
+| `@dodge_chance` | +{0}% chance to dodge attacks | 攻撃回避率+{0}% |
+| `@fog_walking` | +{0} px walking fog radius | 歩行時の霧解除半径+{0}px |
+| `@fog_arrival` | +{0} px arrival fog radius | ノード到着時の霧解除半径+{0}px |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | ティアごとに最大{0}枚のスクロール（探索ツール：{1}/{2}） |
+| `@luck_per_level` | +{0}% lucky task chance per level | レベルごとに幸運タスク確率+{0}% |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | 現在: {0} × {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | T{0}スキルタスク完了時にドロップ（1/{1}、その後光輝版1/{2}） |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | T{0}スキルタスク完了時にドロップ（1/{1}） |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | 略奪・吟遊・宝箱・交易・レイド・モブドロップのゴールド+{0}% |
+| `@alms_level_n` | Alms Level {0} | 施しレベル{0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} 戦闘XP+{1}% / クリティカル率+{2}% / クリティカルダメージ+{3}% |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} 全XP+{1}% / 移動速度+{2}%（アクションソース+1） |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} 全XP+{1}% / アクション時間-{2}秒 / 移動速度+{3}%（アクションソース+1） |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} 全XP+{1}% / アクション時間-{2}秒 |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} 全XP+{1}% / 二重採取+{2}% |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} 全XP+{1}% / 素材節約+{2}% |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} 全XP+{1}% / 成功率+{2}% |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} 全XP+{1}% / 移動速度+{2}% |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} インベントリスロット+{1} |
+| `@relic_spice` | {0} +{1}% food heal | {0} 食料回復量+{1}% |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} モブ腐敗確率+{1}% |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} 自動摂食クールダウン-{1}秒 |
+| `@avg_bank_dist` | Avg bank distance: {0} | 銀行までの平均距離：{0} |
+| `@diary_n_at` | {0} at {1} | {0}個が{1} |
+| `@diary_paid` | {0} paid (kept) | {0}個支払い済み（保持） |
+| `@refund_cost` | refund ({0}) | 解除（{0}） |
+| `@hosted_by` | hosted by {0} | ホスト：{0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | 両方のスキルがレベル{0}以上のロールなら参加可能。ロールの重複可 |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | 両方のスキルがレベル{0}以上の空きロールが必要。1ロールにつき1人 |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | 両方のスキルがレベル{0}以上のロールがいずれか1つ必要です |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | パーティーの誰も担当していない空きロールで、両方のスキルがレベル{0}以上のものが必要です |
+| `@personal_hiscores` | Personal Hiscores for {0} | {0}の個人ハイスコア |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | 腐敗した{0}を倒しました。討伐XP+{1}、精神XP+{2}、戦利品ロール2倍。 |
+| `@name_dropped` | {0} dropped {1}! | {0}から{1}がドロップした！ |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | {0}が尽きました。{1}を自動装備しました。 |
+| `@crystal_teleport` | {0} teleported to {1}! | {0}で{1}へテレポートしました！ |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0}のレベル{1} |
+| `@f:req_total_clause` | {0} total level | 合計レベル{0} |
+| `Compasses` | Compasses | コンパス |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | 混沌のダンジョングリフ |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | 混沌のダンジョンタブレット |
+| `Owned` | Owned | 所持 |
+| `Next fight` | Next fight | 次の戦闘 |
+| `7th` | 7th | 7位 |
+| `allocate` | allocate | 習得 |
+| `info` | info | 情報 |
+| `tap again` | tap again | もう一度タップ |
+| `unique roles` | unique roles | ロール重複なし |
+| `any role` | any role | ロール自由 |
+| `the highest-tier task` | the highest-tier task | 最も高ティアのタスク |
+| `the highest-quantity task` | the highest-quantity task | 最も数量の多いタスク |
+| `All Skills Max Cape` | All Skills Max Cape | 全スキルマックスケープ |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | 全スキル装飾マックスケープ |
+| `All Skills Skill Cape` | All Skills Skill Cape | 全スキルマックスケープ |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | 全スキル装飾マックスケープ |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | コンパス: +{0}% (+{1} 歩/秒) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | 試練場マイルストーン: +{0}% (+{1} 歩/秒) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | コンパス+{0}% ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | 試練場マイルストーン+{0}% |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | 活力レベル{0}基礎 |
+| `@b:delve_tree_pct` | +{0}% Delve tree | 探窟ツリー+{0}% |
+| `Traditional Chinese translation` | Traditional Chinese translation | 繁体字中国語翻訳 |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] シェフのスパイス |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] シェフのスパイス |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] シェフのスパイス |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] シェフのスパイス |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] シェフのスパイス |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] シェフのスパイス |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] シェフのスパイス |
+| `Chef's Spice` | Chef's Spice | シェフのスパイス |
+| `Chef` | Chef | シェフ |

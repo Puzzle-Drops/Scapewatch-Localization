@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟游 |
 | Discover | 探索 |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | 死亡还花光了你最后的{0}金币。 |
 | `@death_gold_popup` | Death cost: -{0} gold | 死亡代价：金币 -{0} |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | 死亡会取消你死亡时所在的那项委托，并消耗与跳过它相同的重抽点数（不足时扣光剩余点数），外加总等级每级{0}金币。委托类型也会切换回生活技能，新增的那一行是不会成为幸运委托的生活技能委托。队列里的其余委托不受影响。 |
+| `UTC Clock` | UTC Clock | UTC 时钟 |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | 在聊天面板上显示服务器时间（UTC）。每日道具和节日寻宝目标在 00:00 UTC 重置。 |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | 每日道具和节日寻宝目标在 00:00 UTC 重置。 |
+| `Used today` | Used today | 今日已使用 |
+| `@utc_server_time` | Server time: {0} UTC | 服务器时间：{0} UTC |
+| `@utc_your_time` | Your time: {0} | 你的时间：{0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | 距每日重置还有 {0} 小时 {1} 分钟 |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} ×（{1} × 贸易等级）贸易面板经验 |
+| `@requires_clauses` | Requires {0} | 需要{0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | 当前：-{0}%（体能有效等级{1}） |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | 当前：{0}x（{1}/{2}个来源） |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | 全部{0}项技能均获得镶边披风时解锁 |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | {0}镶边技能披风 |
+| `@skill_cape_of` | {0} Skill Cape | {0}技能披风 |
+| `@skill_tree_of` | {0} Skill Tree | {0}天赋树 |
+| `@status_tag` | {0} ({1}) | {0}（{1}） |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}：若上一个自动选择器失败，有{1}%概率自动选择{2}。 |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}：{1}%概率自动选择{2}。 |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0}{1}级{2} |
+| `@step_n` | Step {0}: | 步骤{0}： |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0}（仅限{1}） |
+| `@weapon_any` | {0} (Any weapon) | {0}（任意武器） |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, other {+#次宝箱判定}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, other {持续#个委托}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}（有效等级{1}） |
+| `@dodge_chance` | +{0}% chance to dodge attacks | 闪避攻击的概率+{0}% |
+| `@fog_walking` | +{0} px walking fog radius | 行走时迷雾揭示半径+{0}px |
+| `@fog_arrival` | +{0} px arrival fog radius | 抵达节点时迷雾揭示半径+{0}px |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | 每阶最多{0}张卷轴（探索工具：{1}/{2}） |
+| `@luck_per_level` | +{0}% lucky task chance per level | 每级幸运委托概率+{0}% |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | 当前：{0} × {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | 完成T{0}技能委托时掉落（1/{1}，之后闪光版1/{2}） |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | 完成T{0}技能委托时掉落（1/{1}） |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | 劫掠、吟游、宝箱、贸易、团本及怪物掉落的金币+{0}% |
+| `@alms_level_n` | Alms Level {0} | 施舍等级{0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} 战斗经验+{1}% / 暴击率+{2}% / 暴击伤害+{3}% |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} 全经验+{1}% / 移动速度+{2}%（+1个行动来源） |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} 全经验+{1}% / 行动耗时-{2}秒 / 移动速度+{3}%（+1个行动来源） |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} 全经验+{1}% / 行动耗时-{2}秒 |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} 全经验+{1}% / 双倍采集概率+{2}% |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} 全经验+{1}% / 材料节省概率+{2}% |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} 全经验+{1}% / 成功率+{2}% |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} 全经验+{1}% / 移动速度+{2}% |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} 背包格+{1} |
+| `@relic_spice` | {0} +{1}% food heal | {0} 食物回复量+{1}% |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} 怪物腐化概率+{1}% |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} 自动进食冷却-{1}秒 |
+| `@avg_bank_dist` | Avg bank distance: {0} | 平均银行距离：{0} |
+| `@diary_n_at` | {0} at {1} | {0}个为{1} |
+| `@diary_paid` | {0} paid (kept) | {0}个已付费（保留） |
+| `@refund_cost` | refund ({0}) | 退还（{0}） |
+| `@hosted_by` | hosted by {0} | 房主：{0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | 两项技能均达到{0}级的任意职责都可加入；职责可重复 |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | 你需要一个两项技能均达到{0}级的空缺职责；每个职责限一人 |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | 你需要任意一个两项技能均达到{0}级的职责 |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | 你需要一个队伍中无人担任、且两项技能均达到{0}级的空缺职责 |
+| `@personal_hiscores` | Personal Hiscores for {0} | {0}的个人排行榜 |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | 你击杀了腐化的{0}。+{1}猎杀经验，+{2}精神经验，战利品判定翻倍。 |
+| `@name_dropped` | {0} dropped {1}! | {0}掉落了{1}！ |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | {0}已用完，已自动装备{1}。 |
+| `@crystal_teleport` | {0} teleported to {1}! | {0}将你传送到了{1}！ |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0}{1}级 |
+| `@f:req_total_clause` | {0} total level | 总等级{0}级 |
+| `Compasses` | Compasses | 罗盘 |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | 混沌地牢符文 |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | 混沌地牢石板 |
+| `Owned` | Owned | 已拥有 |
+| `Next fight` | Next fight | 下一场战斗 |
+| `7th` | 7th | 第 7 |
+| `allocate` | allocate | 点亮 |
+| `info` | info | 信息 |
+| `tap again` | tap again | 再次点按 |
+| `unique roles` | unique roles | 职责不重复 |
+| `any role` | any role | 职责不限 |
+| `the highest-tier task` | the highest-tier task | 阶位最高的委托 |
+| `the highest-quantity task` | the highest-quantity task | 数量最高的委托 |
+| `All Skills Max Cape` | All Skills Max Cape | 全技能满级披风 |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | 全技能镶边满级披风 |
+| `All Skills Skill Cape` | All Skills Skill Cape | 全技能满级披风 |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | 全技能镶边满级披风 |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | 罗盘：+{0}%（+{1}步/秒） |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | 要塞里程碑：+{0}%（+{1}步/秒） |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | 罗盘+{0}%（{1}/11） |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | 要塞里程碑+{0}% |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | 体能{0}级基础值 |
+| `@b:delve_tree_pct` | +{0}% Delve tree | 地牢天赋树+{0}% |
+| `Traditional Chinese translation` | Traditional Chinese translation | 繁体中文翻译 |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [混沌] [T7] 厨师香料 |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [混沌] [T6] 厨师香料 |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] 厨师香料 |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] 厨师香料 |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] 厨师香料 |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] 厨师香料 |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] 厨师香料 |
+| `Chef's Spice` | Chef's Spice | 厨师香料 |
+| `Chef` | Chef | 厨师 |

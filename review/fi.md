@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardi |
 | Discover | Tutki |
 
-## Lines to review (1412)
+## Lines to review (1514)
 
 | Key | English | Current |
 |---|---|---|
@@ -1482,3 +1482,105 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@death_gold_partial` | Dying also cost your last {0} gold. | Kuolema maksoi myös viimeiset kultasi: {0}. |
 | `@death_gold_popup` | Death cost: -{0} gold | Kuoleman hinta: -{0} kultaa |
 | `@death_rules_tip` | Dying cancels the task you died on and costs the same reroll credits as skipping it, or what you have left, plus {0} gold per total level. It also switches Task Type back to Skilling, and the new row it adds is skilling tasks that can't be lucky. The rest of your queue is untouched. | Kuolema peruu tehtävän, johon kuolit, ja maksaa yhtä monta uudelleenheittokrediittiä kuin sen ohittaminen, tai sen mitä sinulla on jäljellä, sekä {0} kultaa kokonaistasoa kohden. Se myös vaihtaa tehtävätyypin takaisin Taitoihin, ja sen lisäämä uusi rivi on taitotehtäviä, jotka eivät voi olla onnekkaita. Muu jono jää koskemattomaksi. |
+| `UTC Clock` | UTC Clock | UTC-kello |
+| `Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC.` | Show the server time (UTC) on the chat panel. Daily tools and holiday finds reset at 00:00 UTC. | Näyttää palvelimen ajan (UTC) chat-paneelissa. Päivittäiset työkalut ja juhlalöydöt uusiutuvat klo 00:00 UTC. |
+| `Daily tools and holiday finds reset at 00:00 UTC.` | Daily tools and holiday finds reset at 00:00 UTC. | Päivittäiset työkalut ja juhlalöydöt uusiutuvat klo 00:00 UTC. |
+| `Used today` | Used today | Käytetty tänään |
+| `@utc_server_time` | Server time: {0} UTC | Palvelimen aika: {0} UTC |
+| `@utc_your_time` | Your time: {0} | Oma aikasi: {0} |
+| `@utc_reset_in` | Daily reset in {0}h {1}m | Päivän nollaus {0} t {1} min päästä |
+| `@rtv_barter_panel_xp` | {0} × ({1} × Barter level) barter panel XP | {0} × ({1} × Vaihtokauppa-taso) vaihtokauppapaneelin XP |
+| `@requires_clauses` | Requires {0} | Vaatii: {0} |
+| `@cur_vigor` | Current: -{0}% (effective Vigor {1}) | Nykyinen: -{0}% (tehollinen Tarmo {1}) |
+| `@cur_spirit` | Current: {0}x ({1}/{2} sources) | Nykyinen: {0}x ({1}/{2} lähdettä) |
+| `@unlock_all_trimmed` | Unlocks when all {0} skills earn their Trimmed Cape | Avautuu, kun kaikki {0} taitoa ovat ansainneet koristellun viittansa |
+| `@trimmed_skill_cape` | {0} Trimmed Skill Cape | Koristeltu {0}-taitoviitta |
+| `@skill_cape_of` | {0} Skill Cape | {0}-taitoviitta |
+| `@skill_tree_of` | {0} Skill Tree | {0}-puu |
+| `@status_tag` | {0} ({1}) | {0} ({1}) |
+| `@automater_name` | [{0}] {1} | [{0}] {1} |
+| `@automater_pick_next` | {0}: {1}% chance to automatically select {2} if the previous automater failed. | {0}: {1} % mahdollisuus valita automaattisesti {2}, jos edellinen automatisoija epäonnistui. |
+| `@automater_pick` | {0}: {1}% chance to automatically select {2}. | {0}: {1} % mahdollisuus valita automaattisesti {2}. |
+| `@mark_line` | {0} {1} | {0} {1} |
+| `@skill_lv` | {0} Lv {1}{2} | {0} Ts {1}{2} |
+| `@step_n` | Step {0}: | Vaihe {0}: |
+| `@bracket_name` | [{0}] | [{0}] |
+| `@name_frac` | {0} {1}/{2} | {0} {1}/{2} |
+| `@proc_header` | {0} — {1} | {0} · {1} |
+| `@weapon_only` | {0} ({1} only) | {0} (vain {1}) |
+| `@weapon_any` | {0} (Any weapon) | {0} (Mikä tahansa ase) |
+| `@chest_rolls` | {0, plural, one {+# treasure chest roll} other {+# treasure chest rolls}} | {0, plural, one {+# aarrearkkuheitto} other {+# aarrearkkuheittoa}} |
+| `@tasks_duration` | {0, plural, one {# task duration} other {# tasks duration}} | {0, plural, one {# tehtävän kesto} other {# tehtävän kesto}} |
+| `@at_eff_level` | {0}, at effective level {1} | {0}, tehollisella tasolla {1} |
+| `@dodge_chance` | +{0}% chance to dodge attacks | +{0}% mahdollisuus väistää hyökkäyksiä |
+| `@fog_walking` | +{0} px walking fog radius | +{0} px sumun paljastussäde kävellessä |
+| `@fog_arrival` | +{0} px arrival fog radius | +{0} px sumun paljastussäde saapuessa |
+| `@scroll_cap` | Max {0} scrolls per tier (Discover tools: {1}/{2}) | Enint. {0} kääröä per taso (Tutki-työkalut: {1}/{2}) |
+| `@luck_per_level` | +{0}% lucky task chance per level | +{0}% onnekkaan tehtävän mahdollisuus per taso |
+| `@luck_current` | Current: {0} x {1}% = +{2}% | Nykyinen: {0} x {1}% = +{2}% |
+| `@telescope_src_shiny` | From T{0} skilling task completions (1/{1}, then 1/{2} shiny) | T{0}-taitotehtävien suorituksista (1/{1}, sitten 1/{2} kiiltävä) |
+| `@telescope_src` | From T{0} skilling task completions (1/{1}) | T{0}-taitotehtävien suorituksista (1/{1}) |
+| `@moneybag_gold` | +{0}% gold from plunder, bard, chests, barter, raids and mob drops | +{0}% kultaa ryöstösaaliista, bardin soitosta, arkuista, vaihtokaupasta, ryöstöretkistä ja hirviöiden pudotuksista |
+| `@alms_level_n` | Alms Level {0} | Almu-taso {0} |
+| `@raid_relic_row` | {0} +{1}% combat XP / +{2}% crit chance / +{3}% crit dmg | {0} +{1}% taistelu-XP / +{2}% krit-mahdollisuus / +{3}% krit-vahinko |
+| `@relic_banner` | {0} +{1}% all XP / +{2}% move speed (+ action source) | {0} +{1}% kaikki XP / +{2}% liikkumisnopeus (+ toimintolähde) |
+| `@relic_ledger` | {0} +{1}% all XP / -{2}s actions / +{3}% move speed (+ action source) | {0} +{1}% kaikki XP / -{2}s toiminnon kesto / +{3}% liikkumisnopeus (+ toimintolähde) |
+| `@beacon_haste` | {0} +{1}% all XP / -{2}s actions | {0} +{1}% kaikki XP / -{2}s toiminnon kesto |
+| `@beacon_bounty` | {0} +{1}% all XP / +{2}% double-gather | {0} +{1}% kaikki XP / +{2}% kaksoiskeräys |
+| `@beacon_thrift` | {0} +{1}% all XP / +{2}% material-save | {0} +{1}% kaikki XP / +{2}% materiaalin säästö |
+| `@beacon_sure` | {0} +{1}% all XP / +{2}% success | {0} +{1}% kaikki XP / +{2}% onnistuminen |
+| `@beacon_swift` | {0} +{1}% all XP / +{2}% move speed | {0} +{1}% kaikki XP / +{2}% liikkumisnopeus |
+| `@relic_satchel` | {0} +{1} inventory slots | {0} +{1} tavarapaikkaa |
+| `@relic_spice` | {0} +{1}% food heal | {0} +{1}% parannus ruoasta |
+| `@relic_idol` | {0} +{1}% corrupt-mob chance | {0} +{1}% korruptiotodennäköisyys |
+| `@relic_hotsauce` | {0} -{1}s auto-eat cooldown | {0} -{1}s automaattisen syömisen jäähtymisaika |
+| `@avg_bank_dist` | Avg bank distance: {0} | Keskim. etäisyys pankkiin: {0} |
+| `@diary_n_at` | {0} at {1} | {0} painolla {1} |
+| `@diary_paid` | {0} paid (kept) | {0} maksettu (säilyy) |
+| `@refund_cost` | refund ({0}) | hyvitä ({0}) |
+| `@hosted_by` | hosted by {0} | isäntä: {0} |
+| `@lobby_any_role_tip` | Any role with both skills at level {0}+ can join; duplicate roles allowed | Mikä tahansa rooli, jonka molemmat taidot ovat tasolla {0}+, voi liittyä; samat roolit sallittu |
+| `@lobby_unique_role_tip` | You need a free role with both skills at level {0}+; one player per role | Tarvitset vapaan roolin, jonka molemmat taidot ovat tasolla {0}+; yksi pelaaja per rooli |
+| `@role_needs_any` | You need any role with both skills at level {0}+ | Tarvitset minkä tahansa roolin, jonka molemmat taidot ovat tasolla {0}+ |
+| `@role_needs_free` | You need a free role, one nobody in the party holds, with both skills at level {0}+ | Tarvitset vapaan roolin, jota kenelläkään ryhmässä ei ole ja jonka molemmat taidot ovat tasolla {0}+ |
+| `@personal_hiscores` | Personal Hiscores for {0} | Pelaajan {0} henkilökohtaiset tulostaulut |
+| `@corrupted_slain` | You have slain the corrupted {0}. +{1} Slay, +{2} Spirit XP, and 2x loot rolls. | Surmasit turmeltuneen vihollisen: {0}. +{1} Surmaa-XP, +{2} Henki-XP ja 2x saalisheitot. |
+| `@name_dropped` | {0} dropped {1}! | {0} pudotti esineen {1}! |
+| `@ammo_swapped` | Out of {0}. Auto-equipped {1}. | {0} loppui. {1} varustettiin automaattisesti. |
+| `@crystal_teleport` | {0} teleported to {1}! | {0} teleporttasi sinut kohteeseen {1}! |
+| `@combat_status` | {0} · {1} | {0} · {1} |
+| `@f:req_skill_clause` | {0} level {1} | {0} taso {1} |
+| `@f:req_total_clause` | {0} total level | kokonaistaso {0} |
+| `Compasses` | Compasses | Kompassit |
+| `Chaos Dungeon Glyph` | Chaos Dungeon Glyph | Kaaostyrmän riimumerkki |
+| `Chaos Dungeon Tablet` | Chaos Dungeon Tablet | Kaaostyrmän kivitaulu |
+| `Owned` | Owned | Omistettu |
+| `Next fight` | Next fight | Seuraava taistelu |
+| `7th` | 7th | 7. |
+| `allocate` | allocate | kohdenna |
+| `info` | info | tiedot |
+| `tap again` | tap again | napauta uudelleen |
+| `unique roles` | unique roles | uniikit roolit |
+| `any role` | any role | kaikki roolit |
+| `the highest-tier task` | the highest-tier task | korkeimman tason tehtävä |
+| `the highest-quantity task` | the highest-quantity task | suurimman määrän tehtävä |
+| `All Skills Max Cape` | All Skills Max Cape | Kaikkien taitojen maks-viitta |
+| `All Skills Trimmed Max Cape` | All Skills Trimmed Max Cape | Kaikkien taitojen koristeltu maksimiviitta |
+| `All Skills Skill Cape` | All Skills Skill Cape | Kaikkien taitojen maks-viitta |
+| `All Skills Trimmed Skill Cape` | All Skills Trimmed Skill Cape | Kaikkien taitojen koristeltu maksimiviitta |
+| `@mv_compasses` | Compasses: +{0}% (+{1} steps/sec) | Kompassit: +{0}% (+{1} askelta/s) |
+| `@mv_gauntlet` | Fortress Milestones: +{0}% (+{1} steps/sec) | Koitoksen virstanpylväät: +{0}% (+{1} askelta/s) |
+| `@b:mvd_compasses` | +{0}% compasses ({1}/11) | +{0}% kompassit ({1}/11) |
+| `@b:mvd_gauntlet` | +{0}% fortress milestones | +{0}% koitoksen virstanpylväät |
+| `@b:mvd_vigor_base` | Vigor lvl {0} base | Tarmo-taso {0} perus |
+| `@b:delve_tree_pct` | +{0}% Delve tree | +{0}% Syöksypuu |
+| `Traditional Chinese translation` | Traditional Chinese translation | Perinteisen kiinan käännös |
+| `[Chaos] [T7] Chef's Spice` | [Chaos] [T7] Chef's Spice | [Chaos] [T7] Kokin mauste |
+| `[Chaos] [T6] Chef's Spice` | [Chaos] [T6] Chef's Spice | [Chaos] [T6] Kokin mauste |
+| `[T1] Chef's Spice` | [T1] Chef's Spice | [T1] Kokin mauste |
+| `[T2] Chef's Spice` | [T2] Chef's Spice | [T2] Kokin mauste |
+| `[T3] Chef's Spice` | [T3] Chef's Spice | [T3] Kokin mauste |
+| `[T4] Chef's Spice` | [T4] Chef's Spice | [T4] Kokin mauste |
+| `[T5] Chef's Spice` | [T5] Chef's Spice | [T5] Kokin mauste |
+| `Chef's Spice` | Chef's Spice | Kokin mauste |
+| `Chef` | Chef | Kokki |

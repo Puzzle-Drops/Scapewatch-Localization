@@ -15,3 +15,7 @@ Thank you to everyone who has helped translate Scapewatch. Add the name you'd li
 ## Community extensions
 
 - ChiliMud, Yaphets, caster, Carefree, Cra
+
+## Traditional Chinese (繁體中文)
+
+- JoJoWan

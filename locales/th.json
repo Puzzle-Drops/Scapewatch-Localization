@@ -12374,7 +12374,6 @@
   "What queuing means": "การเข้าคิวหมายความว่าอย่างไร",
   "When": "เมื่อไร",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "เมื่อบอสโลกที่คุณเข้าคิวไว้ตื่นขึ้น กล้องจะย้ายไปที่อารีน่าให้คุณชมการต่อสู้สด กด กลับไปที่ตัวละครของฉัน เพื่อกลับมา",
-  "Wing complete": "ปีกสมบูรณ์",
   "Withering": "เหี่ยวเฉา",
   "Workbenches": "โต๊ะทำงาน",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "บอสโลก: เปิดลงทะเบียนสำหรับ {0} แล้ว จะตื่นเวลา {1} ตามเวลาของคุณ ({2}) ติ๊กบอสโลกที่มุมซ้ายบนเพื่อเข้าร่วม",
@@ -12433,7 +12432,6 @@
   "top half of your path": "ครึ่งบนของสายคุณ",
   "wakes in {0}": "ตื่นในอีก {0}",
   "weak to {0} (+25%)": "แพ้ทางสาย{0} (+25%)",
-  "wing complete": "ปีกสมบูรณ์",
   "yesterday at {0} your time ({1})": "เมื่อวานเวลา {0} ตามเวลาของคุณ ({1})",
   "yesterday, {0}": "เมื่อวาน, {0}",
   "your active potions": "ยาที่ใช้งานอยู่ของคุณ",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "เครดิตทอยใหม่ {0} · เครดิตสุ่มใหม่ต่อรอง {1}",
   "{0} reroll · {1} barter reroll credits": "ทอยใหม่ {0} · เครดิตสุ่มใหม่ต่อรอง {1}",
   "{0} to the next": "อีก {0} ถึงแต้มถัดไป",
-  "{0} to the next point": "อีก {0} ชิ้นถึงแต้มถัดไป",
   "{0} tomorrow": "{0} ของพรุ่งนี้",
   "{0} wakes. {1} players step through the rift.": "{0} ตื่นขึ้น ผู้เล่น {1} คนก้าวผ่านรอยแยก",
   "{0} yesterday": "{0} ของเมื่อวาน",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "ขุมทรัพย์รอยแยก โอกาสที่จะเก็บวัตถุดิบไว้เมื่อแปรรูป",
   "Rift Bounty. Skilling experience gained everywhere.": "ขุมทรัพย์รอยแยก ค่าประสบการณ์ทักษะที่ได้รับจากทุกที่",
   "Rift Bounty. Experience gained across every skill.": "ขุมทรัพย์รอยแยก ค่าประสบการณ์ที่ได้รับในทุกทักษะ",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "อนุสาวรีย์ทุก {0} ชิ้นนับเป็น 1 แต้ม ใช้แต้มกับปีกรอยแยกของต้นไม้เจาะลึก (การต่อสู้) และเสริมกำลัง (ทักษะ)",
   "@rtv_level_all": "{0} เลเวลให้ทุกทักษะการต่อสู้",
   "@rtv_heal_amount": "{0}% ปริมาณการฟื้นฟู",
   "@rtv_damage_taken": "{0}% ความเสียหายที่ได้รับ",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} เลเวลภูต",
   "Rift Gate": "ประตูรอยแยก",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "ประตูรอยแยก ซื้อโหนดนี้ก่อนเพื่อเปิดปีกทั้งสองข้าง ค่าประสบการณ์ที่ได้รับในทุกทักษะ",
-  "{0} / {1} points": "{0} / {1} แต้ม"
+  "{0} / {1} points": "{0} / {1} แต้ม",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, other {อนุสาวรีย์อีก # ชิ้นจะเติมส่วนถัดไปจนเต็ม}}",
+  "Both wings complete": "ปีกทั้งสองสมบูรณ์",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "แต่ละส่วนคือ 1 โหนด เติมเต็มด้วยอนุสาวรีย์ {0} ชิ้น โดยประตูรอยแยกจะเต็มก่อน ใช้แต้มกับปีกรอยแยกของต้นไม้เจาะลึก (การต่อสู้) และเสริมกำลัง (ทักษะ)"
 }

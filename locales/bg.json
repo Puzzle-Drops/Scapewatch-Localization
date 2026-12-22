@@ -12374,7 +12374,6 @@
   "What queuing means": "Какво означава записването",
   "When": "Кога",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Когато световен бос, за който си записан, се събуди, камерата отива на арената, за да гледаш битката на живо. „Обратно към моя герой“ те връща.",
-  "Wing complete": "Крилото е завършено",
   "Withering": "Повяхване",
   "Workbenches": "Работни маси",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Световен бос: записването за {0} е отворено. Събужда се в {1} по твоето време ({2}). Отметни Световен бос горе вляво, за да се включиш.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "горната половина на пътя ти",
   "wakes in {0}": "събужда се след {0}",
   "weak to {0} (+25%)": "слаб срещу {0} (+25%)",
-  "wing complete": "крилото е завършено",
   "yesterday at {0} your time ({1})": "вчера в {0} по твоето време ({1})",
   "yesterday, {0}": "вчера, {0}",
   "your active potions": "активните ти отвари",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "Кредити за прехвърляне: {0} · кредити за прехвърляне на пазарлък: {1}",
   "{0} reroll · {1} barter reroll credits": "Прехвърляне: {0} · кредити за прехвърляне на пазарлък: {1}",
   "{0} to the next": "още {0} до следващата",
-  "{0} to the next point": "още {0} до следващата точка",
   "{0} tomorrow": "утре в {0}",
   "{0} wakes. {1} players step through the rift.": "{0} се събужда. {1} играчи пристъпват през разлома.",
   "{0} yesterday": "вчера в {0}",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Изобилие на разлома. Шанс да запазите материала при обработка.",
   "Rift Bounty. Skilling experience gained everywhere.": "Изобилие на разлома. Опит по умения, получаван навсякъде.",
   "Rift Bounty. Experience gained across every skill.": "Изобилие на разлома. Опит, получаван по всяко умение.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Всеки {0} монумента дават точка. Харчи ги за крилата на разлома в дърветата Проникване (битка) и Укрепване (умения).",
   "@rtv_level_all": "{0} ниво на всяко бойно умение",
   "@rtv_heal_amount": "{0}% изцеление",
   "@rtv_damage_taken": "{0}% получени щети",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} нива Дух",
   "Rift Gate": "Порта на разлома",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Порта на разлома. Купи я първо: отваря и двете крила. Опит, получаван по всяко умение.",
-  "{0} / {1} points": "{0} / {1} точки"
+  "{0} / {1} points": "{0} / {1} точки",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Още # монумент запълва следващия сегмент} other {Още # монумента запълват следващия сегмент}}",
+  "Both wings complete": "Двете крила са завършени",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Всеки сегмент е възел и се запълва с {0} монумента; първо се запълва Портата. Харчи точките за крилата на разлома в дърветата Проникване (битка) и Укрепване (умения)."
 }

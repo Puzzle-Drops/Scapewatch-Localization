@@ -12374,7 +12374,6 @@
   "What queuing means": "Vad köandet innebär",
   "When": "När",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "När en världsboss du köat för vaknar flyttas kameran till arenan så att du ser striden live. Tillbaka till min karaktär tar dig tillbaka.",
-  "Wing complete": "Flygeln klar",
   "Withering": "Förtvining",
   "Workbenches": "Arbetsbänkar",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Världsboss: anmälan är öppen för {0}. Den vaknar kl. {1} din tid ({2}). Kryssa i Världsboss uppe till vänster för att delta.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "övre halvan av din väg",
   "wakes in {0}": "vaknar om {0}",
   "weak to {0} (+25%)": "svag mot {0} (+25 %)",
-  "wing complete": "flygeln klar",
   "yesterday at {0} your time ({1})": "i går kl. {0} din tid ({1})",
   "yesterday, {0}": "i går, {0}",
   "your active potions": "dina aktiva trolldrycker",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} omkast-krediter · {1} prutnings-omslagskrediter",
   "{0} reroll · {1} barter reroll credits": "{0} omkast · {1} prutnings-omslagskrediter",
   "{0} to the next": "{0} till nästa",
-  "{0} to the next point": "{0} till nästa poäng",
   "{0} tomorrow": "{0} i morgon",
   "{0} wakes. {1} players step through the rift.": "{0} vaknar. {1} spelare kliver genom revan.",
   "{0} yesterday": "{0} i går",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Revskörd. Chans att behålla materialet vid bearbetning.",
   "Rift Bounty. Skilling experience gained everywhere.": "Revskörd. Färdighetserfarenhet som fås överallt.",
   "Rift Bounty. Experience gained across every skill.": "Revskörd. Erfarenhet som fås inom alla färdigheter.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Varje {0} monument ger en poäng. Spendera poängen på revvingarna i Djupdyk-trädet (strid) och Befästa-trädet (färdigheter).",
   "@rtv_level_all": "{0} nivå i alla stridsfärdigheter",
   "@rtv_heal_amount": "{0}% läkning",
   "@rtv_damage_taken": "{0}% mottagen skada",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} Ande-nivåer",
   "Rift Gate": "Revport",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Revport. Köp den först: den öppnar båda vingarna. Erfarenhet som fås inom alla färdigheter.",
-  "{0} / {1} points": "{0} / {1} poäng"
+  "{0} / {1} points": "{0} / {1} poäng",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {# monument till fyller nästa segment} other {# monument till fyller nästa segment}}",
+  "Both wings complete": "Båda flyglarna klara",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Varje segment är en nod och fylls av {0} monument; Revporten fylls först. Spendera poängen på revvingarna i Djupdyk-trädet (strid) och Befästa-trädet (färdigheter)."
 }

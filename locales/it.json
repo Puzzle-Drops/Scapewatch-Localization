@@ -12374,7 +12374,6 @@
   "What queuing means": "Cosa significa mettersi in coda",
   "When": "Quando",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Quando un boss mondiale per cui sei in coda si sveglia, la telecamera si sposta sull'arena così guardi lo scontro in diretta. Torna al mio personaggio ti riporta indietro.",
-  "Wing complete": "Ala completata",
   "Withering": "Avvizzimento",
   "Workbenches": "Banchi da Lavoro",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Boss Mondiale: {0}, iscrizioni aperte. Si sveglia alle {1} ora locale ({2}). Spunta Boss Mondiale in alto a sinistra per partecipare.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "metà superiore del tuo percorso",
   "wakes in {0}": "si sveglia tra {0}",
   "weak to {0} (+25%)": "debole a {0} (+25%)",
-  "wing complete": "ala completata",
   "yesterday at {0} your time ({1})": "ieri alle {0} ora locale ({1})",
   "yesterday, {0}": "ieri, {0}",
   "your active potions": "le tue pozioni attive",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} crediti di rilancio · {1} crediti di rilancio baratto",
   "{0} reroll · {1} barter reroll credits": "{0} rilancio · {1} crediti di rilancio baratto",
   "{0} to the next": "{0} al prossimo",
-  "{0} to the next point": "{0} al prossimo punto",
   "{0} tomorrow": "{0} di domani",
   "{0} wakes. {1} players step through the rift.": "{0} si sveglia. {1} giocatori attraversano la frattura.",
   "{0} yesterday": "{0} di ieri",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Abbondanza della Frattura. Probabilità di conservare il materiale durante la lavorazione.",
   "Rift Bounty. Skilling experience gained everywhere.": "Abbondanza della Frattura. Esperienza di abilità ottenuta ovunque.",
   "Rift Bounty. Experience gained across every skill.": "Abbondanza della Frattura. Esperienza ottenuta in ogni abilità.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Ogni {0} monumenti valgono un punto. Spendili nelle ali della Frattura degli alberi di Affondo (combattimento) e Rinforzo (abilità).",
   "@rtv_level_all": "{0} livello a ogni abilità di combattimento",
   "@rtv_heal_amount": "{0}% quantità di cura",
   "@rtv_damage_taken": "{0}% danno subìto",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} livelli di Spirito",
   "Rift Gate": "Porta della Frattura",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Porta della Frattura. Comprala per prima: apre entrambe le ali. Esperienza ottenuta in ogni abilità.",
-  "{0} / {1} points": "{0} / {1} punti"
+  "{0} / {1} points": "{0} / {1} punti",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Ancora # monumento per riempire il prossimo spicchio} other {Ancora # monumenti per riempire il prossimo spicchio}}",
+  "Both wings complete": "Entrambe le ali completate",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Ogni spicchio è un nodo e si riempie con {0} monumenti; la Porta si riempie per prima. Spendi i punti nelle ali della Frattura degli alberi di Affondo (combattimento) e Rinforzo (abilità)."
 }

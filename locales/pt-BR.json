@@ -12374,7 +12374,6 @@
   "What queuing means": "O que significa entrar na fila",
   "When": "Quando",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Quando um chefe mundial em cuja fila você está acorda, a câmera vai até a arena para você assistir à luta ao vivo. Voltar ao meu personagem traz você de volta.",
-  "Wing complete": "Asa completa",
   "Withering": "Definhamento",
   "Workbenches": "Bancadas",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Chefe mundial: {0} está com inscrições abertas. Acorda às {1} no seu horário ({2}). Marque Chefe mundial no canto superior esquerdo para participar.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "metade de cima do seu caminho",
   "wakes in {0}": "acorda em {0}",
   "weak to {0} (+25%)": "fraco contra {0} (+25%)",
-  "wing complete": "asa completa",
   "yesterday at {0} your time ({1})": "ontem às {0} no seu horário ({1})",
   "yesterday, {0}": "ontem, {0}",
   "your active potions": "suas poções ativas",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} créditos de rerrolagem · {1} créditos de rerrolagem de troca",
   "{0} reroll · {1} barter reroll credits": "{0} rerrolagem · {1} créditos de rerrolagem de troca",
   "{0} to the next": "{0} para o próximo",
-  "{0} to the next point": "{0} para o próximo ponto",
   "{0} tomorrow": "{0} de amanhã",
   "{0} wakes. {1} players step through the rift.": "{0} acorda. {1} jogadores atravessam a fenda.",
   "{0} yesterday": "{0} de ontem",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Colheita da Fenda. Chance de manter o material ao processar.",
   "Rift Bounty. Skilling experience gained everywhere.": "Colheita da Fenda. Experiência de habilidades obtida em toda parte.",
   "Rift Bounty. Experience gained across every skill.": "Colheita da Fenda. Experiência obtida em todas as habilidades.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Cada {0} monumentos valem um ponto. Gaste-os nas alas da Fenda das árvores de Sondagem (combate) e Fortificação (habilidades).",
   "@rtv_level_all": "{0} nível em todas as habilidades de combate",
   "@rtv_heal_amount": "{0}% quantidade de cura",
   "@rtv_damage_taken": "{0}% dano recebido",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} níveis de Espírito",
   "Rift Gate": "Portão da Fenda",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Portão da Fenda. Compre-o primeiro: ele abre as duas alas. Experiência obtida em todas as habilidades.",
-  "{0} / {1} points": "{0} / {1} pontos"
+  "{0} / {1} points": "{0} / {1} pontos",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Falta # monumento para preencher o próximo segmento} other {Faltam # monumentos para preencher o próximo segmento}}",
+  "Both wings complete": "Ambas as asas completas",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Cada segmento é um nó, preenchido por {0} monumentos; o Portão é preenchido primeiro. Gaste os pontos nas alas da Fenda das árvores de Sondagem (combate) e Fortificação (habilidades)."
 }

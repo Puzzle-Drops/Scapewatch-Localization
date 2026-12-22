@@ -12374,7 +12374,6 @@
   "What queuing means": "Sıraya girmek ne demek",
   "When": "Ne zaman",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Sırasına girdiğin bir dünya patronu uyandığında kamera arenaya geçer ve dövüşü canlı izlersin. Karakterime dön seni geri götürür.",
-  "Wing complete": "Kanat tamamlandı",
   "Withering": "Solma",
   "Workbenches": "Tezgahlar",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Dünya Patronu: {0} için kayıtlar açık. Senin saatinle {1} ({2}) uyanıyor. Katılmak için sol üstteki Dünya Patronu’nu işaretle.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "yolunun üst yarısı",
   "wakes in {0}": "{0} sonra uyanır",
   "weak to {0} (+25%)": "zayıf: {0} (+%25)",
-  "wing complete": "kanat tamamlandı",
   "yesterday at {0} your time ({1})": "dün senin saatinle {0} ({1})",
   "yesterday, {0}": "dün, {0}",
   "your active potions": "aktif iksirlerin",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} yeniden atma kredisi · {1} pazarlık yeniden atma kredisi",
   "{0} reroll · {1} barter reroll credits": "{0} yeniden atma · {1} pazarlık yeniden atma kredisi",
   "{0} to the next": "sonrakine {0}",
-  "{0} to the next point": "sonraki puana {0}",
   "{0} tomorrow": "yarın {0}",
   "{0} wakes. {1} players step through the rift.": "{0} uyanıyor. {1} oyuncu yarıktan geçiyor.",
   "{0} yesterday": "dün {0}",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Yarık Hasadı. İşleme sırasında malzemeyi koruma şansı.",
   "Rift Bounty. Skilling experience gained everywhere.": "Yarık Hasadı. Her yerde kazanılan beceri deneyimi.",
   "Rift Bounty. Experience gained across every skill.": "Yarık Hasadı. Her beceride kazanılan deneyim.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Her {0} anıt bir puan eder. Puanları Derinlik (dövüş) ve Tahkim (beceri) ağaçlarının Yarık kanatlarında harca.",
   "@rtv_level_all": "Her dövüş becerisine {0} seviye",
   "@rtv_heal_amount": "{0}% iyileşme miktarı",
   "@rtv_damage_taken": "{0}% alınan hasar",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} Ruh seviyesi",
   "Rift Gate": "Yarık Kapısı",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Yarık Kapısı. Önce bunu satın al: iki kanadı da açar. Her beceride kazanılan deneyim.",
-  "{0} / {1} points": "{0} / {1} puan"
+  "{0} / {1} points": "{0} / {1} puan",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Sonraki dilimi doldurmaya # anıt kaldı} other {Sonraki dilimi doldurmaya # anıt kaldı}}",
+  "Both wings complete": "İki kanat da tamamlandı",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Her dilim bir düğümdür ve {0} anıtla dolar; önce Yarık Kapısı dolar. Puanları Derinlik (dövüş) ve Tahkim (beceri) ağaçlarının Yarık kanatlarında harca."
 }

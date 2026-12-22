@@ -12374,7 +12374,6 @@
   "What queuing means": "Wat in de wachtrij staan betekent",
   "When": "Wanneer",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Als een wereldbaas waarvoor je in de wachtrij staat ontwaakt, gaat de camera naar de arena zodat je het gevecht live ziet. Terug naar mijn personage brengt je terug.",
-  "Wing complete": "Vleugel voltooid",
   "Withering": "Verdorring",
   "Workbenches": "Werkbanken",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Wereldbaas: {0}, de inschrijving is open. Hij ontwaakt om {1} jouw tijd ({2}). Vink Wereldbaas linksboven aan om mee te doen.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "bovenste helft van je pad",
   "wakes in {0}": "ontwaakt over {0}",
   "weak to {0} (+25%)": "zwak tegen {0} (+25%)",
-  "wing complete": "vleugel voltooid",
   "yesterday at {0} your time ({1})": "gisteren om {0} jouw tijd ({1})",
   "yesterday, {0}": "gisteren, {0}",
   "your active potions": "je actieve drankjes",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} herwerptegoed · {1} ruilhandel-hergooi-tegoeden",
   "{0} reroll · {1} barter reroll credits": "{0} herworp · {1} ruilhandel-hergooi-tegoeden",
   "{0} to the next": "{0} tot de volgende",
-  "{0} to the next point": "{0} tot het volgende punt",
   "{0} tomorrow": "{0} morgen",
   "{0} wakes. {1} players step through the rift.": "{0} ontwaakt. {1} spelers stappen door de kloof.",
   "{0} yesterday": "{0} gisteren",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Kloofbuit. Kans om het materiaal te behouden bij verwerken.",
   "Rift Bounty. Skilling experience gained everywhere.": "Kloofbuit. Vaardigheidservaring die je overal verdient.",
   "Rift Bounty. Experience gained across every skill.": "Kloofbuit. Ervaring verdiend in elke vaardigheid.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Elke {0} monumenten zijn samen een punt. Besteed ze aan de Kloofvleugels van de Delven-boom (gevecht) en de Verstevigen-boom (vaardigheden).",
   "@rtv_level_all": "{0} niveau voor elke gevechtsvaardigheid",
   "@rtv_heal_amount": "{0}% genezing",
   "@rtv_damage_taken": "{0}% ontvangen schade",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} Geest-niveaus",
   "Rift Gate": "Kloofpoort",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Kloofpoort. Koop deze als eerste: hij opent beide vleugels. Ervaring verdiend in elke vaardigheid.",
-  "{0} / {1} points": "{0} / {1} punten"
+  "{0} / {1} points": "{0} / {1} punten",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Nog # monument vult het volgende segment} other {Nog # monumenten vullen het volgende segment}}",
+  "Both wings complete": "Beide vleugels voltooid",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Elk segment is een knoop en wordt gevuld door {0} monumenten; de Kloofpoort vult zich eerst. Besteed de punten aan de Kloofvleugels van de Delven-boom (gevecht) en de Verstevigen-boom (vaardigheden)."
 }

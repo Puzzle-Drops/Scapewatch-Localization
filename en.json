@@ -11785,7 +11785,6 @@
   "What queuing means": "What queuing means",
   "When": "When",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.",
-  "Wing complete": "Wing complete",
   "Withering": "Withering",
   "Workbenches": "Workbenches",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.",
@@ -11844,7 +11843,6 @@
   "top half of your path": "top half of your path",
   "wakes in {0}": "wakes in {0}",
   "weak to {0} (+25%)": "weak to {0} (+25%)",
-  "wing complete": "wing complete",
   "yesterday at {0} your time ({1})": "yesterday at {0} your time ({1})",
   "yesterday, {0}": "yesterday, {0}",
   "your active potions": "your active potions",
@@ -11880,7 +11878,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} reroll credits · {1} barter reroll credits",
   "{0} reroll · {1} barter reroll credits": "{0} reroll · {1} barter reroll credits",
   "{0} to the next": "{0} to the next",
-  "{0} to the next point": "{0} to the next point",
   "{0} tomorrow": "{0} tomorrow",
   "{0} wakes. {1} players step through the rift.": "{0} wakes. {1} players step through the rift.",
   "{0} yesterday": "{0} yesterday",
@@ -11923,8 +11920,10 @@
   "Rift Bounty. Chance to keep the material when processing.": "Rift Bounty. Chance to keep the material when processing.",
   "Rift Bounty. Skilling experience gained everywhere.": "Rift Bounty. Skilling experience gained everywhere.",
   "Rift Bounty. Experience gained across every skill.": "Rift Bounty. Experience gained across every skill.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.",
   "Rift Gate": "Rift Gate",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.",
-  "{0} / {1} points": "{0} / {1} points"
+  "{0} / {1} points": "{0} / {1} points",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}",
+  "Both wings complete": "Both wings complete",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees."
 }

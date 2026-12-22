@@ -12374,7 +12374,6 @@
   "What queuing means": "Co znamená přihláška",
   "When": "Kdy",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Když se probudí světový boss, na kterého jsi přihlášený, kamera se přesune do arény, abys mohl sledovat boj živě. Tlačítko Zpět k mé postavě tě vrátí.",
-  "Wing complete": "Křídlo dokončeno",
   "Withering": "Uvadání",
   "Workbenches": "Pracovní stoly",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Světový boss: {0} – přihlášky jsou otevřené. Probudí se v {1} tvého času ({2}). Pro účast zaškrtni Světový boss vlevo nahoře.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "horní polovina tvé cesty",
   "wakes in {0}": "probudí se za {0}",
   "weak to {0} (+25%)": "slabý vůči cestě {0} (+25%)",
-  "wing complete": "křídlo dokončeno",
   "yesterday at {0} your time ({1})": "včera v {0} tvého času ({1})",
   "yesterday, {0}": "včera, {0}",
   "your active potions": "tvé aktivní lektvary",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "Kredity přehození: {0} · kredity přehození handlování: {1}",
   "{0} reroll · {1} barter reroll credits": "Přehození: {0} · kredity přehození handlování: {1}",
   "{0} to the next": "do dalšího: {0}",
-  "{0} to the next point": "do dalšího bodu: {0}",
   "{0} tomorrow": "zítra v {0}",
   "{0} wakes. {1} players step through the rift.": "{0} se probouzí. Trhlinou vstupují hráči: {1}.",
   "{0} yesterday": "včera v {0}",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Hojnost trhliny. Šance zachovat materiál při zpracování.",
   "Rift Bounty. Skilling experience gained everywhere.": "Hojnost trhliny. Dovednostní zkušenosti získané všude.",
   "Rift Bounty. Experience gained across every skill.": "Hojnost trhliny. Zkušenosti získané napříč všemi dovednostmi.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Každých {0} monumentů dává bod. Utrať body za křídla trhliny ve stromech Průnik (boj) a Opevnění (dovednosti).",
   "@rtv_level_all": "{0} úroveň všem bojovým dovednostem",
   "@rtv_heal_amount": "{0}% síla léčení",
   "@rtv_damage_taken": "{0}% utržené poškození",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} úrovně Ducha",
   "Rift Gate": "Brána trhliny",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Brána trhliny. Kup ji jako první: otevírá obě křídla. Zkušenosti získané napříč všemi dovednostmi.",
-  "{0} / {1} points": "{0} / {1} bodů"
+  "{0} / {1} points": "{0} / {1} bodů",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Ještě # monument zaplní další dílek} few {Ještě # monumenty zaplní další dílek} many {Ještě # monumentu zaplní další dílek} other {Ještě # monumentů zaplní další dílek}}",
+  "Both wings complete": "Obě křídla dokončena",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Každý dílek je jeden uzel a zaplní ho {0} monumentů; Brána se plní jako první. Utrať body za křídla trhliny ve stromech Průnik (boj) a Opevnění (dovednosti)."
 }

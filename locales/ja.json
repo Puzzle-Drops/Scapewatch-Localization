@@ -12375,7 +12375,6 @@
   "What queuing means": "待機登録とは",
   "When": "日時",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "待機登録したワールドボスが目覚めると、カメラがアリーナに移動してライブで観戦できます。「自分のキャラクターに戻る」で元に戻ります。",
-  "Wing complete": "翼完成",
   "Withering": "枯死",
   "Workbenches": "作業台",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "ワールドボス：{0}の参加登録が始まりました。現地時間{1}（{2}）に目覚めます。左上のワールドボスにチェックを入れて参加しましょう。",
@@ -12434,7 +12433,6 @@
   "top half of your path": "ルート上位半分",
   "wakes in {0}": "あと{0}で目覚める",
   "weak to {0} (+25%)": "弱点：{0}（+25%）",
-  "wing complete": "翼完成",
   "yesterday at {0} your time ({1})": "昨日の現地時間{0}（{1}）",
   "yesterday, {0}": "昨日 {0}",
   "your active potions": "使用中のポーション",
@@ -12470,7 +12468,6 @@
   "{0} reroll credits · {1} barter reroll credits": "リロールクレジット{0} · 交易リロールクレジット{1}",
   "{0} reroll · {1} barter reroll credits": "リロール{0} · 交易リロールクレジット{1}",
   "{0} to the next": "次まで{0}",
-  "{0} to the next point": "次のポイントまで{0}",
   "{0} tomorrow": "明日{0}",
   "{0} wakes. {1} players step through the rift.": "{0}が目覚めた。{1}人のプレイヤーが裂け目を越える。",
   "{0} yesterday": "昨日{0}",
@@ -12513,7 +12510,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "裂け目の豊穣。加工時に素材を保持する確率。",
   "Rift Bounty. Skilling experience gained everywhere.": "裂け目の豊穣。あらゆる場所で得るスキル経験値。",
   "Rift Bounty. Experience gained across every skill.": "裂け目の豊穣。すべてのスキルで得る経験値。",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "モニュメント{0}個で1ポイント。探窟（戦闘）と堅守（スキル）のツリーにある裂け目の翼で使える。",
   "@rtv_level_all": "{0} レベル（全戦闘スキル）",
   "@rtv_heal_amount": "{0}% 回復量",
   "@rtv_damage_taken": "{0}% 被ダメージ",
@@ -12523,5 +12519,8 @@
   "@rtv_spirit_levels": "{0} 精神レベル",
   "Rift Gate": "裂け目の門",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "裂け目の門。最初に購入が必要：両方の翼を開放する。すべてのスキルで得る経験値。",
-  "{0} / {1} points": "{0} / {1}ポイント"
+  "{0} / {1} points": "{0} / {1}ポイント",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, other {あとモニュメント#個で次の区画が満ちる}}",
+  "Both wings complete": "両翼完成",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "1区画が1ノードで、モニュメント{0}個で満ちる。最初に満ちるのは裂け目の門。探窟（戦闘）と堅守（スキル）のツリーにある裂け目の翼でポイントを使える。"
 }

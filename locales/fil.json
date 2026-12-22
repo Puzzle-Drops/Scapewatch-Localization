@@ -12374,7 +12374,6 @@
   "What queuing means": "Ano ang ibig sabihin ng pagpila",
   "When": "Kailan",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Kapag gumising ang isang pandaigdigang boss na pinilahan mo, pupunta ang camera sa arena para mapanood mo ang laban nang live. Ibinabalik ka ng Bumalik sa aking karakter.",
-  "Wing complete": "Kumpleto ang pakpak",
   "Withering": "Pagkalanta",
   "Workbenches": "Mga Mesa ng Paggawa",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Pandaigdigang Boss: {0} — bukas na ang pagpila. Gigising ito nang {1} sa oras mo ({2}). I-tick ang Pandaigdigang Boss sa kaliwang itaas para sumali.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "itaas na kalahati ng iyong landas",
   "wakes in {0}": "gigising sa loob ng {0}",
   "weak to {0} (+25%)": "mahina sa {0} (+25%)",
-  "wing complete": "kumpleto ang pakpak",
   "yesterday at {0} your time ({1})": "kahapon nang {0} sa oras mo ({1})",
   "yesterday, {0}": "kahapon, {0}",
   "your active potions": "ang iyong mga aktibong posyon",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} reroll credit · {1} barter reroll credit",
   "{0} reroll · {1} barter reroll credits": "{0} reroll · {1} barter reroll credit",
   "{0} to the next": "{0} pa para sa susunod",
-  "{0} to the next point": "{0} pa para sa susunod na puntos",
   "{0} tomorrow": "bukas nang {0}",
   "{0} wakes. {1} players step through the rift.": "{0} ay gumising. {1} manlalaro ang tumawid sa bitak.",
   "{0} yesterday": "kahapon nang {0}",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Ani ng Bitak. Tsansa na mapanatili ang materyal kapag nagpoproseso.",
   "Rift Bounty. Skilling experience gained everywhere.": "Ani ng Bitak. Karanasan sa skilling na nakukuha kahit saan.",
   "Rift Bounty. Experience gained across every skill.": "Ani ng Bitak. Karanasan na nakukuha sa bawat skill.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Bawat {0} monumento ay isang puntos. Gastusin ang mga ito sa mga pakpak ng Bitak ng mga puno ng Lusong (kombat) at Patibay (skilling).",
   "@rtv_level_all": "{0} antas sa bawat combat skill",
   "@rtv_heal_amount": "{0}% dami ng paggaling",
   "@rtv_damage_taken": "{0}% natatanggap na pinsala",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} level ng Espiritu",
   "Rift Gate": "Tarangkahan ng Bitak",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Tarangkahan ng Bitak. Bilhin muna ito: binubuksan nito ang dalawang pakpak. Karanasan na nakukuha sa bawat skill.",
-  "{0} / {1} points": "{0} / {1} puntos"
+  "{0} / {1} points": "{0} / {1} puntos",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {# monumento pa para mapuno ang susunod na hiwa} other {# monumento pa para mapuno ang susunod na hiwa}}",
+  "Both wings complete": "Kumpleto ang dalawang pakpak",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Bawat hiwa ay isang node na napupuno ng {0} monumento; unang napupuno ang Tarangkahan. Gastusin ang mga puntos sa mga pakpak ng Bitak ng mga puno ng Lusong (kombat) at Patibay (skilling)."
 }

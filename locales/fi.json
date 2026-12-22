@@ -12374,7 +12374,6 @@
   "What queuing means": "Mitä ilmoittautuminen tarkoittaa",
   "When": "Milloin",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Kun maailmanpomo, johon olet ilmoittautunut, herää, kamera siirtyy areenalle, jotta voit katsoa taistelun suorana. Takaisin hahmooni palauttaa sinut.",
-  "Wing complete": "Siipi valmis",
   "Withering": "Kuihtuminen",
   "Workbenches": "Työpöydät",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Maailmanpomo: {0} – ilmoittautuminen on auki. Se herää klo {1} paikallista aikaa ({2}). Rastita Maailmanpomo vasemmalta ylhäältä liittyäksesi.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "polkusi parempi puolisko",
   "wakes in {0}": "herää {0} kuluttua",
   "weak to {0} (+25%)": "heikko {0}-polulle (+25%)",
-  "wing complete": "siipi valmis",
   "yesterday at {0} your time ({1})": "eilen klo {0} paikallista aikaa ({1})",
   "yesterday, {0}": "eilen, {0}",
   "your active potions": "aktiiviset juomasi",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "Uudelleenheittokrediitit: {0} · vaihtokaupan uudelleenheittokrediitit: {1}",
   "{0} reroll · {1} barter reroll credits": "Uudelleenheitto: {0} · vaihtokaupan uudelleenheittokrediitit: {1}",
   "{0} to the next": "{0} seuraavaan",
-  "{0} to the next point": "{0} seuraavaan pisteeseen",
   "{0} tomorrow": "huomenna klo {0}",
   "{0} wakes. {1} players step through the rift.": "{0} herää. {1} pelaajaa astuu repeämän läpi.",
   "{0} yesterday": "eilen klo {0}",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Repeämärunsaus. Mahdollisuus säilyttää materiaali käsittelyssä.",
   "Rift Bounty. Skilling experience gained everywhere.": "Repeämärunsaus. Taitokokemusta kaikkialta.",
   "Rift Bounty. Experience gained across every skill.": "Repeämärunsaus. Kokemusta kaikista taidoista.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Jokaiset {0} monumenttia antavat pisteen. Käytä pisteet Syöksypuun (taistelu) ja Vahvistuspuun (taidot) repeämäsiipiin.",
   "@rtv_level_all": "{0} taso kaikkiin taistelutaitoihin",
   "@rtv_heal_amount": "{0}% parannusmäärä",
   "@rtv_damage_taken": "{0}% otettu vahinko",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} Henki-tasoa",
   "Rift Gate": "Repeämäportti",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Repeämäportti. Osta se ensin: se avaa molemmat siivet. Kokemusta kaikista taidoista.",
-  "{0} / {1} points": "{0} / {1} pistettä"
+  "{0} / {1} points": "{0} / {1} pistettä",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Vielä # monumentti täyttää seuraavan lohkon} other {Vielä # monumenttia täyttää seuraavan lohkon}}",
+  "Both wings complete": "Molemmat siivet valmiit",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Jokainen lohko on yksi solmu, ja sen täyttää {0} monumenttia; Repeämäportti täyttyy ensin. Käytä pisteet Syöksypuun (taistelu) ja Vahvistuspuun (taidot) repeämäsiipiin."
 }

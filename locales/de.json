@@ -12374,7 +12374,6 @@
   "What queuing means": "Was die Anmeldung bedeutet",
   "When": "Wann",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Wenn ein Weltboss erwacht, für den du angemeldet bist, wechselt die Kamera in die Arena, damit du den Kampf live verfolgst. Mit „Zurück zu meinem Charakter“ kehrst du zurück.",
-  "Wing complete": "Flügel abgeschlossen",
   "Withering": "Verdorren",
   "Workbenches": "Werkbänke",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Weltboss: {0} – die Anmeldung ist offen. Erwacht um {1} deiner Zeit ({2}). Setze oben links den Haken bei Weltboss, um mitzumachen.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "obere Hälfte deines Pfads",
   "wakes in {0}": "erwacht in {0}",
   "weak to {0} (+25%)": "schwach gegen {0} (+25%)",
-  "wing complete": "Flügel abgeschlossen",
   "yesterday at {0} your time ({1})": "gestern um {0} deiner Zeit ({1})",
   "yesterday, {0}": "gestern, {0}",
   "your active potions": "deine aktiven Tränke",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} Neuwurf-Guthaben · {1} Feilschen-Neuwurf-Guthaben",
   "{0} reroll · {1} barter reroll credits": "{0} Neuwurf · {1} Feilschen-Neuwurf-Guthaben",
   "{0} to the next": "noch {0} bis zum nächsten",
-  "{0} to the next point": "noch {0} bis zum nächsten Punkt",
   "{0} tomorrow": "morgen um {0}",
   "{0} wakes. {1} players step through the rift.": "{0} erwacht. {1} Spieler treten durch den Riss.",
   "{0} yesterday": "gestern um {0}",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Riss-Ausbeute. Chance, das Material beim Verarbeiten zu behalten.",
   "Rift Bounty. Skilling experience gained everywhere.": "Riss-Ausbeute. Überall erhaltene Fertigkeitserfahrung.",
   "Rift Bounty. Experience gained across every skill.": "Riss-Ausbeute. Erfahrung über alle Fertigkeiten hinweg.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Je {0} Monumente ergeben einen Punkt. Gib die Punkte in den Riss-Flügeln der Bäume Ergründen (Kampf) und Festigen (Fertigkeiten) aus.",
   "@rtv_level_all": "{0} Level für jede Kampffertigkeit",
   "@rtv_heal_amount": "{0}% Heilmenge",
   "@rtv_damage_taken": "{0}% erlittener Schaden",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} Geist-Stufen",
   "Rift Gate": "Riss-Tor",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Riss-Tor. Kauf es zuerst: Es öffnet beide Flügel. Erfahrung über alle Fertigkeiten hinweg.",
-  "{0} / {1} points": "{0} / {1} Punkte"
+  "{0} / {1} points": "{0} / {1} Punkte",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Noch # Monument füllt das nächste Segment} other {Noch # Monumente füllen das nächste Segment}}",
+  "Both wings complete": "Beide Flügel abgeschlossen",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Jedes Segment ist ein Knoten und wird mit {0} Monumenten gefüllt; das Tor füllt sich zuerst. Gib die Punkte in den Riss-Flügeln der Bäume Ergründen (Kampf) und Festigen (Fertigkeiten) aus."
 }

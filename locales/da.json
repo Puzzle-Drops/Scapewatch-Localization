@@ -12374,7 +12374,6 @@
   "What queuing means": "Hvad tilmelding betyder",
   "When": "Hvornår",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Når en verdensboss, du er tilmeldt, vågner, går kameraet til arenaen, så du kan se kampen live. Tilbage til min karakter bringer dig tilbage.",
-  "Wing complete": "Vinge fuldført",
   "Withering": "Visnen",
   "Workbenches": "Arbejdsborde",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Verdensboss: tilmeldingen er åben for {0}. Den vågner kl. {1} din tid ({2}). Sæt flueben ved Verdensboss øverst til venstre for at deltage.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "øverste halvdel af din sti",
   "wakes in {0}": "vågner om {0}",
   "weak to {0} (+25%)": "svag over for {0} (+25%)",
-  "wing complete": "vinge fuldført",
   "yesterday at {0} your time ({1})": "i går kl. {0} din tid ({1})",
   "yesterday, {0}": "i går, {0}",
   "your active potions": "dine aktive eliksirer",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} omkast-kreditter · {1} tuske-omkast-kreditter",
   "{0} reroll · {1} barter reroll credits": "{0} omkast · {1} tuske-omkast-kreditter",
   "{0} to the next": "{0} til det næste",
-  "{0} to the next point": "{0} til næste point",
   "{0} tomorrow": "i morgen kl. {0}",
   "{0} wakes. {1} players step through the rift.": "{0} vågner. {1} spillere træder gennem riften.",
   "{0} yesterday": "i går kl. {0}",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Riftudbytte. Chance for at beholde materialet ved bearbejdning.",
   "Rift Bounty. Skilling experience gained everywhere.": "Riftudbytte. Færdighedserfaring optjent overalt.",
   "Rift Bounty. Experience gained across every skill.": "Riftudbytte. Erfaring optjent på tværs af alle færdigheder.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Hver {0} monumenter giver et point. Brug dem på riftfløjene i træerne Dybdyk (kamp) og Befæst (færdigheder).",
   "@rtv_level_all": "{0} niveau til alle kampfærdigheder",
   "@rtv_heal_amount": "{0}% helbredelse",
   "@rtv_damage_taken": "{0}% modtaget skade",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} Ånd-niveauer",
   "Rift Gate": "Riftport",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Riftport. Køb den først: den åbner begge fløje. Erfaring optjent på tværs af alle færdigheder.",
-  "{0} / {1} points": "{0} / {1} point"
+  "{0} / {1} points": "{0} / {1} point",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {# monument mere fylder næste segment} other {# monumenter mere fylder næste segment}}",
+  "Both wings complete": "Begge vinger fuldført",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Hvert segment er en node og fyldes af {0} monumenter; Riftporten fyldes først. Brug pointene på riftfløjene i træerne Dybdyk (kamp) og Befæst (færdigheder)."
 }

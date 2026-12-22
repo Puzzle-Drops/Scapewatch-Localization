@@ -12374,7 +12374,6 @@
   "What queuing means": "Maksud masuk baris gilir",
   "When": "Bila",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Apabila bos dunia yang anda sertai bangun, kamera beralih ke arena supaya anda dapat menonton pertarungan secara langsung. Kembali ke watak saya membawa anda pulang.",
-  "Wing complete": "Sayap lengkap",
   "Withering": "Layu",
   "Workbenches": "Meja Kerja",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Bos Dunia: pendaftaran dibuka untuk {0}. Ia bangun pukul {1} waktu anda ({2}). Tandakan Bos Dunia di bahagian kiri atas untuk menyertai.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "separuh atas laluan anda",
   "wakes in {0}": "bangun dalam {0}",
   "weak to {0} (+25%)": "lemah terhadap {0} (+25%)",
-  "wing complete": "sayap lengkap",
   "yesterday at {0} your time ({1})": "semalam pukul {0} waktu anda ({1})",
   "yesterday, {0}": "semalam, {0}",
   "your active potions": "ramuan aktif anda",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} kredit lambung semula · {1} kredit lontar semula tawar-menawar",
   "{0} reroll · {1} barter reroll credits": "{0} lambung semula · {1} kredit lontar semula tawar-menawar",
   "{0} to the next": "{0} lagi ke seterusnya",
-  "{0} to the next point": "{0} lagi ke mata seterusnya",
   "{0} tomorrow": "{0} esok",
   "{0} wakes. {1} players step through the rift.": "{0} bangun. {1} pemain melangkah melalui rekahan.",
   "{0} yesterday": "{0} semalam",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Hasil Rekahan. Peluang mengekalkan bahan semasa pemprosesan.",
   "Rift Bounty. Skilling experience gained everywhere.": "Hasil Rekahan. Pengalaman kemahiran diperoleh di mana-mana.",
   "Rift Bounty. Experience gained across every skill.": "Hasil Rekahan. Pengalaman diperoleh merentasi setiap kemahiran.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Setiap {0} monumen bernilai satu mata. Belanjakan pada sayap Rekahan dalam pokok Selami (tempur) dan Perkukuh (kemahiran).",
   "@rtv_level_all": "{0} tahap bagi setiap kemahiran tempur",
   "@rtv_heal_amount": "{0}% jumlah penyembuhan",
   "@rtv_damage_taken": "{0}% kerosakan diterima",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} tahap Roh",
   "Rift Gate": "Gerbang Rekahan",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Gerbang Rekahan. Beli ini dahulu: ia membuka kedua-dua sayap. Pengalaman diperoleh merentasi setiap kemahiran.",
-  "{0} / {1} points": "{0} / {1} mata"
+  "{0} / {1} points": "{0} / {1} mata",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, other {# monumen lagi untuk mengisi segmen seterusnya}}",
+  "Both wings complete": "Kedua-dua sayap lengkap",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Setiap segmen ialah satu nod yang diisi oleh {0} monumen; Gerbang diisi dahulu. Belanjakan mata pada sayap Rekahan dalam pokok Selami (tempur) dan Perkukuh (kemahiran)."
 }

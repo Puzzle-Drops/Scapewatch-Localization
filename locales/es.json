@@ -12374,7 +12374,6 @@
   "What queuing means": "Qué significa inscribirse",
   "When": "Cuándo",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Cuando despierta un jefe mundial al que te inscribiste, la cámara va a la arena para que veas el combate en vivo. Volver a mi personaje te devuelve.",
-  "Wing complete": "Ala completa",
   "Withering": "Marchitamiento",
   "Workbenches": "Bancos de trabajo",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Jefe mundial: {0}, inscripción abierta. Despierta a las {1}, tu hora ({2}). Marca Jefe mundial arriba a la izquierda para unirte.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "mitad superior de tu senda",
   "wakes in {0}": "despierta en {0}",
   "weak to {0} (+25%)": "débil ante la senda {0} (+25%)",
-  "wing complete": "ala completa",
   "yesterday at {0} your time ({1})": "ayer a las {0}, tu hora ({1})",
   "yesterday, {0}": "ayer, {0}",
   "your active potions": "tus pociones activas",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} créditos de relanzamiento · {1} créditos de relanzamiento de trueque",
   "{0} reroll · {1} barter reroll credits": "{0} relanzamiento · {1} créditos de relanzamiento de trueque",
   "{0} to the next": "faltan {0} para el siguiente",
-  "{0} to the next point": "faltan {0} para el siguiente punto",
   "{0} tomorrow": "mañana a las {0}",
   "{0} wakes. {1} players step through the rift.": "{0} despierta. {1} jugadores cruzan la grieta.",
   "{0} yesterday": "ayer a las {0}",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Botín de Grieta. Probabilidad de conservar el material al procesar.",
   "Rift Bounty. Skilling experience gained everywhere.": "Botín de Grieta. Experiencia de habilidad obtenida en todas partes.",
   "Rift Bounty. Experience gained across every skill.": "Botín de Grieta. Experiencia obtenida en todas las habilidades.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Cada {0} monumentos son un punto. Gástalos en las alas de Grieta de los árboles de Ahondar (combate) y Fortificar (habilidades).",
   "@rtv_level_all": "{0} nivel a todas las habilidades de combate",
   "@rtv_heal_amount": "{0}% curación",
   "@rtv_damage_taken": "{0}% daño recibido",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} niveles de Espíritu",
   "Rift Gate": "Puerta de Grieta",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Puerta de Grieta. Cómprala primero: abre ambas alas. Experiencia obtenida en todas las habilidades.",
-  "{0} / {1} points": "{0} / {1} puntos"
+  "{0} / {1} points": "{0} / {1} puntos",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Falta # monumento para llenar el siguiente segmento} other {Faltan # monumentos para llenar el siguiente segmento}}",
+  "Both wings complete": "Ambas alas completas",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Cada segmento es un nodo y se llena con {0} monumentos; la Puerta se llena primero. Gasta los puntos en las alas de Grieta de los árboles de Ahondar (combate) y Fortificar (habilidades)."
 }

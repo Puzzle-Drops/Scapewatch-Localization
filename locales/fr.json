@@ -12374,7 +12374,6 @@
   "What queuing means": "Ce que signifie l'inscription",
   "When": "Quand",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Quand un boss mondial auquel vous êtes inscrit se réveille, la caméra part vers l'arène pour que vous suiviez le combat en direct. Retour à mon personnage vous ramène.",
-  "Wing complete": "Aile complète",
   "Withering": "Flétrissure",
   "Workbenches": "Établis",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Boss mondial : {0}, inscriptions ouvertes. Réveil à {1}, heure locale ({2}). Cochez Boss mondial en haut à gauche pour participer.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "moitié supérieure de votre voie",
   "wakes in {0}": "se réveille dans {0}",
   "weak to {0} (+25%)": "faible face à la voie {0} (+25%)",
-  "wing complete": "aile complète",
   "yesterday at {0} your time ({1})": "hier à {0}, heure locale ({1})",
   "yesterday, {0}": "hier, {0}",
   "your active potions": "vos potions actives",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} crédits de relance · {1} crédits de relance de troc",
   "{0} reroll · {1} barter reroll credits": "{0} relance · {1} crédits de relance de troc",
   "{0} to the next": "encore {0} pour le suivant",
-  "{0} to the next point": "encore {0} pour le prochain point",
   "{0} tomorrow": "demain à {0}",
   "{0} wakes. {1} players step through the rift.": "{0} s'éveille. {1} joueurs franchissent la faille.",
   "{0} yesterday": "hier à {0}",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Abondance de Faille. Chance de conserver le matériau lors du traitement.",
   "Rift Bounty. Skilling experience gained everywhere.": "Abondance de Faille. Expérience de compétence gagnée partout.",
   "Rift Bounty. Experience gained across every skill.": "Abondance de Faille. Expérience gagnée dans toutes les compétences.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Tous les {0} monuments font un point. Dépensez-les dans les ailes de Faille des arbres Fouille (combat) et Renfort (compétences).",
   "@rtv_level_all": "{0} niveau à chaque compétence de combat",
   "@rtv_heal_amount": "{0}% de soins",
   "@rtv_damage_taken": "{0}% dégâts subis",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} niveaux d'Esprit",
   "Rift Gate": "Porte de Faille",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Porte de Faille. Achetez-la en premier : elle ouvre les deux ailes. Expérience gagnée dans toutes les compétences.",
-  "{0} / {1} points": "{0} / {1} points"
+  "{0} / {1} points": "{0} / {1} points",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Encore # monument pour remplir le prochain segment} other {Encore # monuments pour remplir le prochain segment}}",
+  "Both wings complete": "Les deux ailes sont complètes",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Chaque segment est un nœud, rempli par {0} monuments ; la Porte se remplit en premier. Dépensez les points dans les ailes de Faille des arbres Fouille (combat) et Renfort (compétences)."
 }

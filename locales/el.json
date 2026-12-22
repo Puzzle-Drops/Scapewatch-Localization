@@ -12374,7 +12374,6 @@
   "What queuing means": "Τι σημαίνει η εγγραφή",
   "When": "Πότε",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Όταν ξυπνήσει ένα παγκόσμιο αφεντικό στο οποίο έχεις γραφτεί, η κάμερα πηγαίνει στην αρένα για να δεις τη μάχη ζωντανά. Το «Πίσω στον χαρακτήρα μου» σε επιστρέφει.",
-  "Wing complete": "Το φτερό ολοκληρώθηκε",
   "Withering": "Μαρασμός",
   "Workbenches": "Πάγκοι εργασίας",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Παγκόσμιο Αφεντικό: {0} – οι εγγραφές άνοιξαν. Ξυπνά στις {1} τοπική ώρα ({2}). Τσέκαρε το Παγκόσμιο Αφεντικό πάνω αριστερά για να συμμετάσχεις.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "πάνω μισό του μονοπατιού σου",
   "wakes in {0}": "ξυπνά σε {0}",
   "weak to {0} (+25%)": "αδύναμο σε «{0}» (+25%)",
-  "wing complete": "το φτερό ολοκληρώθηκε",
   "yesterday at {0} your time ({1})": "χθες στις {0} τοπική ώρα ({1})",
   "yesterday, {0}": "χθες, {0}",
   "your active potions": "τα ενεργά σου φίλτρα",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} πιστώσεις επανάριψης · {1} πιστώσεις επανάριψης παζαριού",
   "{0} reroll · {1} barter reroll credits": "{0} επανάριψη · {1} πιστώσεις επανάριψης παζαριού",
   "{0} to the next": "{0} ακόμα για το επόμενο",
-  "{0} to the next point": "{0} ακόμα για τον επόμενο πόντο",
   "{0} tomorrow": "αύριο στις {0}",
   "{0} wakes. {1} players step through the rift.": "{0} ξυπνά. {1} παίκτες περνούν μέσα από το ρήγμα.",
   "{0} yesterday": "χθες στις {0}",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Αφθονία Ρήγματος. Πιθανότητα να κρατήσεις το υλικό κατά την επεξεργασία.",
   "Rift Bounty. Skilling experience gained everywhere.": "Αφθονία Ρήγματος. Εμπειρία δεξιοτήτων που κερδίζεις παντού.",
   "Rift Bounty. Experience gained across every skill.": "Αφθονία Ρήγματος. Εμπειρία που κερδίζεις σε κάθε δεξιότητα.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Κάθε {0} μνημεία κάνουν έναν πόντο. Ξόδεψέ τους στις πτέρυγες Ρήγματος των δέντρων Εμβάθυνσης (μάχη) και Οχύρωσης (δεξιότητες).",
   "@rtv_level_all": "{0} επίπεδο σε κάθε δεξιότητα μάχης",
   "@rtv_heal_amount": "{0}% ποσό θεραπείας",
   "@rtv_damage_taken": "{0}% ζημιά που δέχεσαι",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} επίπεδα Πνεύματος",
   "Rift Gate": "Πύλη Ρήγματος",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Πύλη Ρήγματος. Αγόρασέ την πρώτα: ανοίγει και τις δύο πτέρυγες. Εμπειρία που κερδίζεις σε κάθε δεξιότητα.",
-  "{0} / {1} points": "{0} / {1} πόντοι"
+  "{0} / {1} points": "{0} / {1} πόντοι",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Ακόμα # μνημείο γεμίζει το επόμενο τμήμα} other {Ακόμα # μνημεία γεμίζουν το επόμενο τμήμα}}",
+  "Both wings complete": "Και τα δύο φτερά ολοκληρώθηκαν",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Κάθε τμήμα είναι ένας κόμβος και γεμίζει με {0} μνημεία· η Πύλη γεμίζει πρώτη. Ξόδεψε τους πόντους στις πτέρυγες Ρήγματος των δέντρων Εμβάθυνσης (μάχη) και Οχύρωσης (δεξιότητες)."
 }

@@ -12374,7 +12374,6 @@
   "What queuing means": "Mit jelent a sorba állás",
   "When": "Mikor",
   "When a world boss you queued for wakes, the camera goes to the arena so you watch the fight live. Back to my character returns you.": "Amikor felébred egy világboss, amelyre sorba álltál, a kamera az arénára ugrik, hogy élőben nézhesd a harcot. A Vissza a karakteremhez gomb visszavisz.",
-  "Wing complete": "Szárny kész",
   "Withering": "Elsorvasztás",
   "Workbenches": "Munkapadok",
   "World Boss: sign-up is open for {0}. It wakes at {1} your time ({2}). Tick World Boss at the top left to join.": "Világboss: {0} – megnyílt a jelentkezés. Helyi idő szerint {1}-kor ébred ({2}). A csatlakozáshoz pipáld be a Világboss elemet bal felül.",
@@ -12433,7 +12432,6 @@
   "top half of your path": "az útvonalad felső fele",
   "wakes in {0}": "{0} múlva ébred",
   "weak to {0} (+25%)": "gyenge pont: {0} (+25%)",
-  "wing complete": "szárny kész",
   "yesterday at {0} your time ({1})": "tegnap, helyi idő szerint {0} ({1})",
   "yesterday, {0}": "tegnap, {0}",
   "your active potions": "aktív bájitalaid",
@@ -12469,7 +12467,6 @@
   "{0} reroll credits · {1} barter reroll credits": "{0} újradobási kredit · {1} alku újradobási kredit",
   "{0} reroll · {1} barter reroll credits": "{0} újradobás · {1} alku újradobási kredit",
   "{0} to the next": "{0} a következőig",
-  "{0} to the next point": "{0} a következő pontig",
   "{0} tomorrow": "holnap {0}",
   "{0} wakes. {1} players step through the rift.": "{0} felébred. {1} játékos lép át a hasadékon.",
   "{0} yesterday": "tegnap {0}",
@@ -12512,7 +12509,6 @@
   "Rift Bounty. Chance to keep the material when processing.": "Hasadék bőség. Esély, hogy megtartod az alapanyagot feldolgozáskor.",
   "Rift Bounty. Skilling experience gained everywhere.": "Hasadék bőség. Mindenhol szerzett képesség tapasztalat.",
   "Rift Bounty. Experience gained across every skill.": "Hasadék bőség. Minden képességben szerzett tapasztalat.",
-  "Every {0} monuments is a point. Spend them on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Minden {0} emlékmű egy pontot ér. Költsd el őket a Feltárás (harc) és a Megerősítés (képességek) fáinak Hasadék szárnyain.",
   "@rtv_level_all": "{0} szint minden harci képességhez",
   "@rtv_heal_amount": "{0}% gyógyulás",
   "@rtv_damage_taken": "{0}% elszenvedett sebzés",
@@ -12522,5 +12518,8 @@
   "@rtv_spirit_levels": "{0} Szellem-szint",
   "Rift Gate": "Hasadék kapu",
   "Rift Gate. Buy it first: it opens both wings. Experience gained across every skill.": "Hasadék kapu. Vedd meg először: megnyitja mindkét szárnyat. Minden képességben szerzett tapasztalat.",
-  "{0} / {1} points": "{0} / {1} pont"
+  "{0} / {1} points": "{0} / {1} pont",
+  "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Még # emlékmű tölti meg a következő szeletet} other {Még # emlékmű tölti meg a következő szeletet}}",
+  "Both wings complete": "Mindkét szárny kész",
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Minden szelet egy csomópont, amelyet {0} emlékmű tölt meg; elsőként a kapu telik meg. Költsd el a pontokat a Feltárás (harc) és a Megerősítés (képességek) fáinak Hasadék szárnyain."
 }

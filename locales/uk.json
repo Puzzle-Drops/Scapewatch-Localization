@@ -8124,7 +8124,8 @@
   "Your Current Task": "Твоє поточне доручення",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Твоя рука на камені не дістає нічого у відповідь. Тоді, повільно, мов приплив, обеліск відповідає пульсом таким глибоким, що від нього дзвенять зуби. Воно слухало, а не спало.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "Поточне доручення твого героя знаходиться на вершині черги доручень. Завершивши поточне, ти почнеш наступне.",
-  "Your hitpoints. Max HP equals Life level.": "Твоє здоров’я. Максимальне HP дорівнює рівню Життя.",
+  "Your hitpoints. Max HP equals Life level.": "Твоє здоров’я. Максимальне HP дорівнює подвоєному ефективному рівню Життя.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Твоє здоров’я. Максимальне HP дорівнює подвоєному ефективному рівню Життя.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Твоя волосінь провисає менш ніж за хвилину, тоді натягується, тоді чисто перетинається. Вода під човном холоне. Щось ходить палубою затонулого судна під тобою.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Твоя волосінь смикається сильно двічі, тоді завмирає. Те, що випливає, має забагато очей і не того кольору зябра. Воно важке. Ти тягнеш його через каміння до рожна.",
   "Your name above your sprite": "Твоє ім’я над твоїм спрайтом",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Монументи навичок",
   "Rift Points": "Очки розламу",
   "No Rift Points left": "Очок розламу не залишилось",
-  "World Boss": "Світовий бос",
   "Dropped by the World Boss": "Випадає зі Світового боса",
   "Drops from the World Boss.": "Випадає зі Світового боса.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Випадає зі Світового боса. Успіх дає випадковий інструмент богів, якого у вас немає.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} очок",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Ще # монумент заповнить наступний сегмент} few {Ще # монументи заповнять наступний сегмент} many {Ще # монументів заповнять наступний сегмент} other {Ще # монумента заповнять наступний сегмент}}",
   "Both wings complete": "Обидва крила завершено",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Кожен сегмент — один вузол, його заповнюють {0} монументів; першою заповнюється Брама. Витрачайте очки на крила розламу в деревах Занурення (бій) та Зміцнення (навички)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Кожен сегмент — один вузол, його заповнюють {0} монументів; першою заповнюється Брама. Витрачайте очки на крила розламу в деревах Занурення (бій) та Зміцнення (навички).",
+  "Brazilian Portuguese translation": "Переклад бразильською португальською",
+  "hotaru": "hotaru"
 }

@@ -8124,7 +8124,8 @@
   "Your Current Task": "Twoje obecne zadanie",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Twoja dłoń na kamieniu nie dostaje nic w zamian. Potem, powoli jak przypływ, obelisk odpowiada pulsem tak głębokim, że aż dzwoni ci w zębach. Nasłuchiwał, nie spał.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "Obecne zadanie twojego bohatera jest na szczycie kolejki zadań. Po ukończeniu obecnego zadania rozpoczniesz następne.",
-  "Your hitpoints. Max HP equals Life level.": "Twoje punkty życia. Maksymalne PŻ równa się poziomowi Życia.",
+  "Your hitpoints. Max HP equals Life level.": "Twoje punkty życia. Maksymalne PŻ to dwukrotność twojego efektywnego poziomu Życia.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Twoje punkty życia. Maksymalne PŻ to dwukrotność twojego efektywnego poziomu Życia.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Twoja żyłka luzuje się w niecałą minutę, potem napręża, potem tnie się równo. Woda pod łodzią staje się zimna. Coś chodzi po pokładzie wraku pod tobą.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Twoja żyłka szarpie mocno dwa razy, a potem zastyga. To, co wychodzi, ma zbyt wiele oczu i skrzela w złym kolorze. Jest ciężkie. Wciągasz to przez skały na rożen.",
   "Your name above your sprite": "Twoje imię nad sprite'em postaci",
@@ -9087,7 +9088,7 @@
   "Friend Logins": "Logowania znajomych",
   "PvP": "PvP",
   "Did You Know?": "Czy wiesz, że?",
-  "World Boss": "Boss świata",
+  "World Boss": "Światowy boss",
   "Thrust": "Wypad",
   "Animation your character plays while working a skilling node. Only you see it.": "Animacja odtwarzana przez twoją postać podczas pracy przy węźle umiejętności. Widzisz ją tylko ty.",
   "A few pieces have no artwork for these animations and are hidden while one plays - held weapons most often. The big preview shows exactly what you will get.": "Część elementów nie ma grafiki do tych animacji i jest ukrywana na czas ich odtwarzania, najczęściej trzymana broń. Duży podgląd pokazuje dokładnie to, co otrzymasz.",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Monumenty umiejętności",
   "Rift Points": "Punkty Szczeliny",
   "No Rift Points left": "Brak punktów Szczeliny",
-  "World Boss": "Światowy boss",
   "Dropped by the World Boss": "Wypada ze Światowego bossa",
   "Drops from the World Boss.": "Wypada ze Światowego bossa.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Wypada ze Światowego bossa. Trafienie przyznaje losowe Boże narzędzie, którego nie posiadasz.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} pkt",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Jeszcze # monument wypełni następny wycinek} few {Jeszcze # monumenty wypełnią następny wycinek} many {Jeszcze # monumentów wypełni następny wycinek} other {Jeszcze # monumentu wypełni następny wycinek}}",
   "Both wings complete": "Oba skrzydła ukończone",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Każdy wycinek to węzeł, który wypełnia {0} monumentów; Brama wypełnia się pierwsza. Wydaj punkty na skrzydła Szczeliny w drzewach Zgłębiania (walka) i Umacniania (umiejętności)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Każdy wycinek to węzeł, który wypełnia {0} monumentów; Brama wypełnia się pierwsza. Wydaj punkty na skrzydła Szczeliny w drzewach Zgłębiania (walka) i Umacniania (umiejętności).",
+  "Brazilian Portuguese translation": "Tłumaczenie na portugalski brazylijski",
+  "hotaru": "hotaru"
 }

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Objevování |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | Trvání: {0} nasbíraných předmětů |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% šance na automatické zpracování (všechny dovednosti) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% šance na automatické uložení do banky (všechny dovednosti) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Tvé životy. Maximální HP je dvojnásobek tvé efektivní úrovně Života. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Tvé životy. Maximální HP je dvojnásobek tvé efektivní úrovně Života. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Překlad do brazilské portugalštiny |

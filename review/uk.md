@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Бардівство |
 | Discover | Дослідження |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | Тривалість: {0} зібраних предметів |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% шансу автоматичної обробки (усі навички) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% шансу автоматично відправити в банк (усі навички) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Твоє здоров’я. Максимальне HP дорівнює подвоєному ефективному рівню Життя. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Твоє здоров’я. Максимальне HP дорівнює подвоєному ефективному рівню Життя. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Переклад бразильською португальською |

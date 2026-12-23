@@ -8299,7 +8299,8 @@
   "Your Current Task": "Tugas Saat Inimu",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Tanganmu di batu tak mendapat balasan apa-apa. Lalu, lambat bagai pasang surut, obelisk itu menjawab dengan denyut begitu dalam hingga membuat gigimu bergemeletuk. Ia menyimak, bukan tertidur.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "Tugas pahlawanmu saat ini berada di puncak antrean tugas. Setelah menyelesaikan tugas saat ini, kamu akan memulai yang berikutnya.",
-  "Your hitpoints. Max HP equals Life level.": "Poin nyawamu. HP maks setara dengan level Kehidupan.",
+  "Your hitpoints. Max HP equals Life level.": "Poin nyawamu. HP maks adalah dua kali level Kehidupan efektifmu.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Poin nyawamu. HP maks adalah dua kali level Kehidupan efektifmu.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Garis pancingmu mengendur dalam waktu kurang dari semenit, lalu menegang, lalu putus bersih. Air di bawah perahu menjadi dingin. Ada sesuatu yang berjalan di geladak bangkai kapal di bawahmu.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Garis pancingmu menarik keras dua kali lalu diam. Yang muncul ke permukaan memiliki terlalu banyak mata dan insang berwarna salah. Ia berat. Kamu menyeretnya melintasi bebatuan ke tanjung.",
   "Your name above your sprite": "Namamu di atas sprite-mu",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Monumen Keahlian",
   "Rift Points": "Poin Celah",
   "No Rift Points left": "Tidak ada Poin Celah tersisa",
-  "World Boss": "Bos Dunia",
   "Dropped by the World Boss": "Dijatuhkan oleh Bos Dunia",
   "Drops from the World Boss.": "Jatuh dari Bos Dunia.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Jatuh dari Bos Dunia. Satu keberhasilan memberikan alat dewa acak yang belum kamu miliki.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} poin",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, other {# monumen lagi untuk mengisi segmen berikutnya}}",
   "Both wings complete": "Kedua sayap lengkap",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Setiap segmen adalah satu simpul yang terisi oleh {0} monumen; Gerbang terisi lebih dulu. Habiskan poin di sayap Celah pada pohon Gali (tempur) dan Perkuat (keahlian)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Setiap segmen adalah satu simpul yang terisi oleh {0} monumen; Gerbang terisi lebih dulu. Habiskan poin di sayap Celah pada pohon Gali (tempur) dan Perkuat (keahlian).",
+  "Brazilian Portuguese translation": "Terjemahan Portugis Brasil",
+  "hotaru": "hotaru"
 }

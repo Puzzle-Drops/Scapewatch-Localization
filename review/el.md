@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Βάρδος |
 | Discover | Ανακάλυψη |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | διάρκεια {0} συλλεγμένων αντικειμένων |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% πιθανότητα αυτόματης επεξεργασίας (όλες οι δεξιότητες) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% πιθανότητα αυτόματης κατάθεσης (όλες οι δεξιότητες) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Οι πόντοι ζωής σου. Τα μέγιστα HP είναι το διπλάσιο της ενεργής Στάθμης ζωής σου. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Οι πόντοι ζωής σου. Τα μέγιστα HP είναι το διπλάσιο της ενεργής Στάθμης ζωής σου. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Μετάφραση στα πορτογαλικά Βραζιλίας |

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Tuklasin |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | Tagal na {0} naipong item |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% tsansa ng awtomatikong pagproseso (lahat ng skill) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% tsansa ng awtomatikong pag-bangko (lahat ng skill) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Ang iyong hitpoints. Ang Max HP ay doble ng iyong epektibong level ng Buhay. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Ang iyong hitpoints. Ang Max HP ay doble ng iyong epektibong level ng Buhay. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Salin sa Brazilian Portuguese |

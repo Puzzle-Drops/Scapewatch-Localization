@@ -8299,7 +8299,8 @@
   "Your Current Task": "Tvůj aktuální úkol",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Tvá ruka na kameni nedostane nic zpět. Pak, pomalu jako příliv, obelisk odpoví pulzem tak hlubokým, že ti rozezní zuby. Naslouchal, nespal.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "Aktuální úkol tvého hrdiny je na vrcholu fronty úkolů. Po dokončení aktuálního úkolu začneš s dalším.",
-  "Your hitpoints. Max HP equals Life level.": "Tvé životy. Maximální HP se rovná úrovni Života.",
+  "Your hitpoints. Max HP equals Life level.": "Tvé životy. Maximální HP je dvojnásobek tvé efektivní úrovně Života.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Tvé životy. Maximální HP je dvojnásobek tvé efektivní úrovně Života.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Tvá šňůra do minuty ochabne, pak se napne, pak se čistě přetrhne. Voda pod lodí zchladne. Po palubě vraku pod tebou něco kráčí.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Tvá šňůra dvakrát silně trhne a pak ztichne. To, co vyplave, má příliš mnoho očí a žábry špatné barvy. Je to těžké. Přetáhneš to přes skály ke kose.",
   "Your name above your sprite": "Tvé jméno nad tvým spritem",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Dovednostní monumenty",
   "Rift Points": "Body trhliny",
   "No Rift Points left": "Žádné zbývající body trhliny",
-  "World Boss": "Světový boss",
   "Dropped by the World Boss": "Vypadává ze Světového bosse",
   "Drops from the World Boss.": "Padá ze Světového bosse.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Padá ze Světového bosse. Zásah udělí náhodný Boží nástroj, který nevlastníš.",
@@ -12205,7 +12205,7 @@
   "A flower the size of a keep, blooming poison over the farmland.": "Květina velká jako hradní věž, která nad poli rozkvétá jedem.",
   "A mage who sold his body to the rift and kept only the robes.": "Mág, který prodal své tělo trhlině a ponechal si jen roucho.",
   "A sea serpent dragged ashore by a rift tide, scaled in living coral.": "Mořský had vyvržený na břeh přílivem trhliny, pokrytý šupinami z živého korálu.",
-  "A walking fortress of ore and rift-fire, woken under Breakwood Mine.": "Kráčející pevnost z rudy a ohně trhliny, probuzená pod dolem Breakwood.",
+  "A walking fortress of ore and rift-fire, woken under Breakwood Mine.": "Kráčející pevnost z rudy a ohně trhliny, probuzená pod místem Těžba Breakwood.",
   "Act 1 · {0}": "1. dějství · {0}",
   "Act 2 · {0}": "2. dějství · {0}",
   "Act 3 · {0}": "3. dějství · {0}",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} bodů",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Ještě # monument zaplní další dílek} few {Ještě # monumenty zaplní další dílek} many {Ještě # monumentu zaplní další dílek} other {Ještě # monumentů zaplní další dílek}}",
   "Both wings complete": "Obě křídla dokončena",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Každý dílek je jeden uzel a zaplní ho {0} monumentů; Brána se plní jako první. Utrať body za křídla trhliny ve stromech Průnik (boj) a Opevnění (dovednosti)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Každý dílek je jeden uzel a zaplní ho {0} monumentů; Brána se plní jako první. Utrať body za křídla trhliny ve stromech Průnik (boj) a Opevnění (dovednosti).",
+  "Brazilian Portuguese translation": "Překlad do brazilské portugalštiny",
+  "hotaru": "hotaru"
 }

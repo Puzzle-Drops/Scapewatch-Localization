@@ -8299,7 +8299,8 @@
   "Your Current Task": "Твоята текуща задача",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Ръката ти върху камъка не получава нищо в отговор. После, бавен като прилив, обелискът отвръща с пулс толкова дълбок, че кара зъбите ти да звънят. Той е слушал, не е спал.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "Текущата задача на героя ти е най-отгоре в опашката със задачи. След като завършиш текущата задача, ще започнеш следващата.",
-  "Your hitpoints. Max HP equals Life level.": "Твоите точки живот. Максималното HP е равно на нивото на Живот.",
+  "Your hitpoints. Max HP equals Life level.": "Твоите точки живот. Максималното HP е двойно на ефективното ти ниво на Живот.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Твоите точки живот. Максималното HP е двойно на ефективното ти ниво на Живот.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Въдицата ти провисва за по-малко от минута, после се опъва, после се срязва начисто. Водата под лодката изстива. Нещо ходи по палубата на развалината под теб.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Въдицата ти се дръпва силно два пъти и после замира. Това, което изплува, има твърде много очи и хриле с грешен цвят. Тежко е. Влачиш го през скалите до косата.",
   "Your name above your sprite": "Името ти над спрайта ти",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Монументи за умения",
   "Rift Points": "Точки на разлома",
   "No Rift Points left": "Няма оставащи точки на разлома",
-  "World Boss": "Световен бос",
   "Dropped by the World Boss": "Пуска се от Световния бос",
   "Drops from the World Boss.": "Пада от Световния бос.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Пада от Световния бос. Попадение дава случаен Божи инструмент, който не притежаваш.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} точки",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Още # монумент запълва следващия сегмент} other {Още # монумента запълват следващия сегмент}}",
   "Both wings complete": "Двете крила са завършени",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Всеки сегмент е възел и се запълва с {0} монумента; първо се запълва Портата. Харчи точките за крилата на разлома в дърветата Проникване (битка) и Укрепване (умения)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Всеки сегмент е възел и се запълва с {0} монумента; първо се запълва Портата. Харчи точките за крилата на разлома в дърветата Проникване (битка) и Укрепване (умения).",
+  "Brazilian Portuguese translation": "Превод на бразилски португалски",
+  "hotaru": "hotaru"
 }

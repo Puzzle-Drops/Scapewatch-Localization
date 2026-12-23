@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | กวี |
 | Discover | ค้นพบ |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | ระยะเวลา {0} ไอเทมที่เก็บเกี่ยว |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% โอกาสแปรรูปอัตโนมัติ (ทุกสกิล) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% โอกาสฝากธนาคารอัตโนมัติ (ทุกสกิล) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | แต้มชีวิตของคุณ HP สูงสุดเท่ากับสองเท่าของระดับชีวิตที่มีผล |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | แต้มชีวิตของคุณ HP สูงสุดเท่ากับสองเท่าของระดับชีวิตที่มีผล |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | คำแปลภาษาโปรตุเกสแบบบราซิล |

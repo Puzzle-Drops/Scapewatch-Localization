@@ -22,7 +22,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Loadout | Equipamento |
 | Slay | Caçada |
 | Raid | Raid |
-| Fortress | Gauntlet |
+| Fortress | Fortaleza |
 | Clan | Clã |
 | Pet | Mascote |
 | Shiny | Brilhante |
@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardo |
 | Discover | Descoberta |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -78,7 +78,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `+10% spirit regen per kill +3 to the minimum regen` | +10% spirit regen per kill +3 to the minimum regen | +10% de regeneração de espírito por abate +3 na regeneração mínima |
 | `+20% HP healed per food eaten each (max +140%)` | +20% HP healed per food eaten each (max +140%) | +20% de HP curado por comida ingerida cada (máx. +140%) |
 | `+25% common loot` | +25% common loot | +25% de espólio comum |
-| `+4 carried-bag slots each (overworld + Fortress), max +28` | +4 carried-bag slots each (overworld + Fortress), max +28 | +4 espaços de bolsa carregada cada (mundo + Gauntlet), máx. +28 |
+| `+4 carried-bag slots each (overworld + Fortress), max +28` | +4 carried-bag slots each (overworld + Fortress), max +28 | +4 espaços de bolsa carregada cada (mundo + Fortaleza), máx. +28 |
 | `-0.25s food auto-eat cooldown each (base 5s), max -1.75s` | -0.25s food auto-eat cooldown each (base 5s), max -1.75s | -0,25s de recarga do auto-comer cada (base 5s), máx. -1,75s |
 | `1v1 PvP` | 1v1 PvP | PvP 1v1 |
 | `2× task rewards` | 2× task rewards | 2× recompensas de tarefa |
@@ -120,7 +120,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Brew (unf)` | Brew (unf) | Destilação (inac.) |
 | `Brew with Barding Notes to make a Potion of Discovery` | Brew with Barding Notes to make a Potion of Discovery | Destile com Partituras de bardo para fazer uma Poção da descoberta |
 | `Brew with a Jar of Dirt to make a Potion of Discovery` | Brew with a Jar of Dirt to make a Potion of Discovery | Destile com um Pote de terra para fazer uma Poção da descoberta |
-| `Can't skip during a raid, Fortress run or PvP fight` | Can't skip during a raid, Fortress run or PvP fight | Não é possível pular durante uma raid, um Gauntlet ou uma luta PvP |
+| `Can't skip during a raid, Fortress run or PvP fight` | Can't skip during a raid, Fortress run or PvP fight | Não é possível pular durante uma raid, Fortaleza ou luta PvP |
 | `Cancel leaving at end` | Cancel leaving at end | Cancelar saída no final |
 | `Chaos (C6)` | Chaos (C6) | Caos (C6) |
 | `Chaos (C7)` | Chaos (C7) | Caos (C7) |
@@ -159,7 +159,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Doubles task-completion rewards` | Doubles task-completion rewards | Dobra as recompensas de conclusão de tarefa |
 | `Drag and pinch the map any time, without tapping Roam Map first. Recenter Camera shows while you roam. A pinch on the map zooms the map, not the page` | Drag and pinch the map any time, without tapping Roam Map first. Recenter Camera shows while you roam. A pinch on the map zooms the map, not the page | Arraste e pince o mapa a qualquer momento, sem tocar em Explorar mapa antes. Recentralizar câmera aparece enquanto você explora. Pinçar o mapa dá zoom no mapa, não na página |
 | `Drops from Dungeons (combat raids). Requires over 5% damage contribution.` | Drops from Dungeons (combat raids). Requires over 5% damage contribution. | Cai nas Masmorras (raids de combate). Requer mais de 5% de contribuição de dano. |
-| `Drops from the Fortress (skilling raid). Requires over 5% deposit contribution.` | Drops from the Fortress (skilling raid). Requires over 5% deposit contribution. | Cai no Gauntlet (raid de habilidades). Requer mais de 5% de contribuição em depósitos. |
+| `Drops from the Fortress (skilling raid). Requires over 5% deposit contribution.` | Drops from the Fortress (skilling raid). Requires over 5% deposit contribution. | Drops da Fortaleza (raid de habilidades). Requer mais de 5% de contribuição em depósitos. |
 | `Eleven wing sets, plus the Monarch decoration layers.` | Eleven wing sets, plus the Monarch decoration layers. | Onze conjuntos de asas, mais as camadas decorativas Monarca. |
 | `Empty` | Empty | Vazio |
 | `End raid now (everyone)` | End raid now (everyone) | Encerrar a raid agora (todos) |
@@ -174,7 +174,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Filter...` | Filter... | Filtrar... |
 | `Finished in the Brew modal` | Finished in the Brew modal | Finalizado na janela de Destilação |
 | `Fit` | Fit | Ajustar |
-| `Fortress invite sent to` | Fortress invite sent to | Convite para o Gauntlet enviado para |
+| `Fortress invite sent to` | Fortress invite sent to | Convite para a Fortaleza enviado para |
 | `From Vigor actions only` | From Vigor actions only | Apenas das ações de Vigor |
 | `Full rows` | Full rows | Linhas completas |
 | `Full screen` | Full screen | Tela cheia |
@@ -1225,26 +1225,26 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `Give at the great market` | Give at the great market | Doe no grande mercado |
 | `You give away a purse at the market and win a raffle on the way out. The almoner sends a charm and a censer.` | You give away a purse at the market and win a raffle on the way out. The almoner sends a charm and a censer. | Você doa uma bolsa no mercado e ganha uma rifa na saída. O esmoler manda um talismã e um incensário. |
 | `Mastery: Delve and Fortify` | Mastery: Delve and Fortify | Maestria: Sondagem e Fortificação |
-| `A raid veteran wants every dungeon and Fortress wave run from the start.` | A raid veteran wants every dungeon and Fortress wave run from the start. | Um veterano de raides quer que você refaça cada masmorra e cada onda do Gauntlet desde o início. |
+| `A raid veteran wants every dungeon and Fortress wave run from the start.` | A raid veteran wants every dungeon and Fortress wave run from the start. | Um veterano de raides quer que você refaça cada masmorra e cada onda da Fortaleza desde o início. |
 | `Meet the raid veteran` | Meet the raid veteran | Encontre o veterano de raides |
 | `'You run the hardest raids with your eyes shut. Open them. Start from the first dungeon.'` | 'You run the hardest raids with your eyes shut. Open them. Start from the first dungeon.' | 'Você faz os raides mais difíceis de olhos fechados. Abra-os. Comece pela primeira masmorra.' |
 | `Hear the delvers' stories` | Hear the delvers' stories | Ouça as histórias dos sondadores |
 | `Old delvers trade stories of the first dungeon. You learn a route you never knew.` | Old delvers trade stories of the first dungeon. You learn a route you never knew. | Velhos sondadores trocam histórias da primeira masmorra. Você aprende uma rota que nunca conheceu. |
 | `You clear it using the old route. It is faster than yours.` | You clear it using the old route. It is faster than yours. | Você a conclui usando a rota antiga. É mais rápida que a sua. |
-| `Hold the Fortress for 20 waves` | Hold the Fortress for 20 waves | Defenda o Gauntlet por 20 ondas |
+| `Hold the Fortress for 20 waves` | Hold the Fortress for 20 waves | Defenda a Fortaleza por 20 ondas |
 | `You hold the walls with plain supplies. Twenty waves, no losses.` | You hold the walls with plain supplies. Twenty waves, no losses. | Você defende as muralhas com suprimentos simples. Vinte ondas, sem perdas. |
-| `Restock near the Fortress` | Restock near the Fortress | Reabasteça-se perto do Gauntlet |
-| `You restock and swap stories with the Fortress crews.` | You restock and swap stories with the Fortress crews. | Você se reabastece e troca histórias com as equipes do Gauntlet. |
+| `Restock near the Fortress` | Restock near the Fortress | Reabasteça-se perto da Fortaleza |
+| `You restock and swap stories with the Fortress crews.` | You restock and swap stories with the Fortress crews. | Você se reabastece e troca histórias com as equipes da Fortaleza. |
 | `Patch your raid gear` | Patch your raid gear | Remende seu equipamento de raide |
 | `Torn straps, cracked buckles. You fix them all yourself.` | Torn straps, cracked buckles. You fix them all yourself. | Correias rasgadas, fivelas rachadas. Você mesmo conserta tudo. |
 | `You lead the party and let them set the pace.` | You lead the party and let them set the pace. | Você lidera o grupo e deixa que eles ditem o ritmo. |
-| `Hold the Fortress for 40 waves` | Hold the Fortress for 40 waves | Defenda o Gauntlet por 40 ondas |
+| `Hold the Fortress for 40 waves` | Hold the Fortress for 40 waves | Defenda a Fortaleza por 40 ondas |
 | `Forty waves. Your deposits never stop.` | Forty waves. Your deposits never stop. | Quarenta ondas. Seus depósitos nunca param. |
 | `Plan the Savage run` | Plan the Savage run | Planeje o raide da Masmorra selvagem |
 | `The veteran's notes cover every room. You add a few of your own.` | The veteran's notes cover every room. You add a few of your own. | As anotações do veterano cobrem cada sala. Você acrescenta algumas suas. |
 | `Clear a Savage Dungeon` | Clear a Savage Dungeon | Conclua uma Masmorra selvagem |
 | `The Savage Dungeon goes the way the notes said it would.` | The Savage Dungeon goes the way the notes said it would. | A Masmorra selvagem corre exatamente como as anotações diziam. |
-| `Hold the Fortress for 60 waves` | Hold the Fortress for 60 waves | Defenda o Gauntlet por 60 ondas |
+| `Hold the Fortress for 60 waves` | Hold the Fortress for 60 waves | Defenda a Fortaleza por 60 ondas |
 | `Sixty waves. The walls hold because you planned them to.` | Sixty waves. The walls hold because you planned them to. | Sessenta ondas. As muralhas aguentam porque você planejou assim. |
 | `Clear a Fell Dungeon` | Clear a Fell Dungeon | Conclua uma Masmorra cruel |
 | `You clear the Fell Dungeon from first room to last. The veteran sends a skull and a fortification.` | You clear the Fell Dungeon from first room to last. The veteran sends a skull and a fortification. | Você conclui a Masmorra cruel da primeira à última sala. O veterano manda um crânio e uma fortificação. |
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | {0} itens coletados de duração |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% de chance de processamento automático (todas as habilidades) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% de chance de envio automático ao banco (todas as habilidades) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Seus pontos de vida. O HP máximo é o dobro do seu nível efetivo de Vida. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Seus pontos de vida. O HP máximo é o dobro do seu nível efetivo de Vida. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Tradução para português do Brasil |

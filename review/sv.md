@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Upptäck |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | varar {0} insamlade föremål |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% chans till autobearbetning (alla färdigheter) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% chans till autobankning (alla färdigheter) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Dina hälsopoäng. Max HP är dubbla din effektiva Liv-nivå. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Dina hälsopoäng. Max HP är dubbla din effektiva Liv-nivå. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Brasiliansk portugisisk översättning |

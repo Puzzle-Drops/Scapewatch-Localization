@@ -8299,7 +8299,8 @@
   "Your Current Task": "Sua tarefa atual",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Sua mão na pedra não recebe nada de volta. Então, lento como uma maré, o obelisco responde com uma pulsação tão profunda que faz seus dentes vibrarem. Ele estava escutando, não dormindo.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "A tarefa atual do seu herói está no topo da fila de tarefas. Depois de concluir a tarefa atual, você começará a próxima.",
-  "Your hitpoints. Max HP equals Life level.": "Seus pontos de vida. O HP máximo é igual ao nível de Vida.",
+  "Your hitpoints. Max HP equals Life level.": "Seus pontos de vida. O HP máximo é o dobro do seu nível efetivo de Vida.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Seus pontos de vida. O HP máximo é o dobro do seu nível efetivo de Vida.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Sua linha afrouxa em menos de um minuto, depois estica, depois corta de vez. A água sob o barco esfria. Há algo andando pelo convés do naufrágio abaixo de você.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Sua linha puxa forte duas vezes e depois fica imóvel. O que sobe tem olhos demais e guelras da cor errada. É pesado. Você o arrasta pelas pedras até o espeto.",
   "Your name above your sprite": "Seu nome acima do seu sprite",
@@ -9087,7 +9088,7 @@
   "Friend Logins": "Conexões de amigos",
   "PvP": "PvP",
   "Did You Know?": "Você sabia?",
-  "World Boss": "Chefe Mundial",
+  "World Boss": "Chefe mundial",
   "Thrust": "Investida",
   "Animation your character plays while working a skilling node. Only you see it.": "Animação que seu personagem executa enquanto trabalha em um nó de habilidade. Só você a vê.",
   "A few pieces have no artwork for these animations and are hidden while one plays - held weapons most often. The big preview shows exactly what you will get.": "Algumas peças não têm arte para estas animações e ficam ocultas enquanto uma toca, com mais frequência as armas empunhadas. A pré-visualização grande mostra exatamente o que você vai obter.",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Monumentos de habilidade",
   "Rift Points": "Pontos da Fenda",
   "No Rift Points left": "Sem pontos da Fenda restantes",
-  "World Boss": "Chefe mundial",
   "Dropped by the World Boss": "Largado pelo Chefe mundial",
   "Drops from the World Boss.": "Cai do Chefe mundial.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Cai do Chefe mundial. Um acerto concede uma ferramenta dos deuses aleatória que você não possui.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} pontos",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Falta # monumento para preencher o próximo segmento} other {Faltam # monumentos para preencher o próximo segmento}}",
   "Both wings complete": "Ambas as asas completas",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Cada segmento é um nó, preenchido por {0} monumentos; o Portão é preenchido primeiro. Gaste os pontos nas alas da Fenda das árvores de Sondagem (combate) e Fortificação (habilidades)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Cada segmento é um nó, preenchido por {0} monumentos; o Portão é preenchido primeiro. Gaste os pontos nas alas da Fenda das árvores de Sondagem (combate) e Fortificação (habilidades).",
+  "Brazilian Portuguese translation": "Tradução para português do Brasil",
+  "hotaru": "hotaru"
 }

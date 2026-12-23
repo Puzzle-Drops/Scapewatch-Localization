@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Opdag |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | Varighed: {0} indsamlede genstande |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% chance for auto-forarbejdning (alle færdigheder) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% chance for auto-bank (alle færdigheder) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Dine HP. Maks. HP er det dobbelte af dit effektive Liv-niveau. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Dine HP. Maks. HP er det dobbelte af dit effektive Liv-niveau. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Brasiliansk portugisisk oversættelse |

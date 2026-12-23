@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Ontdekken |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | Duur: {0} verzamelde voorwerpen |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% kans op auto-verwerking (alle vaardigheden) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% kans op auto-banken (alle vaardigheden) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Je trefpunten. Max HP is het dubbele van je effectieve Leven-niveau. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Je trefpunten. Max HP is het dubbele van je effectieve Leven-niveau. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Braziliaans-Portugese vertaling |

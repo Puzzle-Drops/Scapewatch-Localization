@@ -8124,7 +8124,8 @@
   "Your Current Task": "你的当前委托",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "你按在石上的手没得到任何回应。然后，缓慢如潮水，方尖碑以一记深沉到震得你牙关嗡响的脉动回应了。它一直在聆听，并非沉睡。",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "角色当前执行的委托位于队列顶端。完成后，会继续执行下一项。",
-  "Your hitpoints. Max HP equals Life level.": "你的生命值。最大生命值等于生命等级。",
+  "Your hitpoints. Max HP equals Life level.": "你的生命值。最大生命值等于有效生命等级的两倍。",
+  "Your hitpoints. Max HP is twice your effective Life level.": "你的生命值。最大生命值等于有效生命等级的两倍。",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "你的钓线不到一分钟就松了，接着绷紧，然后被齐齐切断。船下的水变冷了。下面那艘沉船的甲板上，有什么东西在走动。",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "你的钓线猛地拽了两下，然后归于静止。上来的东西眼睛太多，鳃的颜色也不对。它很重。你把它拖过乱石，拖到烤架边。",
   "Your name above your sprite": "你的角色上方显示你的名字",
@@ -12072,7 +12073,6 @@
   "Skill Monuments": "技能纪念碑",
   "Rift Points": "裂隙点数",
   "No Rift Points left": "没有剩余裂隙点数",
-  "World Boss": "世界首领",
   "Dropped by the World Boss": "由世界首领掉落",
   "Drops from the World Boss.": "从世界首领掉落。",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "从世界首领掉落。掉落判定成功时，随机获得一件尚未拥有的神级工具。",
@@ -12522,5 +12522,7 @@
   "{0} / {1} points": "{0} / {1} 点",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, other {再需#座纪念碑即可填满下一格}}",
   "Both wings complete": "双翼均已完成",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "每格为一个节点，需{0}座纪念碑填满；裂隙之门最先填满。点数可用于地牢（战斗）与要塞（技能）天赋树的裂隙之翼。"
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "每格为一个节点，需{0}座纪念碑填满；裂隙之门最先填满。点数可用于地牢（战斗）与要塞（技能）天赋树的裂隙之翼。",
+  "Brazilian Portuguese translation": "巴西葡萄牙语翻译",
+  "hotaru": "hotaru"
 }

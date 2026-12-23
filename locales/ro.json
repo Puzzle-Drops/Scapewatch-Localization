@@ -8299,7 +8299,8 @@
   "Your Current Task": "Sarcina ta curentă",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Mâna ta pe piatră nu primește nimic înapoi. Apoi, lent ca un flux, obeliscul răspunde cu o pulsație atât de adâncă încât îți face dinții să vibreze. Asculta, nu dormea.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "Sarcina curentă a eroului tău este în capul cozii de sarcini. După ce termini sarcina curentă, vei începe pe următoarea.",
-  "Your hitpoints. Max HP equals Life level.": "Punctele tale de viață. HP maxim este egal cu nivelul de Viață.",
+  "Your hitpoints. Max HP equals Life level.": "Punctele tale de viață. HP maxim este dublul nivelului tău efectiv de Viață.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Punctele tale de viață. HP maxim este dublul nivelului tău efectiv de Viață.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Firul tău se slăbește într-un minut, apoi se întinde, apoi se reteză curat. Apa de sub barcă se face rece. E ceva care umblă pe puntea epavei de sub tine.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Firul tău dă două smucituri puternice și apoi se liniștește. Ce iese are prea mulți ochi și branhii de culoarea greșită. Este greu. Îl tragi peste stânci până la limba de pământ.",
   "Your name above your sprite": "Numele tău deasupra sprite-ului tău",
@@ -9087,7 +9088,7 @@
   "Friend Logins": "Conectări prieteni",
   "PvP": "PvP",
   "Did You Know?": "Știai că?",
-  "World Boss": "Boss mondial",
+  "World Boss": "Bosul mondial",
   "Thrust": "Împingere",
   "Animation your character plays while working a skilling node. Only you see it.": "Animația pe care personajul tău o joacă în timp ce lucrează la un nod de abilitate. Doar tu o vezi.",
   "A few pieces have no artwork for these animations and are hidden while one plays - held weapons most often. The big preview shows exactly what you will get.": "Câteva piese nu au grafică pentru aceste animații și sunt ascunse cât timp una rulează, cel mai des armele ținute în mână. Previzualizarea mare arată exact ce vei obține.",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Monumente de abilități",
   "Rift Points": "Puncte de falie",
   "No Rift Points left": "Nu mai ai puncte de falie",
-  "World Boss": "Bosul mondial",
   "Dropped by the World Boss": "Lăsat de Bosul mondial",
   "Drops from the World Boss.": "Cade de la Bosul mondial.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Cade de la Bosul mondial. O lovitură reușită oferă o unealtă zeiască aleatorie pe care nu o deții.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} puncte",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Încă # monument umple următorul segment} few {Încă # monumente umplu următorul segment} other {Încă # de monumente umplu următorul segment}}",
   "Both wings complete": "Ambele aripi complete",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Fiecare segment este un nod, umplut de {0} monumente; Poarta se umple prima. Cheltuiește punctele în aripile de falie ale arborilor Adâncirii (luptă) și Fortificării (meșteșuguri)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Fiecare segment este un nod, umplut de {0} monumente; Poarta se umple prima. Cheltuiește punctele în aripile de falie ale arborilor Adâncirii (luptă) și Fortificării (meșteșuguri).",
+  "Brazilian Portuguese translation": "Traducere în portugheza braziliană",
+  "hotaru": "hotaru"
 }

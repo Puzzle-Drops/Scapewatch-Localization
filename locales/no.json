@@ -8299,7 +8299,8 @@
   "Your Current Task": "Din gjeldende oppgave",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Hånden din på steinen får ingenting tilbake. Så, langsom som en tidevannsflo, svarer obelisken med en puls så dyp at den setter tennene dine i klang. Den lyttet, sov ikke.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "Heltens gjeldende oppgave står øverst i oppgavekøen. Etter å ha fullført den gjeldende oppgaven begynner du på den neste.",
-  "Your hitpoints. Max HP equals Life level.": "Trefferpoengene dine. Maks HP tilsvarer liv-nivået.",
+  "Your hitpoints. Max HP equals Life level.": "Trefferpoengene dine. Maks HP er det dobbelte av ditt effektive liv-nivå.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Trefferpoengene dine. Maks HP er det dobbelte av ditt effektive liv-nivå.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Linen din blir slakk på under et minutt, så stram, så kuttes ren. Vannet under båten blir kaldt. Det er noe som går over dekket på vraket under deg.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Linen din rykker hardt to ganger og blir så stille. Det som kommer opp har for mange øyne og gjeller i feil farge. Det er tungt. Du drar det over steinene til spiddet.",
   "Your name above your sprite": "Navnet ditt over spriten din",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Ferdighetsmonumenter",
   "Rift Points": "Rift-poeng",
   "No Rift Points left": "Ingen rift-poeng igjen",
-  "World Boss": "Verdensboss",
   "Dropped by the World Boss": "Sluppet av verdensbossen",
   "Drops from the World Boss.": "Slippes av verdensbossen.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Slippes av verdensbossen. Et treff gir et tilfeldig gude-verktøy som du ikke eier ennå.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} poeng",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {# monument til fyller neste segment} other {# monumenter til fyller neste segment}}",
   "Both wings complete": "Begge fløyer fullført",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Hvert segment er en node og fylles av {0} monumenter; Rift-porten fylles først. Bruk poengene på Rift-vingene i Dypdykk-treet (kamp) og Forsterkning-treet (ferdigheter)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Hvert segment er en node og fylles av {0} monumenter; Rift-porten fylles først. Bruk poengene på Rift-vingene i Dypdykk-treet (kamp) og Forsterkning-treet (ferdigheter).",
+  "Brazilian Portuguese translation": "Brasiliansk-portugisisk oversettelse",
+  "hotaru": "hotaru"
 }

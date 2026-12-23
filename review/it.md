@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Cantare |
 | Discover | Scoprire |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | {0} oggetti raccolti di durata |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% di probabilità di lavorazione automatica (tutte le abilità) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% di probabilità di deposito automatico in banca (tutte le abilità) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | I tuoi punti vita. La salute massima è il doppio del tuo livello effettivo di Vita. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | I tuoi punti vita. La salute massima è il doppio del tuo livello effettivo di Vita. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Traduzione in portoghese brasiliano |

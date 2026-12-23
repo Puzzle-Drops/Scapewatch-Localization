@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardo |
 | Discover | Descoberta |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | {0} itens recolhidos de duração |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% de probabilidade de processamento automático (todas as habilidades) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% de probabilidade de depósito automático (todas as habilidades) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Os teus pontos de vida. O HP máximo é o dobro do teu nível efetivo de Vida. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Os teus pontos de vida. O HP máximo é o dobro do teu nível efetivo de Vida. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Tradução para português do Brasil |

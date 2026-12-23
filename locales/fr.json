@@ -8124,7 +8124,8 @@
   "Your Current Task": "Votre tâche actuelle",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Votre main sur la pierre ne reçoit rien en retour. Puis, lent comme une marée, l'obélisque répond par une pulsation si profonde qu'elle fait vibrer vos dents. Il écoutait, il ne dormait pas.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "La tâche actuelle de votre héros se trouve en haut de la file de tâches. Après avoir terminé la tâche actuelle, vous commencerez la suivante.",
-  "Your hitpoints. Max HP equals Life level.": "Vos points de vie. Les PV max sont égaux au niveau de Vie.",
+  "Your hitpoints. Max HP equals Life level.": "Vos points de vie. Les PV max valent le double de votre niveau effectif de Vie.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Vos points de vie. Les PV max valent le double de votre niveau effectif de Vie.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Votre ligne se relâche en moins d'une minute, puis se tend, puis se tranche net. L'eau sous le bateau se refroidit. Quelque chose arpente le pont de l'épave sous vous.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Votre ligne tire fort deux fois puis s'immobilise. Ce qui remonte a trop d'yeux et des branchies de la mauvaise couleur. C'est lourd. Vous le hissez par-dessus les rochers jusqu'à la pointe.",
   "Your name above your sprite": "Votre nom au-dessus de votre sprite",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Monuments de compétence",
   "Rift Points": "Points de Faille",
   "No Rift Points left": "Plus aucun point de Faille",
-  "World Boss": "Boss mondial",
   "Dropped by the World Boss": "Lâché par le Boss mondial",
   "Drops from the World Boss.": "Tombe du Boss mondial.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Tombe du Boss mondial. Une réussite octroie un outil des dieux aléatoire que vous ne possédez pas.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} points",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Encore # monument pour remplir le prochain segment} other {Encore # monuments pour remplir le prochain segment}}",
   "Both wings complete": "Les deux ailes sont complètes",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Chaque segment est un nœud, rempli par {0} monuments ; la Porte se remplit en premier. Dépensez les points dans les ailes de Faille des arbres Fouille (combat) et Renfort (compétences)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Chaque segment est un nœud, rempli par {0} monuments ; la Porte se remplit en premier. Dépensez les points dans les ailes de Faille des arbres Fouille (combat) et Renfort (compétences).",
+  "Brazilian Portuguese translation": "Traduction en portugais brésilien",
+  "hotaru": "hotaru"
 }

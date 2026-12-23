@@ -8299,7 +8299,8 @@
   "Your Current Task": "Aktuális feladatod",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "A kezed a kövön semmit sem kap vissza. Aztán, lassan, akár az árapály, az obeliszk egy olyan mélyről jövő lüktetéssel válaszol, hogy belecsengnek a fogaid. Hallgatózott, nem aludt.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "A hősöd aktuális feladata a feladatsor tetején van. Az aktuális feladat befejezése után a következővel kezdesz.",
-  "Your hitpoints. Max HP equals Life level.": "Az életpontjaid. A maximális HP egyenlő az Élet szinttel.",
+  "Your hitpoints. Max HP equals Life level.": "Az életpontjaid. A maximális HP az effektív Élet szinted kétszerese.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Az életpontjaid. A maximális HP az effektív Élet szinted kétszerese.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "A zsinórod egy percen belül elernyed, aztán megfeszül, aztán tisztán elszakad. A csónak alatti víz lehűl. Valami a roncs fedélzetén jár alattad.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "A zsinórod kétszer keményen megrándul, aztán elcsendesedik. Ami feljön, annak túl sok szeme van, és rossz színűek a kopoltyúi. Nehéz. Áthúzod a sziklákon a földnyelvre.",
   "Your name above your sprite": "A neved a sprited felett",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Képességemlékművek",
   "Rift Points": "Hasadékpontok",
   "No Rift Points left": "Nincs több hasadékpont",
-  "World Boss": "Világboss",
   "Dropped by the World Boss": "A Világboss ejti",
   "Drops from the World Boss.": "A Világbossból esik.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "A Világbossból esik. Találat esetén egy véletlenszerű, még nem birtokolt Isten eszközt kapsz.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} pont",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Még # emlékmű tölti meg a következő szeletet} other {Még # emlékmű tölti meg a következő szeletet}}",
   "Both wings complete": "Mindkét szárny kész",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Minden szelet egy csomópont, amelyet {0} emlékmű tölt meg; elsőként a kapu telik meg. Költsd el a pontokat a Feltárás (harc) és a Megerősítés (képességek) fáinak Hasadék szárnyain."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Minden szelet egy csomópont, amelyet {0} emlékmű tölt meg; elsőként a kapu telik meg. Költsd el a pontokat a Feltárás (harc) és a Megerősítés (képességek) fáinak Hasadék szárnyain.",
+  "Brazilian Portuguese translation": "Brazíliai portugál fordítás",
+  "hotaru": "hotaru"
 }

@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Nhạc công |
 | Discover | Khám phá |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | Kéo dài {0} vật phẩm thu thập được |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% tỉ lệ tự động chế biến (mọi kỹ năng) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% tỉ lệ tự động gửi ngân hàng (mọi kỹ năng) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Điểm máu của bạn. HP tối đa bằng hai lần cấp Sinh mệnh hiệu dụng của bạn. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Điểm máu của bạn. HP tối đa bằng hai lần cấp Sinh mệnh hiệu dụng của bạn. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Bản dịch tiếng Bồ Đào Nha Brazil |

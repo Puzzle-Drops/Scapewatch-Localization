@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟游 |
 | Discover | 探索 |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | 持续采集{0}件物品 |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | 自动加工几率+{0}%（所有技能） |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | 自动存入银行几率+{0}%（所有技能） |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | 你的生命值。最大生命值等于有效生命等级的两倍。 |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | 你的生命值。最大生命值等于有效生命等级的两倍。 |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | 巴西葡萄牙语翻译 |

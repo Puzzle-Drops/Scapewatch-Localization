@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 吟遊 |
 | Discover | 探索 |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | 採取アイテム{0}個分の持続時間 |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | 自動加工確率+{0}%（全スキル） |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | 自動預け入れ確率+{0}%（全スキル） |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | あなたのヒットポイント。最大HPは生命の実効レベルの2倍。 |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | あなたのヒットポイント。最大HPは生命の実効レベルの2倍。 |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | ブラジルポルトガル語翻訳 |

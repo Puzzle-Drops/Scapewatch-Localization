@@ -8299,7 +8299,8 @@
   "Your Current Task": "Η τρέχουσα αποστολή σου",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Το χέρι σου στην πέτρα δεν παίρνει τίποτα πίσω. Μετά, αργά σαν παλίρροια, ο οβελίσκος απαντά με έναν παλμό τόσο βαθύ που σου κάνει τα δόντια να ηχούν. Άκουγε, δεν κοιμόταν.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "Η τρέχουσα αποστολή του ήρωά σου βρίσκεται στην κορυφή της ουράς αποστολών. Αφού ολοκληρώσεις την τρέχουσα αποστολή, θα ξεκινήσεις την επόμενη.",
-  "Your hitpoints. Max HP equals Life level.": "Οι πόντοι ζωής σου. Τα μέγιστα HP ισούνται με τη Στάθμη ζωής.",
+  "Your hitpoints. Max HP equals Life level.": "Οι πόντοι ζωής σου. Τα μέγιστα HP είναι το διπλάσιο της ενεργής Στάθμης ζωής σου.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Οι πόντοι ζωής σου. Τα μέγιστα HP είναι το διπλάσιο της ενεργής Στάθμης ζωής σου.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Η πετονιά σου χαλαρώνει μέσα σε ένα λεπτό, μετά τεντώνεται, μετά κόβεται καθαρά. Το νερό κάτω από τη βάρκα κρυώνει. Κάτι περπατά στο κατάστρωμα του ναυαγίου από κάτω σου.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Η πετονιά σου τραβιέται δυνατά δύο φορές κι έπειτα ησυχάζει. Αυτό που ανεβαίνει έχει πάρα πολλά μάτια και λάθος χρώμα βράγχια. Είναι βαρύ. Το σέρνεις πάνω από τα βράχια ως τη γλώσσα ξηράς.",
   "Your name above your sprite": "Το όνομά σου πάνω από το sprite σου",
@@ -9087,7 +9088,7 @@
   "Friend Logins": "Συνδέσεις φίλων",
   "PvP": "PvP",
   "Did You Know?": "Το ήξερες;",
-  "World Boss": "Παγκόσμιο αφεντικό",
+  "World Boss": "Παγκόσμιο Αφεντικό",
   "Thrust": "Ώθηση",
   "Animation your character plays while working a skilling node. Only you see it.": "Κίνηση που εκτελεί ο χαρακτήρας σου καθώς δουλεύει σε κόμβο δεξιότητας. Τη βλέπεις μόνο εσύ.",
   "A few pieces have no artwork for these animations and are hidden while one plays - held weapons most often. The big preview shows exactly what you will get.": "Μερικά κομμάτια δεν έχουν σχέδιο για αυτές τις κινήσεις και κρύβονται όσο παίζει κάποια, συνηθέστερα τα όπλα στα χέρια. Η μεγάλη προεπισκόπηση δείχνει ακριβώς το αποτέλεσμα.",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Μνημεία δεξιότητας",
   "Rift Points": "Πόντοι Ρήγματος",
   "No Rift Points left": "Δεν απομένουν πόντοι Ρήγματος",
-  "World Boss": "Παγκόσμιο Αφεντικό",
   "Dropped by the World Boss": "Λεία από το Παγκόσμιο Αφεντικό",
   "Drops from the World Boss.": "Πέφτει από το Παγκόσμιο Αφεντικό.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Πέφτει από το Παγκόσμιο Αφεντικό. Μια επιτυχία δίνει ένα τυχαίο θεόσταλτο εργαλείο που δεν κατέχεις.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} πόντοι",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Ακόμα # μνημείο γεμίζει το επόμενο τμήμα} other {Ακόμα # μνημεία γεμίζουν το επόμενο τμήμα}}",
   "Both wings complete": "Και τα δύο φτερά ολοκληρώθηκαν",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Κάθε τμήμα είναι ένας κόμβος και γεμίζει με {0} μνημεία· η Πύλη γεμίζει πρώτη. Ξόδεψε τους πόντους στις πτέρυγες Ρήγματος των δέντρων Εμβάθυνσης (μάχη) και Οχύρωσης (δεξιότητες)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Κάθε τμήμα είναι ένας κόμβος και γεμίζει με {0} μνημεία· η Πύλη γεμίζει πρώτη. Ξόδεψε τους πόντους στις πτέρυγες Ρήγματος των δέντρων Εμβάθυνσης (μάχη) και Οχύρωσης (δεξιότητες).",
+  "Brazilian Portuguese translation": "Μετάφραση στα πορτογαλικά Βραζιλίας",
+  "hotaru": "hotaru"
 }

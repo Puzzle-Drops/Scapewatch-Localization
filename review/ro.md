@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Cântă |
 | Discover | Descoperire |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | Durată: {0} obiecte adunate |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% șansă de procesare automată (toate abilitățile) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% șansă de depunere automată la bancă (toate abilitățile) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Punctele tale de viață. HP maxim este dublul nivelului tău efectiv de Viață. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Punctele tale de viață. HP maxim este dublul nivelului tău efectiv de Viață. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Traducere în portugheza braziliană |

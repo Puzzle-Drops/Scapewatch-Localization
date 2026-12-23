@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Pieśń |
 | Discover | Odkrywanie |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | Czas trwania: {0} zebranych przedmiotów |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% szansy na automatyczne przetworzenie (wszystkie umiejętności) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% szansy na automatyczne odesłanie do banku (wszystkie umiejętności) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Twoje punkty życia. Maksymalne PŻ to dwukrotność twojego efektywnego poziomu Życia. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Twoje punkty życia. Maksymalne PŻ to dwukrotność twojego efektywnego poziomu Życia. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Tłumaczenie na portugalski brazylijski |

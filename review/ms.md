@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Penyair |
 | Discover | Terokai |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | Tempoh {0} item dikutip |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% peluang proses automatik (semua kemahiran) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% peluang simpan ke bank automatik (semua kemahiran) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Mata nyawa anda. HP Maks ialah dua kali tahap Kehidupan berkesan anda. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Mata nyawa anda. HP Maks ialah dua kali tahap Kehidupan berkesan anda. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Terjemahan Bahasa Portugis Brazil |

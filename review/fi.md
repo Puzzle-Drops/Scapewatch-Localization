@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bardi |
 | Discover | Tutki |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | {0} kerätyn esineen kesto |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% mahdollisuus autojalostukseen (kaikki taidot) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% mahdollisuus autopankitukseen (kaikki taidot) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Osumapisteesi. Maksimi-HP on kaksi kertaa tehollinen Elämä-tasosi. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Osumapisteesi. Maksimi-HP on kaksi kertaa tehollinen Elämä-tasosi. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Brasilianportugalin käännös |

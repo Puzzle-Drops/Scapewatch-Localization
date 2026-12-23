@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | 음유 |
 | Discover | 탐험 |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | 채집 아이템 {0}개 지속 |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | 자동 가공 확률 +{0}% (모든 스킬) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | 자동 은행 보관 확률 +{0}% (모든 스킬) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | 체력 수치입니다. 최대 HP는 생명력 유효 레벨의 2배입니다. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | 체력 수치입니다. 최대 HP는 생명력 유효 레벨의 2배입니다. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | 브라질 포르투갈어 번역 |

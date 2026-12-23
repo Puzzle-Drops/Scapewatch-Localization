@@ -8124,7 +8124,8 @@
   "Your Current Task": "Tu tarea actual",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Tu mano sobre la piedra no obtiene respuesta. Luego, lento como una marea, el obelisco contesta con un pulso tan profundo que te hace vibrar los dientes. Estaba escuchando, no durmiendo.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "La tarea actual de tu héroe está en lo alto de la cola. Al completarla, comenzará la siguiente.",
-  "Your hitpoints. Max HP equals Life level.": "Tus puntos de vida. Los PV máximos equivalen al nivel de Vida.",
+  "Your hitpoints. Max HP equals Life level.": "Tus puntos de vida. Los PV máximos son el doble de tu nivel efectivo de Vida.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Tus puntos de vida. Los PV máximos son el doble de tu nivel efectivo de Vida.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Tu sedal se afloja en menos de un minuto, luego se tensa y finalmente se corta limpio. El agua bajo el bote se enfría. Hay algo caminando por la cubierta del naufragio que tienes debajo.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Tu sedal da dos tirones fuertes y luego se queda quieto. Lo que sube tiene demasiados ojos y las branquias del color equivocado. Pesa. Lo arrastras por las rocas hasta el asador.",
   "Your name above your sprite": "Tu nombre encima de tu personaje",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Monumentos de habilidad",
   "Rift Points": "Puntos de Grieta",
   "No Rift Points left": "No quedan puntos de Grieta",
-  "World Boss": "Jefe mundial",
   "Dropped by the World Boss": "Soltado por el Jefe mundial",
   "Drops from the World Boss.": "Cae del Jefe mundial.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Cae del Jefe mundial. Un acierto otorga una herramienta de los dioses aleatoria que no poseas.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} puntos",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Falta # monumento para llenar el siguiente segmento} other {Faltan # monumentos para llenar el siguiente segmento}}",
   "Both wings complete": "Ambas alas completas",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Cada segmento es un nodo y se llena con {0} monumentos; la Puerta se llena primero. Gasta los puntos en las alas de Grieta de los árboles de Ahondar (combate) y Fortificar (habilidades)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Cada segmento es un nodo y se llena con {0} monumentos; la Puerta se llena primero. Gasta los puntos en las alas de Grieta de los árboles de Ahondar (combate) y Fortificar (habilidades).",
+  "Brazilian Portuguese translation": "Traducción al portugués de Brasil",
+  "hotaru": "hotaru"
 }

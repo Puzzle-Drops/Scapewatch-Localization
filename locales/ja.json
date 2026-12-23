@@ -8124,7 +8124,8 @@
   "Your Current Task": "あなたの現在のタスク",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "石に当てたあなたの手には何も返ってこない。それから、潮のようにゆっくりと、オベリスクが歯を鳴らすほど深い脈動で応える。それは眠っていたのではなく、聞いていたのだ。",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "あなたのヒーローの現在のタスクはタスクキューの先頭にあります。現在のタスクを完了した後、次のタスクを開始します。",
-  "Your hitpoints. Max HP equals Life level.": "あなたのヒットポイント。最大HPは生命レベルに等しい。",
+  "Your hitpoints. Max HP equals Life level.": "あなたのヒットポイント。最大HPは生命の実効レベルの2倍。",
+  "Your hitpoints. Max HP is twice your effective Life level.": "あなたのヒットポイント。最大HPは生命の実効レベルの2倍。",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "あなたの釣り糸は一分以内にたるみ、それからぴんと張り、そしてきれいに切れる。船の下の水が冷たくなる。あなたの下の難破船の甲板を歩いている何かがいる。",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "あなたの釣り糸が二度強く引かれ、それから静まる。上がってきたものは目が多すぎ、エラの色が間違っている。重い。あなたはそれを岩を越えて串まで引きずる。",
   "Your name above your sprite": "スプライトの上のあなたの名前",
@@ -12072,7 +12073,6 @@
   "Skill Monuments": "スキルモニュメント",
   "Rift Points": "裂け目ポイント",
   "No Rift Points left": "裂け目ポイントが残っていません",
-  "World Boss": "ワールドボス",
   "Dropped by the World Boss": "ワールドボスからドロップ",
   "Drops from the World Boss.": "ワールドボスからドロップします。",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "ワールドボスからドロップ。当たると未所持の神のツールをランダムに1つ獲得。",
@@ -12522,5 +12522,7 @@
   "{0} / {1} points": "{0} / {1}ポイント",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, other {あとモニュメント#個で次の区画が満ちる}}",
   "Both wings complete": "両翼完成",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "1区画が1ノードで、モニュメント{0}個で満ちる。最初に満ちるのは裂け目の門。探窟（戦闘）と堅守（スキル）のツリーにある裂け目の翼でポイントを使える。"
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "1区画が1ノードで、モニュメント{0}個で満ちる。最初に満ちるのは裂け目の門。探窟（戦闘）と堅守（スキル）のツリーにある裂け目の翼でポイントを使える。",
+  "Brazilian Portuguese translation": "ブラジルポルトガル語翻訳",
+  "hotaru": "hotaru"
 }

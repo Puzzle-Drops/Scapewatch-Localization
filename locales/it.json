@@ -8124,7 +8124,8 @@
   "Your Current Task": "Il Tuo Compito Attuale",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "La tua mano sulla pietra non ottiene risposta. Poi, lento come una marea, l'obelisco risponde con una pulsazione così profonda da farti vibrare i denti. Era in ascolto, non addormentato.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "Il compito attuale del tuo eroe è in cima alla coda dei compiti. Dopo aver completato il compito attuale, inizierai il successivo.",
-  "Your hitpoints. Max HP equals Life level.": "I tuoi punti vita. La salute massima equivale al livello di Vita.",
+  "Your hitpoints. Max HP equals Life level.": "I tuoi punti vita. La salute massima è il doppio del tuo livello effettivo di Vita.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "I tuoi punti vita. La salute massima è il doppio del tuo livello effettivo di Vita.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "La tua lenza si allenta entro un minuto, poi si tende, poi si recide netta. L'acqua sotto la barca si fa fredda. C'è qualcosa che cammina sul ponte del relitto sotto di te.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "La tua lenza dà due forti strattoni e poi si ferma. Ciò che viene su ha troppi occhi e branchie del colore sbagliato. È pesante. Lo trascini sulle rocce fino allo spiedo.",
   "Your name above your sprite": "Il tuo nome sopra il tuo sprite",
@@ -9087,7 +9088,7 @@
   "Friend Logins": "Accessi degli amici",
   "PvP": "PvP",
   "Did You Know?": "Lo sapevi?",
-  "World Boss": "Boss mondiale",
+  "World Boss": "Boss Mondiale",
   "Thrust": "Spinta",
   "Animation your character plays while working a skilling node. Only you see it.": "Animazione che il tuo personaggio esegue mentre lavora a un nodo di abilità. La vedi solo tu.",
   "A few pieces have no artwork for these animations and are hidden while one plays - held weapons most often. The big preview shows exactly what you will get.": "Alcuni pezzi non hanno grafica per queste animazioni e restano nascosti mentre una è in corso, soprattutto le armi impugnate. L’anteprima grande mostra esattamente il risultato.",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Monumenti Abilità",
   "Rift Points": "Punti Frattura",
   "No Rift Points left": "Nessun punto Frattura rimasto",
-  "World Boss": "Boss Mondiale",
   "Dropped by the World Boss": "Rilasciato dal Boss Mondiale",
   "Drops from the World Boss.": "Cade dal Boss Mondiale.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Cade dal Boss Mondiale. Un successo concede uno strumento degli Dei casuale che non possiedi.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} punti",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {Ancora # monumento per riempire il prossimo spicchio} other {Ancora # monumenti per riempire il prossimo spicchio}}",
   "Both wings complete": "Entrambe le ali completate",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Ogni spicchio è un nodo e si riempie con {0} monumenti; la Porta si riempie per prima. Spendi i punti nelle ali della Frattura degli alberi di Affondo (combattimento) e Rinforzo (abilità)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Ogni spicchio è un nodo e si riempie con {0} monumenti; la Porta si riempie per prima. Spendi i punti nelle ali della Frattura degli alberi di Affondo (combattimento) e Rinforzo (abilità).",
+  "Brazilian Portuguese translation": "Traduzione in portoghese brasiliano",
+  "hotaru": "hotaru"
 }

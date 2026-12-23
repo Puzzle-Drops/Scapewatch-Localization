@@ -66,7 +66,7 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | Bard | Bard |
 | Discover | Temukan |
 
-## Lines to review (1602)
+## Lines to review (1605)
 
 | Key | English | Current |
 |---|---|---|
@@ -1672,3 +1672,6 @@ Use the same words in your fixes. If one of these is wrong everywhere, open an i
 | `@rift_items_duration` | {0} gathered items duration | Durasi {0} item terkumpul |
 | `@b:auto_process_all` | +{0}% auto-process chance (all skills) | +{0}% peluang olah otomatis (semua skill) |
 | `@b:auto_bank_all` | +{0}% auto-bank chance (all skills) | +{0}% peluang simpan ke bank otomatis (semua skill) |
+| `Your hitpoints. Max HP is twice your effective Life level.` | Your hitpoints. Max HP is twice your effective Life level. | Poin nyawamu. HP maks adalah dua kali level Kehidupan efektifmu. |
+| `Your hitpoints. Max HP equals Life level.` | Your hitpoints. Max HP equals Life level. | Poin nyawamu. HP maks adalah dua kali level Kehidupan efektifmu. |
+| `Brazilian Portuguese translation` | Brazilian Portuguese translation | Terjemahan Portugis Brasil |

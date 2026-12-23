@@ -8299,7 +8299,8 @@
   "Your Current Task": "Ang Iyong Kasalukuyang Gawain",
   "Your hand on the stone gets nothing back. Then, slow as a tide, the obelisk answers with a pulse so deep it sets your teeth ringing. It was listening, not sleeping.": "Walang naibabalik ang iyong kamay sa bato. Pagkatapos, mabagal na parang tubig, sumasagot ang obelisko nang may pulso na napakalalim na pinatutunog nito ang iyong mga ngipin. Nakikinig ito, hindi natutulog.",
   "Your hero's current task is at the top of the task queue. After completing the current task, you will begin the next one.": "Ang kasalukuyang gawain ng iyong bayani ay nasa tuktok ng task queue. Pagkatapos tapusin ang kasalukuyang gawain, sisimulan mo ang susunod.",
-  "Your hitpoints. Max HP equals Life level.": "Ang iyong hitpoints. Ang Max HP ay katumbas ng level ng Buhay.",
+  "Your hitpoints. Max HP equals Life level.": "Ang iyong hitpoints. Ang Max HP ay doble ng iyong epektibong level ng Buhay.",
+  "Your hitpoints. Max HP is twice your effective Life level.": "Ang iyong hitpoints. Ang Max HP ay doble ng iyong epektibong level ng Buhay.",
   "Your line goes slack inside a minute, then taut, then cuts clean. The water under the boat goes cold. There's something walking the deck of the wreck below you.": "Lumuluwag ang iyong linya sa loob ng isang minuto, pagkatapos ay bumabanat, pagkatapos ay napuputol nang malinis. Lumalamig ang tubig sa ilalim ng bangka. May naglalakad sa deck ng nasirang barko sa ilalim mo.",
   "Your line tugs hard twice and then goes still. What comes up has too many eyes and the wrong color gills. It's heavy. You haul it across the rocks to the spit.": "Humihila ang iyong linya nang dalawang beses nang malakas pagkatapos ay tumitigil. Ang umaahon ay may sobrang daming mata at maling kulay ng hasang. Mabigat ito. Hinihila mo ito sa ibabaw ng mga bato patungo sa tangos.",
   "Your name above your sprite": "Ang iyong pangalan sa ibabaw ng iyong sprite",
@@ -12071,7 +12072,6 @@
   "Skill Monuments": "Monumento ng kasanayan",
   "Rift Points": "Puntos ng Bitak",
   "No Rift Points left": "Wala nang natitirang puntos ng Bitak",
-  "World Boss": "Pandaigdigang Boss",
   "Dropped by the World Boss": "Inihuhulog ng Pandaigdigang Boss",
   "Drops from the World Boss.": "Nahuhulog mula sa Pandaigdigang Boss.",
   "Drops from the World Boss. A hit grants a random unowned God tool.": "Nahuhulog mula sa Pandaigdigang Boss. Ang isang tama ay nagbibigay ng random na kasangkapan ng diyos na wala ka pa.",
@@ -12521,5 +12521,7 @@
   "{0} / {1} points": "{0} / {1} puntos",
   "{0, plural, one {# more monument fills the next slice} other {# more monuments fill the next slice}}": "{0, plural, one {# monumento pa para mapuno ang susunod na hiwa} other {# monumento pa para mapuno ang susunod na hiwa}}",
   "Both wings complete": "Kumpleto ang dalawang pakpak",
-  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Bawat hiwa ay isang node na napupuno ng {0} monumento; unang napupuno ang Tarangkahan. Gastusin ang mga puntos sa mga pakpak ng Bitak ng mga puno ng Lusong (kombat) at Patibay (skilling)."
+  "Each slice is a node, filled by {0} monuments; the Gate fills first. Spend the points on the Rift wings of the Delve (combat) and Fortify (skilling) trees.": "Bawat hiwa ay isang node na napupuno ng {0} monumento; unang napupuno ang Tarangkahan. Gastusin ang mga puntos sa mga pakpak ng Bitak ng mga puno ng Lusong (kombat) at Patibay (skilling).",
+  "Brazilian Portuguese translation": "Salin sa Brazilian Portuguese",
+  "hotaru": "hotaru"
 }
